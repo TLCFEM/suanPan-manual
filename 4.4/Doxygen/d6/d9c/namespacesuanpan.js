@@ -47,7 +47,7 @@ var namespacesuanpan =
     [ "none_of", "d6/d9c/namespacesuanpan.html#aab6773d5cc86dac33ff91a9084b5d6e3", null ],
     [ "parallel_invoke", "d6/d9c/namespacesuanpan.html#a173321dbc6ceb2903134f8d421668bce", null ],
     [ "pattern", "d6/d9c/namespacesuanpan.html#a51c99378e207900ff1acda630dda052c", null ],
-    [ "print_message", "d6/d9c/namespacesuanpan.html#a9223bb5e10c4d1cdfbdfe877ebb2737e", null ],
+    [ "print_message", "d6/d9c/namespacesuanpan.html#a0787879de4464926c78670f0b2c43b62", null ],
     [ "ramp", "d6/d9c/namespacesuanpan.html#a1428e3d6e84d33502de4078779b0def0", null ],
     [ "sign", "d6/d9c/namespacesuanpan.html#a7e29112eaf3944f91372ce334d63c3b8", null ],
     [ "to_lower", "d6/d9c/namespacesuanpan.html#a727bca7e2bc83736e299565cdf3c2374", null ],

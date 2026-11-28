@@ -138,7 +138,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a2544ed093c80c8e8c1602cef2eabe9b7" id="r_a2544ed093c80c8e8c1602cef2eabe9b7"><td class="memItemLeft" align="right" valign="top">unique_ptr&lt; <a class="el" href="../../df/d29/class_section.html">Section</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2544ed093c80c8e8c1602cef2eabe9b7">unique_copy</a> (const shared_ptr&lt; <a class="el" href="../../df/d29/class_section.html">Section</a> &gt; &amp;)</td></tr>
 <tr class="memitem:aeefeb688b026828a0df2a8d64a5b7e15" id="r_aeefeb688b026828a0df2a8d64a5b7e15"><td class="memItemLeft" align="right" valign="top">unique_ptr&lt; <a class="el" href="../../d6/d85/class_section_shell.html">SectionShell</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeefeb688b026828a0df2a8d64a5b7e15">unique_copy</a> (const shared_ptr&lt; <a class="el" href="../../d6/d85/class_section_shell.html">SectionShell</a> &gt; &amp;)</td></tr>
 <tr class="memitem:ac0c11a313cc00179e273ffe733488069" id="r_ac0c11a313cc00179e273ffe733488069"><td class="memItemLeft" align="right" valign="top">unique_ptr&lt; <a class="el" href="../../d6/d85/class_section_shell.html">SectionShell</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0c11a313cc00179e273ffe733488069">unique_copy</a> (const unique_ptr&lt; <a class="el" href="../../d6/d85/class_section_shell.html">SectionShell</a> &gt; &amp;)</td></tr>
-<tr class="memitem:a9223bb5e10c4d1cdfbdfe877ebb2737e" id="r_a9223bb5e10c4d1cdfbdfe877ebb2737e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d46/group___utility.html#ga3a306a1c89377475df46cf72827a9baa">SUANPAN_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9223bb5e10c4d1cdfbdfe877ebb2737e">print_message</a> (const std::string &amp;message, std::ostream &amp;stream)</td></tr>
+<tr class="memitem:a0787879de4464926c78670f0b2c43b62" id="r_a0787879de4464926c78670f0b2c43b62"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d46/group___utility.html#ga3a306a1c89377475df46cf72827a9baa">SUANPAN_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0787879de4464926c78670f0b2c43b62">print_message</a> (std::string &amp;&amp;message, std::ostream &amp;stream)</td></tr>
 <tr class="memitem:a51c99378e207900ff1acda630dda052c" id="r_a51c99378e207900ff1acda630dda052c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51c99378e207900ff1acda630dda052c">pattern</a> (const std::string_view header, const std::string_view file_path, const std::string_view <a class="el" href="#a7509b04c98e321594a56d969e4e717d7">format</a>)</td></tr>
 <tr class="memitem:a6669c5d0bfd4ac0e93b6620520482ea9" id="r_a6669c5d0bfd4ac0e93b6620520482ea9"><td class="memTemplParams" colspan="2">template&lt;typename... T&gt; </td></tr>
 <tr class="memitem:a6669c5d0bfd4ac0e93b6620520482ea9 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6669c5d0bfd4ac0e93b6620520482ea9">debug</a> (const std::string_view file_name, const int line, const std::string_view format_str, const T &amp;... args)</td></tr>
@@ -1344,8 +1344,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a9223bb5e10c4d1cdfbdfe877ebb2737e" name="a9223bb5e10c4d1cdfbdfe877ebb2737e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9223bb5e10c4d1cdfbdfe877ebb2737e">&#9670;&#160;</a></span>print_message()</h2>
+<a id="a0787879de4464926c78670f0b2c43b62" name="a0787879de4464926c78670f0b2c43b62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0787879de4464926c78670f0b2c43b62">&#9670;&#160;</a></span>print_message()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1353,7 +1353,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">void suanpan::print_message </td>
           <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
+          <td class="paramtype">std::string &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -1365,7 +1365,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d9c/namespacesuanpan_a9223bb5e10c4d1cdfbdfe877ebb2737e_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d9c/namespacesuanpan_a0787879de4464926c78670f0b2c43b62_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1549,7 +1549,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d9c/namespacesuanpan_ab32985eac562c022907030f43e5c775a_icgraph.svg" width="100%" height="578"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d9c/namespacesuanpan_ab32985eac562c022907030f43e5c775a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

@@ -133,6 +133,7 @@ $(function(){initNavTree('d1/d81/command_8cpp.html','../../',''); });
 <code>#include &lt;<a class="el" href="../../d3/d21/_step_parser_8h_source.html">Step/StepParser.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d6/d99/_expression_8h_source.html">Toolbox/Expression.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../de/d94/_expression_parser_8h_source.html">Toolbox/ExpressionParser.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d3/d95/_token_registry_8h_source.html">Toolbox/TokenRegistry.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../db/d1e/argument_8h_source.html">Toolbox/argument.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d0/d94/async__print_8h_source.html">Toolbox/async_print.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d3/d09/resampling_8h_source.html">Toolbox/resampling.h</a>&gt;</code><br />
@@ -140,6 +141,7 @@ $(function(){initNavTree('d1/d81/command_8cpp.html','../../',''); });
 <code>#include &lt;<a class="el" href="../../de/d51/thread__pool_8hpp_source.html">Toolbox/thread_pool.hpp</a>&gt;</code><br />
 <code>#include &lt;ranges&gt;</code><br />
 <code>#include &lt;regex&gt;</code><br />
+<code>#include &lt;linenoise/linenoise.hpp&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for command.cpp:</div>
 <div class="dyncontent">
@@ -149,7 +151,6 @@ Include dependency graph for command.cpp:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a461032f40aff035f61cb8169cfe58aa1" id="r_a461032f40aff035f61cb8169cfe58aa1"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a461032f40aff035f61cb8169cfe58aa1">process_command</a> (const shared_ptr&lt; <a class="el" href="../../d5/d68/class_bead.html">Bead</a> &gt; &amp;model, const std::string_view command_str)</td></tr>
-<tr class="memitem:a61903207f9f88a199cf6787a47142f74" id="r_a61903207f9f88a199cf6787a47142f74"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61903207f9f88a199cf6787a47142f74">sanitize_command</a> (std::string &amp;line, const char delimiter)</td></tr>
 <tr class="memitem:gad636cd2c3e26739cb18a91d22e7430f3" id="r_gad636cd2c3e26739cb18a91d22e7430f3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d46/group___utility.html#gad636cd2c3e26739cb18a91d22e7430f3">normalise_command</a> (std::string &amp;all_line, std::string &amp;command_line)</td></tr>
 <tr class="memitem:a65a31d6103b6d10e025b25d95832eabc" id="r_a65a31d6103b6d10e025b25d95832eabc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65a31d6103b6d10e025b25d95832eabc">process_file</a> (const shared_ptr&lt; <a class="el" href="../../d5/d68/class_bead.html">Bead</a> &gt; &amp;model, const char *file_name)</td></tr>
 <tr class="memitem:ga29875cea1380a47e8959daed7b4c703d" id="r_ga29875cea1380a47e8959daed7b4c703d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d46/group___utility.html#ga29875cea1380a47e8959daed7b4c703d">execute_command</a> (std::istringstream &amp;command)</td></tr>
@@ -186,12 +187,12 @@ Variables</h2></td></tr>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a461032f40aff035f61cb8169cfe58aa1_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a461032f40aff035f61cb8169cfe58aa1_cgraph.svg" width="318" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a461032f40aff035f61cb8169cfe58aa1_icgraph.svg" width="619" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a461032f40aff035f61cb8169cfe58aa1_icgraph.svg" width="655" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -215,31 +216,15 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 <div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a65a31d6103b6d10e025b25d95832eabc_cgraph.svg" width="514" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a65a31d6103b6d10e025b25d95832eabc_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d81/command_8cpp_a65a31d6103b6d10e025b25d95832eabc_icgraph.svg" width="450" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-
-</div>
-</div>
-<a id="a61903207f9f88a199cf6787a47142f74" name="a61903207f9f88a199cf6787a47142f74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61903207f9f88a199cf6787a47142f74">&#9670;&#160;</a></span>sanitize_command()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto sanitize_command </td>
-          <td>(</td>
-          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>line</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const char</td>          <td class="paramname"><span class="paramname"><em>delimiter</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
 
 </div>
 </div>

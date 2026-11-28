@@ -31,7 +31,7 @@ var suan_pan_8h =
     [ "suanpan::info", "d6/d9c/namespacesuanpan.html#a66450dc71e4c6ff43bb0bd282a7699b5", null ],
     [ "suanpan::info", "d6/d9c/namespacesuanpan.html#a482d9f2797254a31dc41567ce9dbf6da", null ],
     [ "suanpan::pattern", "d6/d9c/namespacesuanpan.html#a51c99378e207900ff1acda630dda052c", null ],
-    [ "suanpan::print_message", "d6/d9c/namespacesuanpan.html#a9223bb5e10c4d1cdfbdfe877ebb2737e", null ],
+    [ "suanpan::print_message", "d6/d9c/namespacesuanpan.html#a0787879de4464926c78670f0b2c43b62", null ],
     [ "reduce", "da/d46/group___utility.html#gab4c068349513555af8f0cebe9326b70e", null ],
     [ "suanpan_assert", "da/d46/group___utility.html#ga1dedfe8914d601833d703818541d3b29", null ],
     [ "suanpan::warning", "d6/d9c/namespacesuanpan.html#a81628ba3831cd58f23415a0e3ab40fb1", null ],

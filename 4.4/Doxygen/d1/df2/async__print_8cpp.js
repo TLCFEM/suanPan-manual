@@ -4,5 +4,5 @@ var async__print_8cpp =
     [ "suanpan::enable_async_print", "d6/d9c/namespacesuanpan.html#a6356c5d1770cb27cbc0542e0269ca499", null ],
     [ "suanpan::flush_print", "d6/d9c/namespacesuanpan.html#a751119975f2896dbcb628ff97f6bb833", null ],
     [ "suanpan::is_async_print_enabled", "d6/d9c/namespacesuanpan.html#aeab411e6d926406911e74761c0811d42", null ],
-    [ "suanpan::print_message", "d6/d9c/namespacesuanpan.html#a9223bb5e10c4d1cdfbdfe877ebb2737e", null ]
+    [ "suanpan::print_message", "d6/d9c/namespacesuanpan.html#a0787879de4464926c78670f0b2c43b62", null ]
 ];
