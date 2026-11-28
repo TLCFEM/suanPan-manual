@@ -19,7 +19,6 @@ import platform
 import re
 import shutil
 import subprocess
-import sys
 import tarfile
 import zipfile
 from pathlib import Path
@@ -70,8 +69,12 @@ def prepare_doxygen(source: Path) -> None:
     if shutil.which("doxygen") is None:
         return
 
-    doxyfile = source / "Doxyfile"
     sha = fetch_json(COMMIT_URL)["sha"][:7]
+    stamp = ROOT / ".doxygen-commit"
+    if stamp.is_file() and stamp.read_text() == sha:
+        return
+
+    doxyfile = source / "Doxyfile"
     doxyfile.write_text(
         re.sub(
             r"^PROJECT_NUMBER\s+=.*$",
@@ -82,9 +85,11 @@ def prepare_doxygen(source: Path) -> None:
     subprocess.run(["doxygen"], cwd=source, check=True)
 
     target = DOCS / "Doxygen"
+    shutil.rmtree(target, True)
     shutil.copytree(source / "Document/html", target)
     shutil.copytree(source / "Resource", target / "Resource")
     shutil.copy(DOCS / "favicon.ico", target / "favicon.ico")
+    stamp.write_text(sha)
 
 
 def prepare_binary() -> None:
@@ -101,11 +106,15 @@ def prepare_binary() -> None:
     if filename is None:
         return
 
-    name = filename.split(".", 1)[0]
-    shutil.rmtree(name, True)
     tag = next(
         release["tag_name"] for release in fetch_json(RELEASES_URL) if release["assets"]
     )
+    name = filename.split(".", 1)[0]
+    stamp = ROOT / name / ".tag"
+    if stamp.is_file() and stamp.read_text() == tag:
+        return
+
+    shutil.rmtree(name, True)
     with TemporaryDirectory() as directory:
         archive = Path(directory) / filename
         download(
@@ -118,16 +127,15 @@ def prepare_binary() -> None:
             else zipfile.ZipFile(archive)
         ) as file:
             file.extractall(name)
+    stamp.write_text(tag)
 
 
 def install() -> None:
-    shutil.rmtree(DOCS / "Doxygen", True)
     shutil.rmtree(ROOT / "site", True)
     with TemporaryDirectory() as directory:
         source = prepare_source(Path(directory))
         version = read_version(source)
-        if "egg_info" not in sys.argv:
-            prepare_doxygen(source)
+        prepare_doxygen(source)
         prepare_binary()
 
     setup(

@@ -50,7 +50,7 @@ jobs:
           git clean -fdx && git reset --hard && git checkout gh-pages
           python "$RUNNER_TEMP/optimize_svg.py" ${{ env.SP_VERSION }}
           git add -A
-          git commit --amend --no-edit
+          git commit --amend --no-edit --allow-empty
           git push origin gh-pages
   docker:
     if: ${{ github.event_name == 'push' }}
