@@ -4,18 +4,19 @@ Plane Strain Duncan-Selig Soil Model
 
 ## Background
 
-The Duncan--Selig model is a nonlinear elastic, stress-dependent model assembled from the hyperbolic Young's modulus of Duncan and Chang and the stress-dependent bulk modulus of Selig.
+The Duncan--Selig model is a stress-dependent nonlinear model assembled from the hyperbolic Young's modulus of Duncan and Chang and the stress-dependent bulk modulus of Selig.
 It was developed for plane-strain earth structures and is intended for monotonic, quasi-static loading of soils.
-It contains a Mohr--Coulomb-type strength limit but no plastic flow rule, so unloading and reloading are always elastic.
+It stores no plastic strain variable and has no flow rule: the Mohr--Coulomb expression only sets the asymptote of the hyperbolic degradation.
 A drained triaxial compression curve is approximated by the hyperbola $$\varepsilon_1=q/[E_i(1-q/q_u)]$$, whose tangent modulus is $$E_t=E_i(1-R_f S)^2$$.
 Here $$S=q/q_f$$ is the stress level, $$q_f$$ is the Mohr--Coulomb failure deviator stress and $$R_f=q_f/q_u<1$$ is the failure ratio.
-The initial tangent modulus and the bulk modulus increase with the minor principal (confining) stress according to power laws, and the friction angle decreases linearly with $$\log_{10}(\sigma_3/p_a)$$.
-The largest deviatoric stress ever reached is stored as a single history variable, and the initial (undegraded) modulus is used whenever the current deviatoric stress is below that value.
+The initial tangent modulus and the bulk modulus increase with the minor principal (confining) stress according to power laws, and the friction angle decreases linearly with $$\log_{10}(\sigma_3/p_a)$$ above $$p_a$$.
+The largest deviatoric stress ever reached is stored as a single history variable.
+The degraded modulus is used only while the deviatoric stress exceeds that value; unloading and reloading use the initial, undegraded modulus and therefore leave a residual strain.
 The stiffness is written in terms of $$E$$ and $$B$$ rather than $$E$$ and $$\nu$$, with $$\nu=(3B-E)/(6B)$$ and $$G=3BE/(9B-E)$$, which is why the bulk modulus must satisfy $$B\geq E/3$$.
 
 !!! warning "implementation limitation"
-    The model is incrementally nonlinear elastic and accumulates no plastic strain.
-    The Mohr--Coulomb expression only caps the tangent modulus and does not define an associated yield surface or a flow rule.
+    The model stores no plastic strain tensor, but it is path dependent: the switch between degraded loading and undegraded unloading produces hysteresis and residual strain.
+    The Mohr--Coulomb expression only sets the degradation asymptote; it does not define a yield surface or a flow rule.
 
 A worked example covering parameter selection, a comparison with [`BilinearDP`](../Material3D/DruckerPrager/BilinearDP.md), and a strip footing settlement checked against a conventional 1D computation is given in [Triaxial Compression and Strip Footing Settlement of Sand](../../../Example/Geotechnical/triaxial-compression-and-strip-footing-settlement.md).
 
@@ -70,11 +71,13 @@ E_i=E_r\left(\dfrac{\sigma_3}{p_a}\right)^n,\quad
 \sigma_{d,max}=\dfrac{2}{r_f}\dfrac{c\cos\phi+\sigma_3\sin\phi}{1-\sin\phi}.
 $$
 
-The friction angle $$\phi$$ decreases with increasing $$\sigma_3$$.
+The friction angle $$\phi$$ is held at $$\phi_i$$ for $$\sigma_3<p_a$$ and then decreases with increasing $$\sigma_3$$.
 
 $$
-\phi=\phi_i-\Delta\psi\log_{10}\left(\dfrac{\sigma_3}{p_a}\right).
+\phi=\phi_i-\Delta\phi\log_{10}\left(\dfrac{\sigma_3}{p_a}\right),\qquad \sigma_3\ge p_a,
 $$
+
+and is clamped at zero at very high confinement.
 
 The deviatoric stress $$\sigma_d$$ is the difference between the major and minor principal stresses.
 
@@ -96,18 +99,18 @@ The deviatoric stress used by the degradation law is $$\sigma_d=\sigma_1-\sigma_
 
 !!! info "deviation from theory"
     All moduli are evaluated from compressive principal stress magnitudes even though the global stress vector is tension-positive.
-    A tensile stress state gives a negative $$\sigma_3$$, which is clamped to the low-confinement plateau instead of triggering a tensile failure check.
+    A tensile stress state gives a negative $$\sigma_3$$: the moduli are clamped to the low-confinement plateau and the confining term of $$\sigma_{d,\max}$$ uses $$\max(\sigma_3,0)$$ instead of triggering a tensile failure check.
 
 ### Stress integration
 
-The strain increment is first applied with the moduli evaluated at the current stress, and a local Newton iteration with backtracking solves the implicit relation between the stress increment and the strain increment.
-If the resulting deviatoric stress exceeds the recorded maximum, the local iteration is repeated with the degraded loading moduli.
+The strain increment is first applied with the undegraded stiffness evaluated at the current stress.
+A local Newton iteration with backtracking then solves the implicit relation $$\sigma-\sigma_n=K(\sigma)\Delta\varepsilon$$, with moduli evaluated at the trial stress.
+If the resulting deviatoric stress exceeds the recorded maximum, the iteration is repeated with the degraded loading moduli.
 The consistent tangent is obtained from the same Jacobian, so it is the derivative of the converged stress with respect to the strain increment rather than a simple elastic stiffness.
-In the source the degradation factor is floored at $$0.1$$, so the tangent modulus never drops below $$10\%$$ of the initial modulus, and the power laws are frozen at $$\sigma_3/p_a\leq0.1$$.
 
 !!! info "deviation from theory"
-    The constant plateau is entered when $$\sigma_3/p_a\leq0.1$$, which is stricter than the $$\sigma_3<p_a$$ statement in the regularization section below.
-    The parabolic degradation factor is additionally truncated at $$0.1$$, so the tangent modulus retains at least $$10\%$$ of its initial value even beyond the Mohr--Coulomb limit.
+    The power-law moduli use a constant plateau for $$\sigma_3/p_a\leq0.1$$, whereas the friction angle is held at $$\phi_i$$ over the wider range $$\sigma_3<p_a$$.
+    The degradation factor is floored at $$0.1$$; since it is squared, the tangent Young's modulus retains at least $$1\%$$ of its initial value even beyond the Mohr--Coulomb asymptote.
 
 ## Remarks
 
@@ -118,10 +121,10 @@ In the source the degradation factor is floored at $$0.1$$, so the tangent modul
 * The bulk modulus is raised to $$E/3$$ whenever $$3B<E$$ in the source, which keeps the implied Poisson ratio non-negative and the constitutive matrix invertible.
 * The model has `PlaneType::E`, so use [CPE4](../../Element/Membrane/Plane/CP4.md) or [CPE8](../../Element/Membrane/Plane/CP8.md) type elements and not plane-stress elements.
 * `HIST` contains one entry, the maximum deviatoric stress reached, and `YF` becomes one as soon as that entry is non-zero, so `YF` is not a true yield indicator for this model.
-* Because no plastic strain is accumulated, the model cannot reproduce cyclic hysteresis, pore pressure generation or dilation; use [ExpCC](../Material3D/Clay/CamClay/ExpCC.md) with a [`PlaneStrain`](../Wrapper/PlaneStrain.md) wrapper for critical-state elastoplasticity.
+* The model has no plastic strain variable, pore pressure coupling or flow rule. Loading and unloading are hysteretic because of the modulus switch, and an unload leaves a residual strain; lateral strain comes from the elastic stiffness with stress-dependent $$\nu$$, not from plastic dilation. For critical-state elastoplasticity use [ExpCC](../Material3D/Clay/CamClay/ExpCC.md) with a [`PlaneStrain`](../Wrapper/PlaneStrain.md) wrapper.
 
 !!! info "deviation from theory"
-    The bulk modulus is overwritten by $$E/3$$ whenever $$3B<E$$, so $$B_r$$ and $$m$$ do not control the volumetric stiffness in that regime.
+    The bulk modulus is overwritten by $$E/3$$ whenever $$3B<E$$, with $$E$$ the current, possibly degraded modulus, so $$B_r$$ and $$m$$ do not control the volumetric stiffness in that regime.
     The friction angle and its ten-fold decrement are interpreted in radians rather than degrees.
 
 ## Numerical Regularization
@@ -129,10 +132,9 @@ In the source the degradation factor is floored at $$0.1$$, so the tangent modul
 The model is intended for compressive stress states.
 Two modifications keep the local iteration well-conditioned over a wide strain range.
 
-1. The confining-stress dependent moduli use the constant plateau for all $$\sigma_3<p_a$$.
-   There is no separate branch at $$\sigma_3=-p_a$$, which would otherwise introduce a large jump in the moduli.
-2. The degradation factor is capped at a small positive residual value once $$\sigma_d\ge\sigma_{d,\max}$$.
-   Without this cap, the parabolic factor increases again beyond failure, which can make the local Newton iteration oscillate between two modulus branches.
+1. The power-law moduli use the constant plateau for all $$\sigma_3/p_a\le0.1$$, including tensile $$\sigma_3$$; there is no separate lower branch.
+   The friction angle is held at $$\phi_i$$ for $$\sigma_3<p_a$$ and clamped at zero for very high confinement.
+2. The degradation factor is floored at $$0.1$$ once $$\sigma_d>0.9\sigma_{d,\max}$$, so the tangent Young's modulus retains at least $$1\%$$ of its initial value.
 
 These modifications are required for the local iteration to converge over the full $$\pm2$$ reference-strain range used in the iso-error maps below.
 
