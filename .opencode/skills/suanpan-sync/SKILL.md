@@ -1,3 +1,8 @@
+---
+name: suanpan-sync
+description: Update the suanPan manual to a new upstream suanPan revision. Use when syncing version numbers, commands, steps, solvers or dependency versions from ../suanPan into docs/.
+---
+
 # Routine suanPan manual sync
 
 This checklist updates the manual to a new upstream suanPan revision.

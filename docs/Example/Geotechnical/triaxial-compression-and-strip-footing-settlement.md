@@ -254,9 +254,9 @@ The elastic profile is scaled down uniformly because its modulus does not soften
 
 ## References
 
-1. [DuncanSelig material documentation](../../Library/Material/Material2D/DuncanSelig.md)
-2. [BilinearDP material documentation](../../Library/Material/Material3D/DruckerPrager/BilinearDP.md)
-3. [NonlinearDruckerPrager documentation and fitting formulas](../../Library/Material/Material3D/DruckerPrager/NonlinearDruckerPrager.md)
-4. [Elastic2D material documentation](../../Library/Material/Material2D/Elastic2D.md)
-5. Duncan, J. M. and Chang, C. Y., *Nonlinear Analysis of Stress and Strain in Soils*, Journal of the Soil Mechanics and Foundations Division, ASCE, 1970. [doi:10.1061/JSFEAQ.0001458](https://doi.org/10.1061/JSFEAQ.0001458)
-6. Selig, E. T., *Soil Parameters for Geotechnical Engineering*, 1988.
+1. [10.1061/JSFEAQ.0001458](https://doi.org/10.1061/JSFEAQ.0001458)
+2. Soil Parameters for Geotechnical Engineering
+3. [DuncanSelig material documentation](../../Library/Material/Material2D/DuncanSelig.md)
+4. [BilinearDP material documentation](../../Library/Material/Material3D/DruckerPrager/BilinearDP.md)
+5. [NonlinearDruckerPrager documentation and fitting formulas](../../Library/Material/Material3D/DruckerPrager/NonlinearDruckerPrager.md)
+6. [Elastic2D material documentation](../../Library/Material/Material2D/Elastic2D.md)
