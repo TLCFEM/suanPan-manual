@@ -1,7 +1,8 @@
 # [★★★☆☆] Triaxial Compression and Strip Footing Settlement of Sand
 
 The [`DuncanSelig`](../../Library/Material/Material2D/DuncanSelig.md) model combines the hyperbolic Young's modulus of Duncan and Chang with the stress-dependent bulk modulus of Selig.
-It is a *nonlinear elastic* plane-strain model: the tangent stiffness changes with the current stress level, but no plastic strain is accumulated and unloading/reloading follows the initial (undegraded) modulus.
+It is a stress-dependent nonlinear plane-strain model with a loading-memory variable but no plastic strain or flow rule.
+The Young's modulus degrades on primary loading but reverts to the undegraded initial modulus on unloading and reloading, so a load-unload cycle leaves a residual strain.
 This example has three parts.
 
 1. A one-element drained compression test is used to show how the nine parameters are selected and what the model response looks like.
@@ -30,6 +31,8 @@ E=E_i\left(1-\dfrac{\sigma_d}{\sigma_{d,\max}}\right)^2.
 $$
 
 The bulk modulus is floored at $E/3$ and the degradation factor at $0.1$; both moduli are frozen for $\sigma_3/p_a\le0.1$.
+The degraded $E$ is used only while $\sigma_d$ exceeds the largest value ever reached; below that memory the undegraded $E_i$ is used for unloading and reloading.
+An unload therefore does not recover the original strain: a residual strain remains.
 The stiffness is assembled from $E$ and $B$ using $\nu=(3B-E)/(6B)$ and $G=3BE/(9B-E)$.
 The tangent is **not symmetric** because $E$ and $B$ depend on the individual principal stresses, so `set symm_mat 0` is mandatory in every `DuncanSelig` and `BilinearDP` analysis below.
 The model is natively plane strain (`PlaneType::E`); use `CP4`/`CP8` type elements and do **not** add a `PlaneStrain` wrapper.
@@ -120,7 +123,7 @@ The agreement at 10% strain is a consequence of choosing $H$; it does not imply 
 ![lateral strain versus axial strain](triaxial-compression-and-strip-footing-settlement-lateral.svg)
 
 The lateral strains differ more than the deviatoric stresses: the elastoplastic cone dilates about 1.4 times as much as the hyperbolic model at 10% axial strain.
-Use `recorder 3 hdf5 Element PE 1` to see the accumulated plastic strain in the DP case — the corresponding history entry of `DuncanSelig` only stores the maximum deviatoric stress ever reached and is **not** a yield indicator.
+Use `recorder 3 hdf5 Element PE 1` to see the accumulated plastic strain in the DP case — `DuncanSelig` has no plastic strain: its single history entry is the maximum deviatoric stress ever reached, which separates degraded loading from undegraded unloading and is **not** a yield indicator.
 
 ### Linear Elastic Reference
 
@@ -241,7 +244,7 @@ The elastic profile is scaled down uniformly because its modulus does not soften
 
 ## Remarks
 
-* `DuncanSelig` is intended for monotonic, quasi-static loading. It accumulates no plastic strain, cannot generate pore pressure, and returns to the undeformed configuration on unloading; it is not a cyclic soil model.
+* `DuncanSelig` is intended for monotonic, quasi-static loading. It has no plastic strain variable, yield surface or pore pressure coupling. Unloading and reloading use the undegraded initial modulus, so a load-unload cycle leaves a residual strain; it is not a cyclic soil model.
 * The Mohr–Coulomb expression in the source only limits the tangent modulus — it is a strength cap, not a yield surface. For critical-state elastoplasticity use [`ExpCC`](../../Library/Material/Material3D/Clay/CamClay/ExpCC.md) with a `PlaneStrain` wrapper.
 * The friction angle is entered in radians; the source evaluates $\phi$ from $\sigma_3$ and clamps it at zero for very high confinement.
 * The stress exponent $n$ and $m$ should be fitted from tests covering the confinement range of the actual structure; extrapolating beyond the tested range is unsafe because the moduli are power laws.
