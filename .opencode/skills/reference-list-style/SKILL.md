@@ -16,7 +16,8 @@ An identifier, when one exists, is the link text and appears first.
 - Book without an ISBN: `1. [Thin-Walled Elastic Beams](https://search.worldcat.org/search?q=ti:Thin-Walled+Elastic+Beams)`.
   Join title words with `+` in the `ti:` query.
 - Report or thesis without an identifier: a plain title, for example `1. On the Generalised Stress-Strain Behaviour of 'Wet' Clay`.
-- Internal manual links follow the external sources: `1. [DuncanSelig material documentation](../../Library/Material/Material2D/DuncanSelig.md)`.
+- Internal manual links follow the external sources and show only the page name: `1. [DuncanSelig](../../Library/Material/Material2D/DuncanSelig.md)`.
+  Do not add qualifiers such as "material documentation" to the link text.
 
 Author names, journal names, years and a `doi:` prefix do not belong in the list.
 Put such detail in the page prose if it matters.

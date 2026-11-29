@@ -256,7 +256,7 @@ The elastic profile is scaled down uniformly because its modulus does not soften
 
 1. [10.1061/JSFEAQ.0001458](https://doi.org/10.1061/JSFEAQ.0001458)
 2. Soil Parameters for Geotechnical Engineering
-3. [DuncanSelig material documentation](../../Library/Material/Material2D/DuncanSelig.md)
-4. [BilinearDP material documentation](../../Library/Material/Material3D/DruckerPrager/BilinearDP.md)
-5. [NonlinearDruckerPrager documentation and fitting formulas](../../Library/Material/Material3D/DruckerPrager/NonlinearDruckerPrager.md)
-6. [Elastic2D material documentation](../../Library/Material/Material2D/Elastic2D.md)
+3. [DuncanSelig](../../Library/Material/Material2D/DuncanSelig.md)
+4. [BilinearDP](../../Library/Material/Material3D/DruckerPrager/BilinearDP.md)
+5. [NonlinearDruckerPrager](../../Library/Material/Material3D/DruckerPrager/NonlinearDruckerPrager.md)
+6. [Elastic2D](../../Library/Material/Material2D/Elastic2D.md)
