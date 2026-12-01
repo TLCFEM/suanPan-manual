@@ -1,6 +1,5 @@
 var command_8h =
 [
-    [ "SUANPAN_DATE", "da/d46/group___utility.html#ga5b686a4b3a56a7cf377de94aa5b5fdf7", null ],
     [ "execute_command", "da/d46/group___utility.html#ga29875cea1380a47e8959daed7b4c703d", null ],
     [ "get_history_path", "da/d46/group___utility.html#ga88f709bce8b99606b3343d743a9f5d78", null ],
     [ "normalise_command", "da/d46/group___utility.html#gad636cd2c3e26739cb18a91d22e7430f3", null ],
