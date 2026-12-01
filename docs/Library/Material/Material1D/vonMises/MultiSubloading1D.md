@@ -94,3 +94,25 @@ material MultiSubloading1D 1 2E5 \
 
 materialTest1D 1 1E-4 100 200 200
 ```
+
+## Accuracy
+
+```py
+from plugins import ErrorLine
+# note: the dependency `ErrorLine` can be found in the following link
+# https://github.com/TLCFEM/suanPan-manual/blob/dev/plugins/scripts/ErrorLine.py
+
+with ErrorLine(
+    """material MultiSubloading1D 1 2E5 \
+200 10 50 10 \
+200 10 50 10 \
+8E2 0. \
+-back 10 .6 -back 1E2 .3 -back 5E2 .1 \
+-core 10 .3 -core 1E2 .4""",
+    ref_strain=200 / 2E5,
+    ref_stress=200,
+) as error_map:
+    error_map.contour("multisubloading1d", center=-5, size=5, type={"abs"})
+```
+
+![accuracy analysis](multisubloading1d.abs.error.svg)

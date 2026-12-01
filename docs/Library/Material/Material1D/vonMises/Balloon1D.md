@@ -96,3 +96,36 @@ A saturation bound of unity with a positive rate is the usual choice for the cyc
 The split ratio $$k_r$$ is dimensionless and controls how quickly the memory effect develops; a small value makes the transition sharp.
 The three-dimensional counterpart [Balloon](../../Material3D/vonMises/Balloon.md) uses the same parameters and should give the same uniaxial response.
 Because the model uses the logarithmic evolution of $$z$$, it inherits the smooth elastic--plastic transition and the need for a converged local Newton solution from [`Subloading1D`](Subloading1D.md).
+
+## Accuracy
+
+```py
+from plugins import ErrorLine
+# note: the dependency `ErrorLine` can be found in the following link
+# https://github.com/TLCFEM/suanPan-manual/blob/dev/plugins/scripts/ErrorLine.py
+
+young_modulus = 200
+yield_stress = 0.4
+
+with ErrorLine(
+    rf"""
+material Balloon1D 1 \
+{young_modulus} .2 1e2 2 \
+4E3 0 -3.6E3 5e2 \
+{yield_stress} {0.02 * young_modulus} 0 0 \
+0 0 .1 2e2 \
+{0.2 * yield_stress} {0.02 * young_modulus} 0 0 \
+0 0 {0.1 * yield_stress} 10 \
+0 \
+-fc 1. 5E0 \
+-na 1. 1E2 \
+-na 90. 0 \
+-nd .8 1E2
+""",
+    ref_strain=yield_stress / young_modulus,
+    ref_stress=yield_stress,
+) as error_map:
+    error_map.contour("balloon1d", center=-5, size=5, type={"abs"})
+```
+
+![accuracy analysis](balloon1d.abs.error.svg)

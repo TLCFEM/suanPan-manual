@@ -181,3 +181,23 @@ materialtest1d 1 1E-3 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 80
 - [10.1061/JMCEA3.0002106](https://doi.org/10.1061/JMCEA3.0002106)
 - Random vibration of hysteretic, degrading systems
 - [10.1061/(ASCE)0733-9399(1985)111:8(1010)](https://doi.org/10.1061/(ASCE)0733-9399(1985)111:8(1010))
+
+## Accuracy
+
+```py
+from plugins import ErrorLine
+# note: the dependency `ErrorLine` can be found in the following link
+# https://github.com/TLCFEM/suanPan-manual/blob/dev/plugins/scripts/ErrorLine.py
+
+young_modulus = 2e5
+yield_stress = 4e2
+
+with ErrorLine(
+    f"material BWBN 1 {young_modulus} {yield_stress} 0 .5 1. 1. 1E0 1. 0. 1. 0. 0. 0. 0. 0. 1. 0.",
+    ref_strain=yield_stress / young_modulus,
+    ref_stress=yield_stress,
+) as error_map:
+    error_map.contour("bwbn", center=-5, size=5, type={"abs"})
+```
+
+![accuracy analysis](bwbn.abs.error.svg)

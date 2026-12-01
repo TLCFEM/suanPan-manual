@@ -106,3 +106,23 @@ materialTest1D 1 1E-3 10 20 30 40 50 60 30
 - Forced vibration of mechanical systems with hysteresis
 - [10.1061/JMCEA3.0002106](https://doi.org/10.1061/JMCEA3.0002106)
 - Random vibration of hysteretic, degrading systems
+
+## Accuracy
+
+```py
+from plugins import ErrorLine
+# note: the dependency `ErrorLine` can be found in the following link
+# https://github.com/TLCFEM/suanPan-manual/blob/dev/plugins/scripts/ErrorLine.py
+
+young_modulus = 2e5
+yield_stress = 4e2
+
+with ErrorLine(
+    f"material BoucWen 1 {young_modulus} {yield_stress} .01 1E-1 2",
+    ref_strain=yield_stress / young_modulus,
+    ref_stress=yield_stress,
+) as error_map:
+    error_map.contour("boucwen", center=-5, size=5, type={"abs"})
+```
+
+![accuracy analysis](boucwen.abs.error.svg)

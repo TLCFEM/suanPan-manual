@@ -177,3 +177,20 @@ materialTest1D 1 -1E-5 300 90 150 90 150 90 150 90 150 90 150 90 150 90 150
 ```
 
 ![cyclic](K4.EX5.svg)
+
+## Accuracy
+
+```py
+from plugins import ErrorLine
+# note: the dependency `ErrorLine` can be found in the following link
+# https://github.com/TLCFEM/suanPan-manual/blob/dev/plugins/scripts/ErrorLine.py
+
+with ErrorLine(
+    "material ConcreteK4 1 3E4 .05 .01 .01 3. 10. 2E-3 .7 1. 1.",
+    ref_strain=2E-3,
+    ref_stress=10.0,
+) as error_map:
+    error_map.contour("concretek4", center=-1, size=1, type={"abs"})
+```
+
+![accuracy analysis](concretek4.abs.error.svg)
