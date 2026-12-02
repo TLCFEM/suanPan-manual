@@ -379,7 +379,7 @@ for _, row in section_table.iterrows():
 
 
 ```python
-fig = plt.figure(figsize=(15, 10), tight_layout=True)
+fig = plt.figure(figsize=(50, 20), tight_layout=True)
 
 
 def plot(title, index):
