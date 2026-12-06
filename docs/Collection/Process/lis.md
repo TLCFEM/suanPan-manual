@@ -12,6 +12,13 @@ set system_solver lis [1]
 
 The [`Lis`](https://www.ssisc.org/lis/) library is used to provide the functionality.
 
+If no options are given, the default is
+
+```text
+set sparse_mat true
+set system_solver lis -i fgmres -p ilut -iluc_drop 1e-3 -iluc_rate 3 -ilu_pivot_tol 1e-12
+```
+
 `Lis` provides a wide variety of iterative solvers and preconditioners.
 Not all of them yield good performance.
 Whether it is faster than a direct solver depends on the problem.

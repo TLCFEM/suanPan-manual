@@ -243,17 +243,18 @@ set color_model none
 
 Finding the **minimum** chromatic number is an NP-hard problem.
 The goal, however, is to find a number small enough to make good use of parallelism.
-The [Welsh-Powell](https://doi.org/10.1093/comjnl/10.1.85) algorithm is implemented.
-It is a sequential algorithm that may be slow on large problems.
-The [maximum independent set](https://en.wikipedia.org/wiki/Maximal_independent_set) algorithm is also available.
-It outperforms the Welsh-Powell algorithm on large models because it is parallelised.
+The `MIS` algorithm is the default and uses the degree-ordered greedy [Welsh-Powell](https://doi.org/10.1093/comjnl/10.1.85) coloring.
+The `WP` value is accepted as an alias of `MIS`.
+The `JP` algorithm implements the parallel [Jones-Plassmann](https://doi.org/10.1137/0914041) coloring.
 To switch, use the following command.
 
 ```
 # default to MIS algorithm
 set color_model MIS
-# switch to WP algorithm
+# WP is an alias of MIS
 set color_model WP
+# switch to JP algorithm
+set color_model JP
 ```
 
 Depending on the problem setup, such coloring may or may not improve performance.

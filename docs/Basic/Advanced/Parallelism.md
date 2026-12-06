@@ -101,30 +101,35 @@ suanPan solves this **without locks or atomics** on the hot path by partitioning
 Within a colour, element DOF encodings are pairwise disjoint, so their `+=` contributions to the global stiffness/resistance cannot collide.
 Colours are processed **sequentially**; elements *within* a colour are processed **concurrently** via oneTBB.
 
-This is formalised in `Toolbox/sort_color.hpp` (`sort_color_wp` weighted-priority and `sort_color_mis` maximal-independent-set variants) and driven by `Domain::assign_color()` (`Domain/Domain.cpp:919-945`):
+This is formalised in `Toolbox/graph.hpp`, which provides a compact CSR graph together with reverse Cuthill--McKee (RCM) ordering and colouring routines: `suanpan::color_mis` implements the degree-ordered Welsh--Powell greedy colouring and `suanpan::color_jp` implements the Jones--Plassmann parallel colouring.
+`Domain::assign_color()` (`Domain/Domain.cpp:911-935`) selects the colouring routine from `color_model`:
 
 ```cpp
 int Domain::assign_color() {
     if(ColorMethod::OFF != color_model) {
-        const auto color_algorithm = ColorMethod::WP == color_model ? sort_color_wp<unsigned> : sort_color_mis<unsigned>;
         const auto [element_map, element_register] = get_element_connectivity(false);
-        color_map = color_algorithm(element_register);
+        color_map = ColorMethod::JP == color_model ? suanpan::color_jp(element_register) : suanpan::color_mis(element_register);
         suanpan::for_all(color_map, [&](std::vector<unsigned>& color) { /* map back to tags */ });
     }
     // ...sparse preallocation via std::transform_reduce(par_unseq)...
 }
 ```
 
-`get_element_connectivity` (`Domain.cpp:822-848`) builds the element↔node incidence graph using the **concurrent containers** defined in `Toolbox/container.h`, which swap in oneTBB types when `SUANPAN_MT` is set:
+`get_element_connectivity` (`Domain.cpp:815-840`) builds the element adjacency lists by grouping elements per node, appending each node's element pool to every member element with `suanpan::append_to`, and compressing the result into a CSR graph with `graph::from_adjacency`:
 
 ```cpp
-// Toolbox/container.h  (SUANPAN_MT branch)
-template<typename T> using vector       = tbb::concurrent_vector<T>;
-template<typename T> using set          = tbb::concurrent_set<T>;
-template<typename T> using unordered_set= tbb::concurrent_unordered_set<T, std::hash<T>>;
-template<typename T, typename D> using map         = tbb::concurrent_map<T, D, std::hash<T>>;
-template<typename T, typename D> using unordered_map = tbb::concurrent_unordered_map<T, D, std::hash<T>>;
+std::unordered_map<uword, std::vector<unsigned>> node_register;
+// ...
+for(const auto idx : t_element->get_node_encoding()) node_register[idx].emplace_back(element_tag);
+// ...
+std::vector<std::vector<unsigned>> adjacency(element_tag);
+for(const auto& elements : node_register | std::views::values)
+    for(const auto idx : elements) suanpan::append_to(adjacency[idx], elements);
+return {std::move(element_map), suanpan::graph<unsigned>::from_adjacency(std::move(adjacency))};
 ```
+
+`graph::from_adjacency` sorts and deduplicates every adjacency row before building the CSR offsets.
+`Domain::reorder_dof()` (`Domain.cpp:862-909`) also builds this graph and calls `suanpan::rcm` for the DOF renumbering.
 
 ### 3.2 Visualising the shared-memory data flow
 
@@ -135,8 +140,8 @@ Parallel (oneTBB) sections are highlighted.
 flowchart TD
     subgraph Setup
         A[Model input: nodes, elements, materials]
-        B[reorder_dof → RCM renumbering<br/>parallel via suanpan::for_all]
-        C[assign_color → element colouring<br/>concurrent containers + parallel sort/for_each]
+        B[reorder_dof → RCM renumbering<br/>CSR graph via suanpan::rcm]
+        C[assign_color → element colouring<br/>CSR graph + MIS/JP colouring]
         D[sparse preallocation<br/>std::transform_reduce par_unseq]
         A --> B --> C --> D
     end
@@ -184,7 +189,7 @@ flowchart TD
 | Element ↔ element race during assembly | Colour invariant (disjoint DOFs per colour) |
 | Element status update race | Per-element private state; only reads shared inputs |
 | Failure-code aggregation | `std::atomic_int` (`DomainState.cpp:501, 509`) |
-| Element connectivity building | oneTBB concurrent containers (`Toolbox/container.h`) |
+| Element connectivity building | `std::unordered_map` + `suanpan::append_to` → CSR `graph::from_adjacency` (`Domain.cpp:815-840`) |
 | Out-of-band cross-thread edits (constraints, loads, recorders) | `std::vector<std::mutex> global_mutex{20}` (`Factory.hpp:171`) — *separate* from the colour-safe hot path |
 | Logging | `suanpan::print_mutex` (`suanPan.h:259`) |
 
@@ -307,7 +312,8 @@ comm_world.allreduce(mpl::min<IT>(), error);                  // cross-rank erro
 For eigenproblems under `SUANPAN_DISTRIBUTED`, `Solver/Arnoldi.cpp` dispatches to the parallel ARPACK wrapper `eig_solve` in `Toolbox/eigen_parpack.cpp`.
 The wrapper uses `pdsaupd_`/`pdseupd_` over `MPI_COMM_WORLD`.
 
-Not every feature is distributed: `ArcLength.cpp:30-33` explicitly rejects distributed execution, while `Buckle.cpp:31-33` and `Frequency.cpp:31-33` warn that some backends may run independently per rank.
+`ArcLength.cpp:51-61` supports distributed execution by selecting `MUMPS` for sparse storage and `LAPACK` (ScaLAPACK) for dense storage, both of which report the determinant sign.
+`Buckle.cpp:30-33` and `Frequency.cpp:30-33` warn that some backends may run independently per rank.
 
 ### 4.4 MPI init & coordination
 
@@ -349,15 +355,17 @@ flowchart TB
 | Concern | File | Symbol / line |
 |---|---|---|
 | MT switch & primitives | `suanPan.h:184-192` | `SUANPAN_MT`, `suanpan_sort`, `suanpan_for_each` |
-| `for_all` wrapper | `suanPan.h:373-375` | `suanpan::for_all` |
-| Indexed parallel-for | `Toolbox/utility.h:41-50` | `suanpan::for_each` (affinity partitioner) |
-| Concurrent containers | `Toolbox/container.h:32-46` | `suanpan::vector/set/map/...` |
-| Colouring algorithms | `Toolbox/sort_color.hpp:37,84` | `sort_color_wp`, `sort_color_mis` |
-| Colouring driver | `Domain/Domain.cpp:919-945` | `Domain::assign_color` |
+| `for_all` wrapper | `suanPan.h:378-380` | `suanpan::for_all` |
+| Indexed parallel-for | `Toolbox/utility.h:65-71` | `suanpan::for_each` |
+| Concurrent containers | `Toolbox/container.h:32-43` | `suanpan::vector/set/map/...` |
+| Graph utilities | `Toolbox/graph.hpp` | `suanpan::graph`, `graph::from_adjacency` |
+| RCM ordering | `Toolbox/graph.hpp:147` | `suanpan::rcm` |
+| Colouring algorithms | `Toolbox/graph.hpp:214,241` | `suanpan::color_mis`, `suanpan::color_jp` |
+| Colouring driver | `Domain/Domain.cpp:911-935` | `Domain::assign_color` |
 | Global assembly | `Domain/DomainState.cpp` | `assemble_resistance` (128), `assemble_matrix` family, `update_trial_status` (497) |
 | Lock-free scatter | `Domain/Factory.hpp:1466-1489` | `assemble_matrix_helper` → `unsafe_at` |
 | Sparse storage | `Domain/MetaMat/triplet_form.hpp`, `csr_form.hpp`, `csc_form.hpp` | COO → CSC, `suanpan_sort` |
-| Parallel STL | `Toolbox/utility.h:52-93`, `Domain.cpp:936` | `std::execution::par` / `par_unseq` |
+| Parallel STL | `Toolbox/utility.h:52-93`, `Domain.cpp:926-928` | `std::execution::par` / `par_unseq` |
 
 ### Distributed memory (MPI)
 | Concern | File | Symbol / line |
@@ -377,15 +385,15 @@ flowchart TB
 ### Problem-specific distributed guards
 | File | Behaviour |
 |---|---|
-| `Step/ArcLength.cpp:30-33` | rejects distributed execution |
-| `Step/Buckle.cpp:31-33`, `Step/Frequency.cpp:31-33` | warns; may run per-rank |
+| `Step/ArcLength.cpp:51-61` | forces `MUMPS` (sparse) or `LAPACK` (dense) so `sign_det()` is available |
+| `Step/Buckle.cpp:30-33`, `Step/Frequency.cpp:30-33` | warns; may run per-rank |
 
 ---
 
 ## 7. Summary
 
 1. **Shared-memory parallelism** (`SUANPAN_MT`, oneTBB) parallelises the element computation and global assembly **coarse-grained over elements**, with correctness guaranteed by a **graph-colouring invariant** that makes cross-element writes to shared global storage collision-free by construction — no locks or atomics on the hot path.
-   Concurrent containers, `parallel_for`/`parallel_for_each`/`parallel_sort`, and a static `affinity_partitioner` provide the threading substrate; parallel STL (`par`/`par_unseq`) backs a few reduction/preallocation helpers.
+   Concurrent containers, `parallel_for`/`parallel_for_each`/`parallel_sort`, and parallel STL (`par`/`par_unseq`) provide the threading substrate.
 
 2. **Distributed-memory parallelism** (`SUANPAN_DISTRIBUTED`, MPI via MPL) partitions elements over ranks and reconciles the partial systems with **`allreduce`** (exact-sum of local vectors/matrices) so every rank holds the identical global system.
    The system is solved by **distributed backends** — ScaLAPACK/ezp (`pgesv`/`pposv`/`pgbsv`/`ppbsv`) for dense, MKL PARDISO / MUMPS / LIS for sparse, P-ARPACK for eigenproblems — and the result is **broadcast back** via `bcast_from_root`.

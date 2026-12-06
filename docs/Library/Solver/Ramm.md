@@ -61,8 +61,10 @@ set system_solver LAPACK
 
 ### With MPI
 
-`ArcLength` steps are rejected in distributed builds.
-A `Ramm` solver used in a static step needs sparse storage with `MUMPS`, the only distributed container implementing `sign_det()`.
+Distributed builds are supported.
+An `ArcLength` step forces `MUMPS` for sparse storage and `LAPACK` (ScaLAPACK) for dense storage, because both distributed containers implement `sign_det()`.
+Explicit solver selection is therefore unnecessary for an `ArcLength` step.
+A `Ramm` solver used in another static step needs one of these containers, for example
 
 ```text
 set sparse_mat 1

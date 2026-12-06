@@ -52,7 +52,7 @@ set fixed_step_size (1)
 
 1. A [`Ramm`](../Solver/Ramm.md) solver with default parameters is automatically enabled if no valid `Ramm` solver is defined.
    Not all storage schemes are supported; please check `Ramm` documentation.
-2. Distributed computation is not supported.
+2. Distributed computation is supported with the solver mapping described below.
 
 ## Storage and Solver Compatibility
 
@@ -65,7 +65,16 @@ set fixed_step_size (1)
 | sparse | `set sparse_mat true` | `SuperLU` &rarr; `d(s)gssv` |
 
 - `Ramm` is forced; it needs `sign_det()`.
-- `sign_det()` is implemented by dense LAPACK containers and banded SPIKE/CUDA containers, not by `SparseMatSuperLU`.
-- `CUDA` is reset to `LAPACK` outside banded storage; any sparse solver name is reset to `SuperLU`.
-- Symm. storage reports a positive determinant sign and needs a positive definite tangent.
-- Distributed builds are rejected by `ArcLength::initialize()`.
+- `sign_det()` is implemented by dense LAPACK containers, banded SPIKE/CUDA containers, distributed dense ScaLAPACK containers, and distributed sparse MUMPS containers.
+- `CUDA` is reset to `LAPACK` outside banded storage; on single-node builds any sparse solver name is reset to `SuperLU`.
+- On single-node builds, symmetric storage reports a positive determinant sign and needs a positive definite tangent.
+
+## Distributed Storage and Solver Compatibility
+
+In a distributed build, `ArcLength` selects `MUMPS` for sparse storage and `LAPACK` (ScaLAPACK) for all dense storage; the `system_solver` setting is overridden.
+Both provide `sign_det()`.
+
+| storage | configuration | solver |
+|---|---|---|
+| dense | `set sparse_mat false` | `LAPACK` &rarr; ScaLAPACK |
+| sparse | `set sparse_mat true` | `MUMPS` |
