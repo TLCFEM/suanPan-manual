@@ -1,0 +1,28 @@
+var classsuanpan_1_1math_1_1_quaternion =
+[
+    [ "Quaternion", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#abcc01358aada56ea5f0db4da18aaf77d", null ],
+    [ "Quaternion", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#afc64be228671e575c402aa0f85465b75", null ],
+    [ "Quaternion", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a6bfa50e5ae5aae8d0e9715703fcb407d", null ],
+    [ "Quaternion", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#af51d651eac8d1aed13b0382c31d5bbca", null ],
+    [ "conj", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a9859f5c5b332dc905d78a3d7015a3bef", null ],
+    [ "imag", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a8f5748e42fc586e4ebab3d9500a63996", null ],
+    [ "inv", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#ad0ce9002334827f3820db943e1ad248c", null ],
+    [ "norm", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a536f7d9bf21807acd319d8b760eb61cc", null ],
+    [ "normalise", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#aa3daf744861941362dc16267e5c84d8f", null ],
+    [ "operator*", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a3b70f103d5841b859be1dda2926dda3b", null ],
+    [ "operator*", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a58820b47413b5adbb5b0a49fecf878c7", null ],
+    [ "operator*=", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a7624d57ec46849a86242d290cc6ef914", null ],
+    [ "operator+", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a0f305bf7e238720414f97222f0d4b31d", null ],
+    [ "operator+=", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a4384adb6460615a1aa88179173eba0ad", null ],
+    [ "operator-", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a4d994e80891b2cedf01398169783eb94", null ],
+    [ "operator-=", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a607af0045996d278a3d723564f3798a8", null ],
+    [ "operator/", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#af5e3cf636bc5c759c2e424b9eb670461", null ],
+    [ "operator/=", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a7cd65fffd35a79a0fc0af906f05561a2", null ],
+    [ "print", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#acf51020c9de27c7ef516800773611e73", null ],
+    [ "real", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a16006790960e6adf7729195c29f8453b", null ],
+    [ "to_mat", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#afc764f853e3d89fcc13b8a9d16902402", null ],
+    [ "to_pseudo", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a649e2ba70e61a09a95aa96d5128bf326", null ],
+    [ "operator-", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a96accce27f8a3588a866e44492a4bc80", null ],
+    [ "operator-", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a852b28308d60cd5a092067f15889e419", null ],
+    [ "operator==", "d9/dd1/classsuanpan_1_1math_1_1_quaternion.html#a56566fea46fa2e7fa1415106722d954a", null ]
+];

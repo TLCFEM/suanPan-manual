@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" id="main" onload="init(evt)"><style>.edge,.node,[data-mouse-over-selected=false]{opacity:.7}.edge.selected,.node.selected,[data-mouse-over-selected=true]{opacity:1}.edge:hover path{stroke:red}.edge:hover polygon{stroke:red;fill:red}</style><defs><g id="zoomPlus"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomplus.mouseover" end="zoomplus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8M0-4v8" pointer-events="none"/></g><g id="zoomMin"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomminus.mouseover" end="zoomminus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8" pointer-events="none"/></g><g id="arrowUp" transform="translate(30 24)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowRight" transform="rotate(90 3.5 39.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowDown" transform="matrix(-1 0 0 -1 30 48)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowLeft" transform="rotate(-90 26.5 9.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><circle id="rim" cx="0" cy="0" r="7"/><circle id="rim2" cx="0" cy="0" r="3.5"/><use xlink:href="#rim2" id="resetDef" fill="#404040"><set attributeName="fill" begin="reset.mouseover" end="reset.mouseout" to="#808080"/></use></defs><script type="application/ecmascript">var viewWidth = 587;
+var viewHeight = 415;
+var sectionId = &apos;dynsection-22&apos;;</script><script xlink:href="../../svg.min.js" type="application/ecmascript"/><svg id="graph" class="graph"><g id="viewport"><title>BSpline::evaluate_span</title><g id="Node000001" class="node"><title>Node1</title><a xlink:title="Algorithm A2.1." id="a_Node000001">
+<path fill="#999" stroke="#666" d="M579-190.5H414.5v21.5H579z"/>
+<text xml:space="preserve" x="496.75" y="-176.05" font-family="Consolas" font-size="11" text-anchor="middle">BSpline::evaluate_span</text>
+</a></g><g id="Node000002" class="node"><title>Node2</title><a xlink:href="../../dd/dd9/class_b_spline.html#a19fb897e1ca879f054cf769c70a2141c" xlink:title="Algorithm A2.2." id="a_Node000002" target="_top">
+<path fill="#fff" stroke="#666" d="M378.5-282.5H207.25v21.5H378.5z"/>
+<text xml:space="preserve" x="292.88" y="-268.05" font-family="Consolas" font-size="11" text-anchor="middle">BSpline::evaluate_basis</text>
+</a></g><g id="edge1_Node000001_Node000002" class="edge"><title>Node1-&gt;Node2</title><a id="a_edge1_Node000001_Node000002">
+<path fill="none" stroke="#63b8ff" d="M462.88-195.92c-23.4-11.39-55.67-26.88-84.38-39.83-19.06-8.6-40.78-17.83-57.44-24.79"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m464.16-199.19 7.45 7.54-10.52-1.25z"/>
+</a></g><g id="Node000003" class="node"><title>Node3</title><a xlink:href="../../dd/dd9/class_b_spline.html#a40e1b0e3227c161bc8799dca0de8cc34" xlink:title="Algorithm A3.1." id="a_Node000003" target="_top">
+<path fill="#fff" stroke="#666" d="M171.25-406.5H0v21.5h171.25z"/>
+<text xml:space="preserve" x="85.62" y="-392.05" font-family="Consolas" font-size="11" text-anchor="middle">BSpline::evaluate_point</text>
+</a></g><g id="edge13_Node000001_Node000003" class="edge"><title>Node1-&gt;Node3</title><a id="a_edge13_Node000001_Node000003">
+<path fill="none" stroke="#63b8ff" d="M485.69-200.53c-17.16-33.08-55.3-97.34-107.19-130.22-62.27-39.46-145.26-55.14-206.83-61.29"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m488.64-202.45 1.37 10.51-7.63-7.36z"/>
+</a></g><g id="Node000004" class="node"><title>Node4</title><a xlink:href="../../dd/dd9/class_b_spline.html#aab79b92ac7e033bfc942bc2ea905c241" id="a_Node000004" target="_top">
+<path fill="#fff" stroke="#666" d="M171.25-367.25H0v35h171.25z"/>
+<text xml:space="preserve" x="8" y="-352.8" font-family="Consolas" font-size="11">BSpline::evaluate_shape</text>
+<text xml:space="preserve" x="85.62" y="-339.3" font-family="Consolas" font-size="11" text-anchor="middle">_function</text>
+</a></g><g id="edge15_Node000001_Node000004" class="edge"><title>Node1-&gt;Node4</title><a id="a_edge15_Node000001_Node000004">
+<path fill="none" stroke="#63b8ff" d="M480.98-199.61c-20.17-25.58-58.85-69.46-102.48-92.14-64.52-33.54-146.32-47.73-206.9-53.71"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m483.53-202.04 3.32 10.06-8.87-5.79z"/>
+</a></g><g id="Node000007" class="node"><title>Node7</title><a xlink:href="../../dd/dd9/class_b_spline.html#ab79bf8868b417c0553da9f3dd9775bcb" id="a_Node000007" target="_top">
+<path fill="#fff" stroke="#666" d="M151-234.5H20.25v21.5H151z"/>
+<text xml:space="preserve" x="85.62" y="-220.05" font-family="Consolas" font-size="11" text-anchor="middle">BSpline::~BSpline</text>
+</a></g><g id="edge19_Node000001_Node000007" class="edge"><title>Node1-&gt;Node7</title><a id="a_edge19_Node000001_Node000007">
+<path fill="none" stroke="#63b8ff" d="M402.85-190.09c-8.23-.9-16.44-1.8-24.35-2.66-78.14-8.48-168.08-18-227.24-24.22"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m403.01-193.59 9.56 4.57-10.33 2.38z"/>
+</a></g><g id="Node000008" class="node"><title>Node8</title><a xlink:href="../../dd/dd9/class_b_spline.html#a7b95f92e7fde18641265642f9f9aa0b8" xlink:title="Algorithm A2.3." id="a_Node000008" target="_top">
+<path fill="#fff" stroke="#666" d="M378.5-151.25H207.25v35H378.5z"/>
+<text xml:space="preserve" x="215.25" y="-136.8" font-family="Consolas" font-size="11">BSpline::evaluate_basis</text>
+<text xml:space="preserve" x="292.88" y="-123.3" font-family="Consolas" font-size="11" text-anchor="middle">_derivative</text>
+</a></g><g id="edge7_Node000001_Node000008" class="edge"><title>Node1-&gt;Node8</title><a id="a_edge7_Node000001_Node000008">
+<path fill="none" stroke="#63b8ff" d="M435.64-166.05c-19.71 4.49-41.93 9.55-62.82 14.31"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m434.62-169.41 10.53 1.19-8.97 5.63z"/>
+</a></g><g id="Node000009" class="node"><title>Node9</title><a xlink:href="../../dd/dd9/class_b_spline.html#a465358fe736bb85bde590d921e3d36a0" xlink:title="Algorithm A3.2." id="a_Node000009" target="_top">
+<path fill="#fff" stroke="#666" d="M171.25-195.25H0v35h171.25z"/>
+<text xml:space="preserve" x="8" y="-180.8" font-family="Consolas" font-size="11">BSpline::evaluate_point</text>
+<text xml:space="preserve" x="85.62" y="-167.3" font-family="Consolas" font-size="11" text-anchor="middle">_derivative</text>
+</a></g><g id="edge14_Node000001_Node000009" class="edge"><title>Node1-&gt;Node9</title><a id="a_edge14_Node000001_Node000009">
+<path fill="none" stroke="#63b8ff" d="m403.07-179.3-231.41 1.13"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m402.9-182.8 10.02 3.45-9.99 3.55z"/>
+</a></g><g id="Node000010" class="node"><title>Node10</title><a xlink:href="../../dd/dd9/class_b_spline.html#aefde6cf5af5cd2b5ce2aa809ca072f6b" id="a_Node000010" target="_top">
+<path fill="#fff" stroke="#666" d="M171.25-103.25H0v35h171.25z"/>
+<text xml:space="preserve" x="8" y="-88.8" font-family="Consolas" font-size="11">BSpline::evaluate_shape</text>
+<text xml:space="preserve" x="85.62" y="-75.3" font-family="Consolas" font-size="11" text-anchor="middle">_function_derivative</text>
+</a></g><g id="edge16_Node000001_Node000010" class="edge"><title>Node1-&gt;Node10</title><a id="a_edge16_Node000001_Node000010">
+<path fill="none" stroke="#63b8ff" d="M473.37-161.46c-22.47 17.22-58.84 42.05-94.87 53.71C311.3-86 231.02-81.39 171.68-81.71"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m471.17-164.18 10.03-3.42-5.71 8.93z"/>
+</a></g><g id="Node000011" class="node"><title>Node11</title><a xlink:href="../../d2/d7d/class_n_u_r_b_s.html#af0910e67e4d3f0a0854217dd9ff4404b" id="a_Node000011" target="_top">
+<path fill="#fff" stroke="#666" d="M164.5-50.25H6.75v35H164.5z"/>
+<text xml:space="preserve" x="14.75" y="-35.8" font-family="Consolas" font-size="11">NURBS::evaluate_shape</text>
+<text xml:space="preserve" x="85.62" y="-22.3" font-family="Consolas" font-size="11" text-anchor="middle">_function_derivative</text>
+</a></g><g id="edge17_Node000001_Node000011" class="edge"><title>Node1-&gt;Node11</title><a id="a_edge17_Node000001_Node000011">
+<path fill="none" stroke="#63b8ff" d="M479.49-160.02c-20.77 23.74-59.07 62.82-100.99 82.27-67.67 31.4-152.7 41.64-213.5 44.64"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m476.67-162.09 9.15-5.34-3.83 9.88z"/>
+</a></g><g id="Node000013" class="node"><title>Node13</title><a xlink:href="../../d5/d56/group___unit_test.html#gae30857c9357dc37260965cb14fd0bd32" id="a_Node000013" target="_top">
+<path fill="#fff" stroke="#666" d="M331.25-21.5H254.5V0h76.75z"/>
+<text xml:space="preserve" x="292.88" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">TEST_CASE</text>
+</a></g><g id="edge18_Node000001_Node000013" class="edge"><title>Node1-&gt;Node13</title><a id="a_edge18_Node000001_Node000013">
+<path fill="none" stroke="#63b8ff" d="M484.41-159.01C466.2-127.64 427.47-68.35 378.5-35.75c-14.03 9.34-31.62 15.27-47.13 18.99"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m481.26-160.55 7.97-6.98-1.87 10.42z"/>
+</a></g><g id="edge2_Node000002_Node000003" class="edge"><title>Node2-&gt;Node3</title><a id="a_edge2_Node000002_Node000003">
+<path fill="none" stroke="#63b8ff" d="M274.92-291.59c-21.6-23.95-61.24-63.69-103.67-85.16-6.05-3.06-12.58-5.63-19.25-7.79"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m277.54-293.91 3.99 9.81-9.24-5.18z"/>
+</a></g><g id="edge3_Node000002_Node000004" class="edge"><title>Node2-&gt;Node4</title><a id="a_edge3_Node000002_Node000004">
+<path fill="none" stroke="#63b8ff" d="M257.83-287.61c-23.94-10.86-56.88-25.21-86.58-36.14-7.5-2.76-15.45-5.47-23.35-8.04"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m259.14-290.86 7.64 7.34-10.55-.97z"/>
+</a></g><g id="Node000005" class="node"><title>Node5</title><a xlink:href="../../d5/d56/group___unit_test.html#gad6376a04da9e9ed7dd4d4d7274c1720e" id="a_Node000005" target="_top">
+<path fill="#fff" stroke="#666" d="M124-274.5H47.25v21.5H124z"/>
+<text xml:space="preserve" x="85.62" y="-260.05" font-family="Consolas" font-size="11" text-anchor="middle">TEST_CASE</text>
+</a></g><g id="edge4_Node000002_Node000005" class="edge"><title>Node2-&gt;Node5</title><a id="a_edge4_Node000002_Node000005">
+<path fill="none" stroke="#63b8ff" d="M195.7-268c-25.36.99-51.26 2-71.45 2.78"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m195.27-271.49 10.13 3.11-9.86 3.89z"/>
+</a></g><g id="Node000006" class="node"><title>Node6</title><a xlink:href="../../d5/d56/group___unit_test.html#ga66c80c0801618b812ad5956d615bb6f5" id="a_Node000006" target="_top">
+<path fill="#fff" stroke="#666" d="M124-314.5H47.25v21.5H124z"/>
+<text xml:space="preserve" x="85.62" y="-300.05" font-family="Consolas" font-size="11" text-anchor="middle">TEST_CASE</text>
+</a></g><g id="edge5_Node000002_Node000006" class="edge"><title>Node2-&gt;Node6</title><a id="a_edge5_Node000002_Node000006">
+<path fill="none" stroke="#63b8ff" d="M208.7-284.72c-29.3-4.57-60.8-9.48-84.46-13.17"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m208.96-288.22 9.34 5-10.42 1.92z"/>
+</a></g><g id="edge6_Node000002_Node000007" class="edge"><title>Node2-&gt;Node7</title><a id="a_edge6_Node000002_Node000007">
+<path fill="none" stroke="#63b8ff" d="M232.85-257.95c-31.17 7.29-68.94 16.13-98.29 22.99"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m232-261.34 10.54 1.13-8.94 5.68z"/>
+</a></g><g id="edge12_Node000008_Node000007" class="edge"><title>Node8-&gt;Node7</title><a id="a_edge12_Node000008_Node000007">
+<path fill="none" stroke="#63b8ff" d="M257.28-158.05c-23.35-15.38-55.38-34.58-86.03-46.7-7.56-2.99-15.7-5.56-23.83-7.76"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m259.1-161.03 6.36 8.47-10.25-2.66z"/>
+</a></g><g id="edge8_Node000008_Node000009" class="edge"><title>Node8-&gt;Node9</title><a id="a_edge8_Node000008_Node000009">
+<path fill="none" stroke="#63b8ff" d="M196.96-154.1c-8.84-1.89-17.76-3.8-26.49-5.68"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m197.57-157.55 9.05 5.52-10.52 1.33z"/>
+</a></g><g id="edge9_Node000008_Node000010" class="edge"><title>Node8-&gt;Node10</title><a id="a_edge9_Node000008_Node000010">
+<path fill="none" stroke="#63b8ff" d="M203.97-113.19c-13.43 3.14-27.2 6.36-40.38 9.44"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m203.15-116.59 10.53 1.13-8.94 5.68z"/>
+</a></g><g id="edge10_Node000008_Node000011" class="edge"><title>Node8-&gt;Node11</title><a id="a_edge10_Node000008_Node000011">
+<path fill="none" stroke="#63b8ff" d="M257.49-109.56c-23.48 15.73-55.75 35.84-86.24 49.81-7.15 3.28-14.81 6.32-22.49 9.09"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m255.5-112.43 10.24-2.72-6.31 8.51z"/>
+</a></g><g id="Node000012" class="node"><title>Node12</title><a xlink:href="../../d5/d56/group___unit_test.html#ga7fb13639a3c92eb7e3bdcaf0a8805bb0" id="a_Node000012" target="_top">
+<path fill="#fff" stroke="#666" d="M124-142.5H47.25v21.5H124z"/>
+<text xml:space="preserve" x="85.62" y="-128.05" font-family="Consolas" font-size="11" text-anchor="middle">TEST_CASE</text>
+</a></g><g id="edge11_Node000008_Node000012" class="edge"><title>Node8-&gt;Node12</title><a id="a_edge11_Node000008_Node000012">
+<path fill="none" stroke="#63b8ff" d="M195.7-132.81c-25.36.24-51.26.5-71.45.69"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m195.36-136.31 10.04 3.4-9.97 3.6z"/>
+</a></g></g></svg><g id="navigator" fill="#404254"><path fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width=".5" d="M0 0h60v60H0z"/><use xlink:href="#zoomPlus" id="zoomplus" x="17" y="9" onmousedown="handleZoom(evt,'in')"/><use xlink:href="#zoomMin" id="zoomminus" x="42" y="9" onmousedown="handleZoom(evt,'out')"/><use xlink:href="#resetDef" id="reset" x="30" y="36" onmousedown="handleReset()"/><use xlink:href="#arrowUp" id="arrowup" x="0" y="0" onmousedown="handlePan(0,-1)"/><use xlink:href="#arrowRight" id="arrowright" x="0" y="0" onmousedown="handlePan(1,0)"/><use xlink:href="#arrowDown" id="arrowdown" x="0" y="0" onmousedown="handlePan(0,1)"/><use xlink:href="#arrowLeft" id="arrowleft" x="0" y="0" onmousedown="handlePan(-1,0)"/></g><svg height="30" preserveAspectRatio="xMaxYMin meet" viewBox="0 0 15 15"><a xlink:href="class_b_spline_a44287ece0e01c72f04d2ecfe7eeb7c31_icgraph_org.svg" id="arrow_out" target="_base" transform="scale(.3)">
+   <rect id="button" width="38" height="38" x="6" y="6" fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width="1" rx="5" ry="5"/>
+   <path id="arrow" d="M11.5 31.437c.44-11.34 10.543-20.114 20.659-9.458l4.91-4.733.02 14.754-14.929-.022 4.838-4.838c-8.47-8.876-13.706-1.91-15.498 4.297" style="fill:#404040"/>
+  </a></svg><script type="application/ecmascript"><![CDATA[
+document.addEventListener('DOMContentLoaded', (event) => {
+  highlightEdges();
+  highlightAdjacentNodes();
+});
+]]></script></svg>

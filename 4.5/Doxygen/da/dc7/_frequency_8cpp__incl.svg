@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" id="main" onload="init(evt)"><style>.edge,.node,[data-mouse-over-selected=false]{opacity:.7}.edge.selected,.node.selected,[data-mouse-over-selected=true]{opacity:1}.edge:hover path{stroke:red}.edge:hover polygon{stroke:red;fill:red}</style><defs><g id="zoomPlus"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomplus.mouseover" end="zoomplus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8M0-4v8" pointer-events="none"/></g><g id="zoomMin"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomminus.mouseover" end="zoomminus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8" pointer-events="none"/></g><g id="arrowUp" transform="translate(30 24)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowRight" transform="rotate(90 3.5 39.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowDown" transform="matrix(-1 0 0 -1 30 48)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowLeft" transform="rotate(-90 26.5 9.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><circle id="rim" cx="0" cy="0" r="7"/><circle id="rim2" cx="0" cy="0" r="3.5"/><use xlink:href="#rim2" id="resetDef" fill="#404040"><set attributeName="fill" begin="reset.mouseover" end="reset.mouseout" to="#808080"/></use></defs><script type="application/ecmascript">var viewWidth = 1270;
+var viewHeight = 375;
+var sectionId = &apos;dynsection-0&apos;;</script><script xlink:href="../../svg.min.js" type="application/ecmascript"/><svg id="graph" class="graph"><g id="viewport"><title>Step/Frequency.cpp</title><g id="Node000001" class="node"><title>Node1</title><a id="a_Node000001">
+<path fill="#999" stroke="#666" d="M576-366.5H438.5v21.5H576z"/>
+<text xml:space="preserve" x="507.25" y="-352.05" font-family="Consolas" font-size="11" text-anchor="middle">Step/Frequency.cpp</text>
+</a></g><g id="Node000002" class="node"><title>Node2</title><a xlink:href="../../d1/d22/_frequency_8h.html" id="a_Node000002" target="_top">
+<path fill="#fff" stroke="#666" d="M615.38-309h-90.26v21.5h90.26z"/>
+<text xml:space="preserve" x="570.25" y="-294.55" font-family="Consolas" font-size="11" text-anchor="middle">Frequency.h</text>
+</a></g><g id="edge1_Node000001_Node000002" class="edge"><title>Node1-&gt;Node2</title><a id="a_edge1_Node000001_Node000002">
+<path fill="none" stroke="#63b8ff" d="M518.81-344.57c8.79 7.74 21.1 18.59 31.48 27.73"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m552.44-319.6 5.19 9.23-9.81-3.98z"/>
+</a></g><g id="Node000025" class="node"><title>Node25</title><a xlink:href="../../dc/df2/_domain_base_8h.html" id="a_Node000025" target="_top">
+<path fill="#fff" stroke="#666" d="M760.38-251.5H616.12v21.5h144.26z"/>
+<text xml:space="preserve" x="688.25" y="-237.05" font-family="Consolas" font-size="11" text-anchor="middle">Domain/DomainBase.h</text>
+</a></g><g id="edge28_Node000001_Node000025" class="edge"><title>Node1-&gt;Node25</title><a id="a_edge28_Node000001_Node000025">
+<path fill="none" stroke="#63b8ff" d="M545.38-344.5c23.92 7.52 54.7 19.27 78.87 35.5 19.76 13.27 38.01 33.6 49.93 48.44"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m676.74-262.97 3.38 10.04-8.91-5.74z"/>
+</a></g><g id="Node000032" class="node"><title>Node32</title><a xlink:href="../../dd/d57/_arnoldi_8h.html" id="a_Node000032" target="_top">
+<path fill="#fff" stroke="#666" d="M507.25-309h-124v21.5h124z"/>
+<text xml:space="preserve" x="445.25" y="-294.55" font-family="Consolas" font-size="11" text-anchor="middle">Solver/Arnoldi.h</text>
+</a></g><g id="edge39_Node000001_Node000032" class="edge"><title>Node1-&gt;Node32</title><a id="a_edge39_Node000001_Node000032">
+<path fill="none" stroke="#63b8ff" d="M495.88-344.57c-8.65 7.74-20.77 18.59-30.98 27.73"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m467.46-314.44-9.78 4.07 5.11-9.28z"/>
+</a></g><g id="Node000034" class="node"><title>Node34</title><a xlink:href="../../dc/d50/_integrator_8h.html" id="a_Node000034" target="_top">
+<path fill="#fff" stroke="#666" d="M365.5-309H147v21.5h218.5z"/>
+<text xml:space="preserve" x="256.25" y="-294.55" font-family="Consolas" font-size="11" text-anchor="middle">Solver/Integrator/Integrator.h</text>
+</a></g><g id="edge42_Node000001_Node000034" class="edge"><title>Node1-&gt;Node34</title><a id="a_edge42_Node000001_Node000034">
+<path fill="none" stroke="#63b8ff" d="M460.92-344.51c-41.66 9.22-102.98 22.78-147.64 32.65"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m314.31-308.5-10.52-1.26 9.01-5.58z"/>
+</a></g><g id="Node000003" class="node"><title>Node3</title><a xlink:href="../../db/d88/_step_8h.html" id="a_Node000003" target="_top">
+<path fill="#fff" stroke="#666" d="M598.38-251.5h-90.26v21.5h90.26z"/>
+<text xml:space="preserve" x="553.25" y="-237.05" font-family="Consolas" font-size="11" text-anchor="middle">Step/Step.h</text>
+</a></g><g id="edge2_Node000002_Node000003" class="edge"><title>Node2-&gt;Node3</title><a id="a_edge2_Node000002_Node000003">
+<path fill="none" stroke="#63b8ff" d="M567.13-287.07c-2.08 6.81-4.9 16.01-7.45 24.34"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m563.07-261.85-6.28 8.54-.42-10.59z"/>
+</a></g><g id="Node000004" class="node"><title>Node4</title><a xlink:href="../../db/d65/_factory_8hpp.html" id="a_Node000004" target="_top">
+<path fill="#fff" stroke="#666" d="M625-194H487.5v21.5H625z"/>
+<text xml:space="preserve" x="556.25" y="-179.55" font-family="Consolas" font-size="11" text-anchor="middle">Domain/Factory.hpp</text>
+</a></g><g id="edge3_Node000003_Node000004" class="edge"><title>Node3-&gt;Node4</title><a id="a_edge3_Node000003_Node000004">
+<path fill="none" stroke="#63b8ff" d="M553.8-229.57c.36 6.65.84 15.59 1.28 23.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m558.58-206.05-2.96 10.17-4.03-9.79z"/>
+</a></g><g id="Node000024" class="node"><title>Node24</title><a xlink:href="../../d2/d4a/_tag_8h.html" id="a_Node000024" target="_top">
+<path fill="#fff" stroke="#666" d="M469.75-194h-97v21.5h97z"/>
+<text xml:space="preserve" x="421.25" y="-179.55" font-family="Consolas" font-size="11" text-anchor="middle">Domain/Tag.h</text>
+</a></g><g id="edge26_Node000003_Node000024" class="edge"><title>Node3-&gt;Node24</title><a id="a_edge26_Node000003_Node000024">
+<path fill="none" stroke="#63b8ff" d="M529.04-229.57c-20.56 8.64-50.31 21.15-73.35 30.84"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m457.28-195.6-10.58.65 7.86-7.1z"/>
+</a></g><g id="Node000005" class="node"><title>Node5</title><a id="a_Node000005">
+<path fill="#e0e0e0" stroke="#999" d="M483.5-136.5H319v21.5h164.5z"/>
+<text xml:space="preserve" x="401.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">Domain/MetaMat/MetaMat</text>
+</a></g><g id="edge4_Node000004_Node000005" class="edge"><title>Node4-&gt;Node5</title><a id="a_edge4_Node000004_Node000005">
+<path fill="none" stroke="#63b8ff" d="M527.82-172.07c-24.5 8.77-60.12 21.53-87.34 31.27"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m441.78-137.55-10.59.08 8.23-6.67z"/>
+</a></g><g id="Node000006" class="node"><title>Node6</title><a xlink:href="../../d6/d94/_mapping_d_o_f_8h.html" id="a_Node000006" target="_top">
+<path fill="#fff" stroke="#666" d="M300.75-136.5h-151v21.5h151z"/>
+<text xml:space="preserve" x="225.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">Element/MappingDOF.h</text>
+</a></g><g id="edge5_Node000004_Node000006" class="edge"><title>Node4-&gt;Node6</title><a id="a_edge5_Node000004_Node000006">
+<path fill="none" stroke="#63b8ff" d="M495.15-172.01c-55.89 9.38-138.63 23.25-197.76 33.16"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m298.2-135.43-10.44-1.8 9.29-5.11z"/>
+</a></g><g id="Node000015" class="node"><title>Node15</title><a xlink:href="../../d4/ddd/container_8h.html" xlink:title="Container aliases that use parallel containers when multi-threading is enabled." id="a_Node000015" target="_top">
+<path fill="#fff" stroke="#666" d="M645.38-136.5H501.12v21.5h144.26z"/>
+<text xml:space="preserve" x="573.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">Toolbox/container.h</text>
+</a></g><g id="edge14_Node000004_Node000015" class="edge"><title>Node4-&gt;Node15</title><a id="a_edge14_Node000004_Node000015">
+<path fill="none" stroke="#63b8ff" d="M559.37-172.07c2.08 6.81 4.9 16.01 7.45 24.34"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m570.13-148.9-.42 10.59-6.28-8.54z"/>
+</a></g><g id="Node000020" class="node"><title>Node20</title><a xlink:href="../../d5/d47/utility_8h.html" xlink:title="General-purpose utility functions used across the project." id="a_Node000020" target="_top">
+<path fill="#fff" stroke="#666" d="M868.62-136.5H737.88v21.5h130.74z"/>
+<text xml:space="preserve" x="803.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">Toolbox/utility.h</text>
+</a></g><g id="edge20_Node000004_Node000020" class="edge"><title>Node4-&gt;Node20</title><a id="a_edge20_Node000004_Node000020">
+<path fill="none" stroke="#63b8ff" d="M601.84-172.01c40.91 9.2 101.09 22.72 145.01 32.59"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m747.46-142.87 8.99 5.6-10.53 1.23z"/>
+</a></g><g id="Node000023" class="node"><title>Node23</title><a id="a_Node000023">
+<path fill="#e0e0e0" stroke="#999" d="M719.5-136.5H663v21.5h56.5z"/>
+<text xml:space="preserve" x="691.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">future</text>
+</a></g><g id="edge25_Node000004_Node000023" class="edge"><title>Node4-&gt;Node23</title><a id="a_edge25_Node000004_Node000023">
+<path fill="none" stroke="#63b8ff" d="M581.01-172.07c21.03 8.64 51.46 21.15 75.02 30.84"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m657.33-144.48 7.92 7.04-10.58-.57z"/>
+</a></g><g id="Node000007" class="node"><title>Node7</title><a xlink:href="../../d8/d8f/suan_pan_8h.html" xlink:title="Global configuration, platform detection and version macros." id="a_Node000007" target="_top">
+<path fill="#fff" stroke="#666" d="M330.62-79h-76.74v21.5h76.74z"/>
+<text xml:space="preserve" x="292.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">suanPan.h</text>
+</a></g><g id="edge6_Node000006_Node000007" class="edge"><title>Node6-&gt;Node7</title><a id="a_edge6_Node000006_Node000007">
+<path fill="none" stroke="#63b8ff" d="M237.54-114.57c9.44 7.82 22.71 18.81 33.81 28.01"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m273.41-89.41 5.46 9.08-9.93-3.68z"/>
+</a></g><g id="Node000008" class="node"><title>Node8</title><a id="a_Node000008">
+<path fill="#e0e0e0" stroke="#999" d="M56.5-21.5H0V0h56.5z"/>
+<text xml:space="preserve" x="28.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">atomic</text>
+</a></g><g id="edge7_Node000007_Node000008" class="edge"><title>Node7-&gt;Node8</title><a id="a_edge7_Node000007_Node000008">
+<path fill="none" stroke="#63b8ff" d="M253.54-60.17C210.45-52.12 138.5-38.23 67.77-21.99"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m68.9-18.66-10.53-1.16 8.95-5.66z"/>
+</a></g><g id="Node000009" class="node"><title>Node9</title><a id="a_Node000009">
+<path fill="#e0e0e0" stroke="#999" d="M144.25-21.5h-70V0h70z"/>
+<text xml:space="preserve" x="109.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">iostream</text>
+</a></g><g id="edge8_Node000007_Node000009" class="edge"><title>Node7-&gt;Node9</title><a id="a_edge8_Node000007_Node000009">
+<path fill="none" stroke="#63b8ff" d="M258.68-57.07c-29.44 8.93-72.48 21.98-104.82 31.79"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m154.95-21.95-10.59-.45 8.55-6.25z"/>
+</a></g><g id="Node000010" class="node"><title>Node10</title><a id="a_Node000010">
+<path fill="#e0e0e0" stroke="#999" d="M218.5-21.5H162V0h56.5z"/>
+<text xml:space="preserve" x="190.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">string</text>
+</a></g><g id="edge9_Node000007_Node000010" class="edge"><title>Node7-&gt;Node10</title><a id="a_edge9_Node000007_Node000010">
+<path fill="none" stroke="#63b8ff" d="M273.54-57.07c-15.38 8.37-37.43 20.37-54.97 29.91"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m220.63-24.29-10.46 1.7 7.11-7.85z"/>
+</a></g><g id="Node000011" class="node"><title>Node11</title><a id="a_Node000011">
+<path fill="#e0e0e0" stroke="#999" d="M347.5-21.5H237V0h110.5z"/>
+<text xml:space="preserve" x="292.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">armadillo/arma</text>
+</a></g><g id="edge10_Node000007_Node000011" class="edge"><title>Node7-&gt;Node11</title><a id="a_edge10_Node000007_Node000011">
+<path fill="none" stroke="#63b8ff" d="M292.25-57.07v23.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m295.75-33.38-3.5 10-3.5-10z"/>
+</a></g><g id="Node000012" class="node"><title>Node12</title><a id="a_Node000012">
+<path fill="#e0e0e0" stroke="#999" d="M455.38-21.5h-90.26V0h90.26z"/>
+<text xml:space="preserve" x="410.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">fmt/color.h</text>
+</a></g><g id="edge11_Node000007_Node000012" class="edge"><title>Node7-&gt;Node12</title><a id="a_edge11_Node000007_Node000012">
+<path fill="none" stroke="#63b8ff" d="M313.89-57.07c18.05 8.49 44.02 20.7 64.45 30.31"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m379.82-29.93 7.55 7.42-10.53-1.09z"/>
+</a></g><g id="Node000013" class="node"><title>Node13</title><a id="a_Node000013">
+<path fill="#e0e0e0" stroke="#999" d="M529.5-21.5H473V0h56.5z"/>
+<text xml:space="preserve" x="501.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">memory</text>
+</a></g><g id="edge12_Node000007_Node000013" class="edge"><title>Node7-&gt;Node13</title><a id="a_edge12_Node000007_Node000013">
+<path fill="none" stroke="#63b8ff" d="M330.58-57.07c37.17 9.87 93.3 24.78 130.94 34.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m462.33-25.71 8.77 5.95-10.57.82z"/>
+</a></g><g id="Node000014" class="node"><title>Node14</title><a id="a_Node000014">
+<path fill="#e0e0e0" stroke="#999" d="M604.5-21.5H548V0h56.5z"/>
+<text xml:space="preserve" x="576.25" y="-7.05" font-family="Consolas" font-size="11" text-anchor="middle">ranges</text>
+</a></g><g id="edge13_Node000007_Node000014" class="edge"><title>Node7-&gt;Node14</title><a id="a_edge13_Node000007_Node000014">
+<path fill="none" stroke="#63b8ff" d="M330.76-60.91c46.38 7.81 126.88 21.94 205.79 39.16"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m537.17-25.2 9.02 5.57-10.52 1.27z"/>
+</a></g><g id="edge15_Node000015_Node000007" class="edge"><title>Node15-&gt;Node7</title><a id="a_edge15_Node000015_Node000007">
+<path fill="none" stroke="#63b8ff" d="M521.38-114.51C470.18-104.39 392.45-89.04 342-79.08"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m342.7-75.65-10.48-1.49 9.13-5.37z"/>
+</a></g><g id="Node000016" class="node"><title>Node16</title><a id="a_Node000016">
+<path fill="#e0e0e0" stroke="#999" d="M452.38-79h-36.26v21.5h36.26z"/>
+<text xml:space="preserve" x="434.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">map</text>
+</a></g><g id="edge16_Node000015_Node000016" class="edge"><title>Node15-&gt;Node16</title><a id="a_edge16_Node000015_Node000016">
+<path fill="none" stroke="#63b8ff" d="M547.76-114.57c-23.93 9.55-59.67 23.82-84.64 33.79"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m464.48-77.55-10.58.45 7.99-6.95z"/>
+</a></g><g id="Node000017" class="node"><title>Node17</title><a id="a_Node000017">
+<path fill="#e0e0e0" stroke="#999" d="M750.38-79h-36.26v21.5h36.26z"/>
+<text xml:space="preserve" x="732.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">set</text>
+</a></g><g id="edge17_Node000015_Node000017" class="edge"><title>Node15-&gt;Node17</title><a id="a_edge17_Node000015_Node000017">
+<path fill="none" stroke="#63b8ff" d="M603.17-114.5c24.58 8.44 60.57 20.87 99.89 34.75"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m703.98-83.13 8.26 6.63-10.59-.04z"/>
+</a></g><g id="Node000018" class="node"><title>Node18</title><a id="a_Node000018">
+<path fill="#e0e0e0" stroke="#999" d="M574.12-79H470.38v21.5h103.74z"/>
+<text xml:space="preserve" x="522.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">unordered_map</text>
+</a></g><g id="edge18_Node000015_Node000018" class="edge"><title>Node15-&gt;Node18</title><a id="a_edge18_Node000015_Node000018">
+<path fill="none" stroke="#63b8ff" d="M563.9-114.57c-6.91 7.51-16.49 17.94-24.72 26.9"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m541.91-85.47-9.34 4.99 4.19-9.73z"/>
+</a></g><g id="Node000019" class="node"><title>Node19</title><a id="a_Node000019">
+<path fill="#e0e0e0" stroke="#999" d="M696.12-79H592.38v21.5h103.74z"/>
+<text xml:space="preserve" x="644.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">unordered_set</text>
+</a></g><g id="edge19_Node000015_Node000019" class="edge"><title>Node15-&gt;Node19</title><a id="a_edge19_Node000015_Node000019">
+<path fill="none" stroke="#63b8ff" d="M586.27-114.57c10.11 7.9 24.35 19.03 36.19 28.28"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m624.39-89.21 5.73 8.91-10.04-3.4z"/>
+</a></g><g id="edge24_Node000020_Node000007" class="edge"><title>Node20-&gt;Node7</title><a id="a_edge24_Node000020_Node000007">
+<path fill="none" stroke="#63b8ff" d="M737.41-116.1c-3.09.38-6.16.75-9.16 1.1-139.59 16.39-304.67 32.94-385.82 40.89"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m342.87-70.64-10.29-2.51 9.61-4.45z"/>
+</a></g><g id="edge23_Node000020_Node000017" class="edge"><title>Node20-&gt;Node17</title><a id="a_edge23_Node000020_Node000017">
+<path fill="none" stroke="#63b8ff" d="M790.23-114.57c-10.11 7.9-24.35 19.03-36.19 28.28"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m756.42-83.7-10.04 3.4 5.73-8.91z"/>
+</a></g><g id="Node000021" class="node"><title>Node21</title><a id="a_Node000021">
+<path fill="#e0e0e0" stroke="#999" d="M838.25-79h-70v21.5h70z"/>
+<text xml:space="preserve" x="803.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">concepts</text>
+</a></g><g id="edge21_Node000020_Node000021" class="edge"><title>Node20-&gt;Node21</title><a id="a_edge21_Node000020_Node000021">
+<path fill="none" stroke="#63b8ff" d="M803.25-114.57v23.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m806.75-90.88-3.5 10-3.5-10z"/>
+</a></g><g id="Node000022" class="node"><title>Node22</title><a id="a_Node000022">
+<path fill="#e0e0e0" stroke="#999" d="M940-79h-83.5v21.5H940z"/>
+<text xml:space="preserve" x="898.25" y="-64.55" font-family="Consolas" font-size="11" text-anchor="middle">functional</text>
+</a></g><g id="edge22_Node000020_Node000022" class="edge"><title>Node20-&gt;Node22</title><a id="a_edge22_Node000020_Node000022">
+<path fill="none" stroke="#63b8ff" d="M820.67-114.57c14.2 8.29 34.48 20.14 50.75 29.64"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m872.76-88.19 6.87 8.06-10.4-2.02z"/>
+</a></g><g id="edge27_Node000024_Node000007" class="edge"><title>Node24-&gt;Node7</title><a id="a_edge27_Node000024_Node000007">
+<path fill="none" stroke="#63b8ff" d="M372.29-181.6c-72.45 2.12-202.82 10.74-232.04 45.1-31.92 37.53 46.35 54.91 102.03 62.33"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m242.43-77.68 9.49 4.72-10.36 2.23z"/>
+</a></g><g id="edge30_Node000025_Node000015" class="edge"><title>Node25-&gt;Node15</title><a id="a_edge30_Node000025_Node000015">
+<path fill="none" stroke="#63b8ff" d="M681.27-229.52c-9.66 13.78-28.08 38.7-47.02 57.02-11.07 10.71-24.69 21.14-36.25 29.33"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m600.34-140.53-10.21 2.81 6.23-8.57z"/>
+</a></g><g id="edge38_Node000025_Node000023" class="edge"><title>Node25-&gt;Node23</title><a id="a_edge38_Node000025_Node000023">
+<path fill="none" stroke="#63b8ff" d="M688.52-229.72c.48 18.21 1.51 57.1 2.16 81.53"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m694.17-148.52-3.23 10.09-3.76-9.9z"/>
+</a></g><g id="edge29_Node000025_Node000024" class="edge"><title>Node25-&gt;Node24</title><a id="a_edge29_Node000025_Node000024">
+<path fill="none" stroke="#63b8ff" d="M638.97-229.51c-44.5 9.25-110.1 22.89-157.66 32.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m482.23-193.35-10.5-1.39 9.08-5.46z"/>
+</a></g><g id="Node000026" class="node"><title>Node26</title><a xlink:href="../../d9/de9/graph_8hpp.html" id="a_Node000026" target="_top">
+<path fill="#fff" stroke="#666" d="M1078.62-194H947.88v21.5h130.74z"/>
+<text xml:space="preserve" x="1013.25" y="-179.55" font-family="Consolas" font-size="11" text-anchor="middle">Toolbox/graph.hpp</text>
+</a></g><g id="edge31_Node000025_Node000026" class="edge"><title>Node25-&gt;Node26</title><a id="a_edge31_Node000025_Node000026">
+<path fill="none" stroke="#63b8ff" d="M748.24-229.51c54.76 9.36 135.79 23.19 193.81 33.1"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m942.58-199.87 9.26 5.13-10.44 1.77z"/>
+</a></g><g id="edge32_Node000026_Node000020" class="edge"><title>Node26-&gt;Node20</title><a id="a_edge32_Node000026_Node000020">
+<path fill="none" stroke="#63b8ff" d="M974.73-172.07c-34.23 9.05-84.47 22.33-121.74 32.17"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m853.9-136.52-10.56-.83 8.78-5.93z"/>
+</a></g><g id="Node000027" class="node"><title>Node27</title><a id="a_Node000027">
+<path fill="#e0e0e0" stroke="#999" d="M963.62-136.5h-76.74v21.5h76.74z"/>
+<text xml:space="preserve" x="925.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">algorithm</text>
+</a></g><g id="edge33_Node000026_Node000027" class="edge"><title>Node26-&gt;Node27</title><a id="a_edge33_Node000026_Node000027">
+<path fill="none" stroke="#63b8ff" d="M997.11-172.07c-12.9 8.14-31.23 19.7-46.15 29.1"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m952.89-140.05-10.32 2.38 6.59-8.3z"/>
+</a></g><g id="Node000028" class="node"><title>Node28</title><a id="a_Node000028">
+<path fill="#e0e0e0" stroke="#999" d="M1044.88-136.5h-63.26v21.5h63.26z"/>
+<text xml:space="preserve" x="1013.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">cstddef</text>
+</a></g><g id="edge34_Node000026_Node000028" class="edge"><title>Node26-&gt;Node28</title><a id="a_edge34_Node000026_Node000028">
+<path fill="none" stroke="#63b8ff" d="M1013.25-172.07v23.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m1016.75-148.38-3.5 10-3.5-10z"/>
+</a></g><g id="Node000029" class="node"><title>Node29</title><a id="a_Node000029">
+<path fill="#e0e0e0" stroke="#999" d="M1125.88-136.5h-63.26v21.5h63.26z"/>
+<text xml:space="preserve" x="1094.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">numeric</text>
+</a></g><g id="edge35_Node000026_Node000029" class="edge"><title>Node26-&gt;Node29</title><a id="a_edge35_Node000026_Node000029">
+<path fill="none" stroke="#63b8ff" d="M1028.11-172.07c11.76 8.06 28.42 19.47 42.08 28.83"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m1071.97-146.26 6.27 8.54-10.23-2.77z"/>
+</a></g><g id="Node000030" class="node"><title>Node30</title><a id="a_Node000030">
+<path fill="#e0e0e0" stroke="#999" d="M1186.75-136.5h-43v21.5h43z"/>
+<text xml:space="preserve" x="1165.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">span</text>
+</a></g><g id="edge36_Node000026_Node000030" class="edge"><title>Node26-&gt;Node30</title><a id="a_edge36_Node000026_Node000030">
+<path fill="none" stroke="#63b8ff" d="M1041.13-172.07c25.91 9.46 64.5 23.55 91.76 33.51"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m1133.84-141.95 8.19 6.72-10.59-.14z"/>
+</a></g><g id="Node000031" class="node"><title>Node31</title><a id="a_Node000031">
+<path fill="#e0e0e0" stroke="#999" d="M1261.5-136.5H1205v21.5h56.5z"/>
+<text xml:space="preserve" x="1233.25" y="-122.05" font-family="Consolas" font-size="11" text-anchor="middle">vector</text>
+</a></g><g id="edge37_Node000026_Node000031" class="edge"><title>Node26-&gt;Node31</title><a id="a_edge37_Node000026_Node000031">
+<path fill="none" stroke="#63b8ff" d="M1054.72-172.04c34.72 8.58 85.87 21.31 138.88 34.88"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m1194.29-140.6 8.82 5.88-10.56.9z"/>
+</a></g><g id="Node000033" class="node"><title>Node33</title><a xlink:href="../../d5/d4d/_solver_8h.html" id="a_Node000033" target="_top">
+<path fill="#fff" stroke="#666" d="M483.88-251.5H366.62v21.5h117.26z"/>
+<text xml:space="preserve" x="425.25" y="-237.05" font-family="Consolas" font-size="11" text-anchor="middle">Solver/Solver.h</text>
+</a></g><g id="edge40_Node000032_Node000033" class="edge"><title>Node32-&gt;Node33</title><a id="a_edge40_Node000032_Node000033">
+<path fill="none" stroke="#63b8ff" d="M441.58-287.07c-2.48 6.88-5.84 16.22-8.87 24.63"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m436.09-261.51-6.68 8.22.1-10.59z"/>
+</a></g><g id="edge41_Node000033_Node000024" class="edge"><title>Node33-&gt;Node24</title><a id="a_edge41_Node000033_Node000024">
+<path fill="none" stroke="#63b8ff" d="M424.52-229.57c-.48 6.65-1.13 15.59-1.72 23.77"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m426.3-205.6-4.21 9.73-2.77-10.23z"/>
+</a></g><g id="edge43_Node000034_Node000024" class="edge"><title>Node34-&gt;Node24</title><a id="a_edge43_Node000034_Node000024">
+<path fill="none" stroke="#63b8ff" d="M271.18-287.02c28.6 19.58 91.3 62.52 125.92 86.23"/>
+<path fill="#63b8ff" stroke="#63b8ff" d="m398.95-203.77 6.27 8.54-10.23-2.76z"/>
+</a></g></g></svg><g id="navigator" fill="#404254"><path fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width=".5" d="M0 0h60v60H0z"/><use xlink:href="#zoomPlus" id="zoomplus" x="17" y="9" onmousedown="handleZoom(evt,'in')"/><use xlink:href="#zoomMin" id="zoomminus" x="42" y="9" onmousedown="handleZoom(evt,'out')"/><use xlink:href="#resetDef" id="reset" x="30" y="36" onmousedown="handleReset()"/><use xlink:href="#arrowUp" id="arrowup" x="0" y="0" onmousedown="handlePan(0,-1)"/><use xlink:href="#arrowRight" id="arrowright" x="0" y="0" onmousedown="handlePan(1,0)"/><use xlink:href="#arrowDown" id="arrowdown" x="0" y="0" onmousedown="handlePan(0,1)"/><use xlink:href="#arrowLeft" id="arrowleft" x="0" y="0" onmousedown="handlePan(-1,0)"/></g><svg height="30" preserveAspectRatio="xMaxYMin meet" viewBox="0 0 15 15"><a xlink:href="_frequency_8cpp__incl_org.svg" id="arrow_out" target="_base" transform="scale(.3)">
+   <rect id="button" width="38" height="38" x="6" y="6" fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width="1" rx="5" ry="5"/>
+   <path id="arrow" d="M11.5 31.437c.44-11.34 10.543-20.114 20.659-9.458l4.91-4.733.02 14.754-14.929-.022 4.838-4.838c-8.47-8.876-13.706-1.91-15.498 4.297" style="fill:#404040"/>
+  </a></svg><script type="application/ecmascript"><![CDATA[
+document.addEventListener('DOMContentLoaded', (event) => {
+  highlightEdges();
+  highlightAdjacentNodes();
+});
+]]></script></svg>
