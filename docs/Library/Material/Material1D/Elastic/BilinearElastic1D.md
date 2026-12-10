@@ -45,7 +45,7 @@ material BilinearElastic1D (1) (2) (3) [4] [5]
 # (1) int, unique material tag
 # (2) double, elastic modulus
 # (3) double, yield stress
-# [4] double, hardening modulus, default: 0.0
+# [4] double, hardening ratio, default: 0.0
 # [5] double, density, default: 0.0
 ```
 
@@ -60,10 +60,6 @@ material BilinearElastic1D 1 100 50 0.1
 ## Remarks
 
 The argument `(3)` is the yield stress magnitude and `(4)` is the hardening ratio $$b=H/E$$, not an absolute hardening modulus.
-
-!!! info "deviation from theory"
-    The syntax block labels `(4)` as a hardening modulus, but the input is actually a hardening ratio.
-    The post-yield slope used is $$|E|\,b$$, so the input is dimensionless.
 
 !!! note "developer note"
     `new_bilinearelastic1d` passes `(4)` to the constructor as a ratio.

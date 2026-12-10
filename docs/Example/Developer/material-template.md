@@ -49,7 +49,7 @@ public:
 
  void initialize(const shared_ptr<DomainBase>&) override;
 
- unique_ptr<Material> get_copy() override;
+ unique_ptr<Material> unique_copy() override;
 
  int update_trial_status(const vec&) override;
 
@@ -99,7 +99,7 @@ MaterialExample::MaterialExample(const unsigned T, const double E, const double 
  *
  * To enable initial values for history variables, built-in `trial_history` and
  * `current_history` shall be used, developers can initialise them via method
- * `initialise_history()` so that initial values set by `initial` command will not be
+ * `initialize_history()` so that initial values set by `initial` command will not be
  * overwritten.
  *
  * In this example, instead of using built-in history variables, we manage history
@@ -114,15 +114,15 @@ void MaterialExample::initialize(const shared_ptr<DomainBase>&) {
 }
 
 /**
- * \brief The `get_copy()` method should always be implemented with `make_unique`.
+ * \brief The `unique_copy()` method should always be implemented with `std::make_unique`.
  * In case the model defines other memory management, developers may need to further
- * provide a copy ctor to make `make_unique` work.
+ * provide a copy ctor to make `std::make_unique` work.
  * 
  * **!!!NEVER DO A MANUAL COPY OF DATA IN THIS METHOD!!!**
  * 
  * \return a copy of material model
  */
-unique_ptr<Material> MaterialExample::get_copy() { return make_unique<MaterialExample>(*this); }
+unique_ptr<Material> MaterialExample::unique_copy() { return std::make_unique<MaterialExample>(*this); }
 
 /**
  * \brief There are two states we are managing at any time point.

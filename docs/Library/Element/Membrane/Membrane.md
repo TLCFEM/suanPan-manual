@@ -80,7 +80,7 @@ Noting that the [`CP3`](Plane/CP3.md) element is very rigid and often requires a
    * accuracy --- [`QE2`](Mixed/QE2.md), has enhanced strain field, requires more local computation
 5. Prefer speed or accuracy?
    * speed --- [`CP4I`](Plane/CP4I.md) or second option [`CP4`](Plane/CP4.md)
-   * accuracy --- [`CP8R`](Plane/CP8.md) or second option [`CP8`](Plane/CP8.md)
+   * accuracy --- [`CP8`](Plane/CP8.md) with reduced integration or, second, [`CP8`](Plane/CP8.md) with full integration
 6. Need faster analysis?
    * yes --- [`SGCMQ`](Drilling/GCMQ.md), GCMQ with no enhanced strain, very cheap to compute, only with a different strain matrix
    * no --- [`GCMQ`](Drilling/GCMQ.md), best coarse mesh accuracy, requires local inversion

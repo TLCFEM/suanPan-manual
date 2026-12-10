@@ -13,41 +13,53 @@ Some frequently used variables are listed as follows.
 A complete list can be found in the header of the `Element` class.
 
 ```cpp
-struct ElementData {
+struct DataElement {
  const uvec node_encoding; // node encoding
  const uvec material_tag;  // material tags
  const uvec section_tag;   // section tags
 
  const bool nlgeom = false; // nonlinear geometry switch
 
- bool update_mass = true;      // flag to indicate if update matrix
- bool update_damping = true;   // flag to indicate if update matrix
- bool update_stiffness = true; // flag to indicate if update matrix
- bool update_geometry = true;  // flag to indicate if update matrix
+ bool update_mass = true;       // flag to indicate if update matrix
+ bool update_viscous = true;    // flag to indicate if update matrix
+ bool update_nonviscous = true; // flag to indicate if update matrix
+ bool update_stiffness = true;  // flag to indicate if update matrix
+ bool update_geometry = true;   // flag to indicate if update matrix
 
- uvec dof_encoding; // DoF encoding vector
+ bool modify_mass = true;       // flag to indicate if modify matrix
+ bool modify_viscous = true;    // flag to indicate if modify matrix
+ bool modify_nonviscous = true; // flag to indicate if modify matrix
 
- mat initial_mass;      // mass matrix
- mat initial_damping;   // damping matrix
- mat initial_stiffness; // stiffness matrix
- mat initial_geometry;  // geometry matrix
+ uvec dof_encoding{}; // DoF encoding vector
 
- mat trial_mass;      // mass matrix
- mat trial_damping;   // damping matrix
- mat trial_stiffness; // stiffness matrix
- mat trial_geometry;  // geometry matrix
+ mat initial_mass;       // mass matrix
+ mat trial_mass;         // mass matrix
+ mat current_mass;       // mass matrix
 
- mat current_mass;      // mass matrix
- mat current_damping;   // damping matrix
- mat current_stiffness; // stiffness matrix
- mat current_geometry;  // geometry matrix
+ mat initial_viscous;    // viscous damping matrix
+ mat trial_viscous;      // viscous damping matrix
+ mat current_viscous;    // viscous damping matrix
 
- vec trial_resistance;       // resistance vector
- vec current_resistance;     // resistance vector
- vec trial_damping_force;    // damping force
- vec current_damping_force;  // damping force
- vec trial_inertial_force;   // inertial force
- vec current_inertial_force; // inertial force
+ mat initial_nonviscous; // nonviscous damping matrix
+ mat trial_nonviscous;   // nonviscous damping matrix
+ mat current_nonviscous; // nonviscous damping matrix
+
+ mat initial_stiffness;  // stiffness matrix
+ mat trial_stiffness;    // stiffness matrix
+ mat current_stiffness;  // stiffness matrix
+
+ mat initial_geometry;   // geometry matrix
+ mat trial_geometry;     // geometry matrix
+ mat current_geometry;   // geometry matrix
+
+ vec trial_resistance;            // resistance vector
+ vec current_resistance;          // resistance vector
+ vec trial_viscous_force;         // viscous damping force
+ vec current_viscous_force;       // viscous damping force
+ cx_mat trial_nonviscous_force;   // nonviscous damping force
+ cx_mat current_nonviscous_force; // nonviscous damping force
+ vec trial_inertial_force;        // inertial force
+ vec current_inertial_force;      // inertial force
 
  vec trial_body_force;
  vec current_body_force;
@@ -206,19 +218,22 @@ virtual const vec& get_trial_resistance() const;
 virtual const vec& get_current_resistance() const;
 
 virtual const mat& get_trial_mass() const;
-virtual const mat& get_trial_damping() const;
+virtual const mat& get_trial_viscous() const;
+virtual const mat& get_trial_nonviscous() const;
 virtual const mat& get_trial_stiffness() const;
 virtual const mat& get_trial_geometry() const;
 virtual const mat& get_trial_secant() const;
 
 virtual const mat& get_current_mass() const;
-virtual const mat& get_current_damping() const;
+virtual const mat& get_current_viscous() const;
+virtual const mat& get_current_nonviscous() const;
 virtual const mat& get_current_stiffness() const;
 virtual const mat& get_current_geometry() const;
 virtual const mat& get_current_secant() const;
 
 virtual const mat& get_initial_mass() const;
-virtual const mat& get_initial_damping() const;
+virtual const mat& get_initial_viscous() const;
+virtual const mat& get_initial_nonviscous() const;
 virtual const mat& get_initial_stiffness() const;
 virtual const mat& get_initial_geometry() const;
 virtual const mat& get_initial_secant() const;
@@ -235,9 +250,9 @@ As a general guideline, here are some conventions to follow:
     Splitting the updater and getters apart will surely save some computational effort but is also error-prone.
 4.  Normally the damping matrix and the mass matrix shall only be defined as functions of the current state at most --- if they are not constants.
     Essentially, they cannot be functions of trial strain/displacement if a quadratic convergence rate shall be preserved.
-5.  If the stiffness matrix is constant throughout the analysis, it is recommended to use the function `ConstantStiffness(ElementData*)` to declare such a feature in order to save some memory.
-6.  If the damping matrix is constant throughout the analysis, it is recommended to use the function `ConstantDamping(ElementData*)` to declare such a feature in order to save some memory.
-7.  If the mass matrix is constant throughout the analysis, it is recommended to use the function `ConstantMass(ElementData*)` to declare such a feature in order to save some memory.
+5.  If the stiffness matrix is constant throughout the analysis, it is recommended to use the function `ConstantStiffness(DataElement*)` to declare such a feature in order to save some memory.
+6.  If the viscous damping matrix is constant throughout the analysis, it is recommended to use the function `ConstantDamping(DataElement*)` to declare such a feature in order to save some memory.
+7.  If the mass matrix is constant throughout the analysis, it is recommended to use the function `ConstantMass(DataElement*)` to declare such a feature in order to save some memory.
 
 ## Record Response
 

@@ -25,8 +25,7 @@ Available keywords and corresponding parameters are listed as follows.
    A single string is required as a parameter.
    The available values can be found in the output types.
    Example: `type U1`
-3. `fontsize` controls the font size of the legend, title, etc.
-   This has no effect if the plot is saved.
+3. `fontsize` is accepted but currently has no effect.
    Example: `fontsize 14`
 4. `nobar` disables the legend in the plot window.
 5. `size` controls the size of the plot window.

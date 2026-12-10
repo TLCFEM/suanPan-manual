@@ -31,7 +31,7 @@ materialTest3D (1) (2...7) (8) [9...]
 2. The loading direction reverses after the given number of steps.
 3. The strain-stress history is saved to `RESULT.txt`.
    If HDF5 support is enabled, the result is additionally saved to `RESULT.h5`.
-   A `gnuplot` file named `RESULT.plt` is also generated.
+   For `materialTest1D` and `materialTestByLoad1D`, a `gnuplot` file named `RESULT.plt` is also generated.
 
 ## Usage
 
