@@ -6,7 +6,7 @@ For different methods, different considerations shall be taken into account.
 The ground motion record can be one of acceleration, velocity, or displacement.
 Depending on how it is collected, it could either be a processed or raw record.
 Typically, a seismometer collects acceleration, and velocity and displacement are derived from acceleration.
-We assume that analysts are given accelerograms. 
+We assume that analysts are given accelerograms.
 
 ## EOM
 
@@ -55,12 +55,12 @@ import json
 
 import numpy as np
 
-with open('process-ground-motion.json', 'r') as f:
+with open("process-ground-motion.json", "r") as f:
     record = json.load(f)
 
-waveform = np.array(record['raw_data'], dtype=float)
+waveform = np.array(record["raw_data"], dtype=float)
 waveform /= max(abs(waveform))
-dt = record['time_interval']
+dt = record["time_interval"]
 duration = dt * len(waveform)
 ```
 
@@ -73,8 +73,8 @@ import matplotlib.pyplot as plt
 
 def plot_waveform(_dt, _waveform):
     plt.plot(np.arange(0, _dt * len(_waveform), _dt), _waveform)
-    plt.xlabel('Time [s]')
-    plt.ylabel('Acceleration')
+    plt.xlabel("Time [s]")
+    plt.ylabel("Acceleration")
     plt.grid(True)
 
 
@@ -82,9 +82,9 @@ plot_waveform(dt, waveform)
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_3_0.png)
-    
+
 
 
 Let's also check the frequency content of the ground motion.
@@ -101,9 +101,9 @@ def plot_freq(_dt, _waveform):
     fft_values = 2 * np.abs(rfft(_waveform)) / n
 
     plt.plot(frequencies, fft_values)
-    plt.xlabel('Frequency [Hz]')
-    plt.ylabel('Amplitude')
-    plt.yscale('log')
+    plt.xlabel("Frequency [Hz]")
+    plt.ylabel("Amplitude")
+    plt.yscale("log")
     plt.grid(True)
 
 
@@ -111,9 +111,9 @@ plot_freq(dt, waveform)
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_5_0.png)
-    
+
 
 
 It appears that the provided ground motion has been filtered using a band-pass filter.
@@ -140,9 +140,9 @@ plot_freq(interp_dt, interp_waveform)
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_7_0.png)
-    
+
 
 
 From the graph, one shall see that the interpolated acceleration contains significantly large components beyond the original 100 Hz.
@@ -160,23 +160,34 @@ plot_waveform(dt, disp)
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_9_0.png)
-    
+
 
 
 What acceleration would such a displacement produce if the Newmark method is used?
 
 
 ```python
-def newmark(displacement, interval, gamma=.5, beta=.25):
+def newmark(displacement, interval, gamma=0.5, beta=0.25):
     acceleration: np.ndarray = np.zeros_like(displacement)
     velocity: np.ndarray = np.zeros_like(displacement)
     for i in range(1, len(displacement)):
-        acceleration[i] = (displacement[i] - displacement[i - 1] - interval * velocity[i - 1] - (
-                0.5 - beta) * interval ** 2 * acceleration[i - 1]) / beta / interval ** 2
-        velocity[i] = velocity[i - 1] + (1.0 - gamma) * interval * acceleration[i - 1] + gamma * interval * \
-                      acceleration[i]
+        acceleration[i] = (
+            (
+                displacement[i]
+                - displacement[i - 1]
+                - interval * velocity[i - 1]
+                - (0.5 - beta) * interval**2 * acceleration[i - 1]
+            )
+            / beta
+            / interval**2
+        )
+        velocity[i] = (
+            velocity[i - 1]
+            + (1.0 - gamma) * interval * acceleration[i - 1]
+            + gamma * interval * acceleration[i]
+        )
     return acceleration
 
 
@@ -184,14 +195,13 @@ acc = newmark(disp, dt)
 
 plot_freq(dt, waveform)
 plot_freq(dt, acc)
-plt.legend(['Original', 'Trap -> Newmark'])
-pass
+_ = plt.legend(["Original", "Trap -> Newmark"])
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_11_0.png)
-    
+
 
 
 In the above, we use the Newmark method to compute the acceleration that corresponds to the integrated displacement.
@@ -206,19 +216,20 @@ from scipy.integrate import cumulative_simpson
 
 
 def double_convert(_dt, _waveform):
-    return newmark(cumulative_simpson(cumulative_simpson(_waveform, dx=_dt), dx=_dt), _dt)
+    return newmark(
+        cumulative_simpson(cumulative_simpson(_waveform, dx=_dt), dx=_dt), _dt
+    )
 
 
 plot_freq(interp_dt, interp_waveform)
 plot_freq(interp_dt, double_convert(interp_dt, interp_waveform))
-plt.legend(['Original', 'Trap -> Newmark'])
-pass
+_ = plt.legend(["Original", "Trap -> Newmark"])
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_13_0.png)
-    
+
 
 
 It seems the high frequency noise is significantly larger if the acceleration is integrated using an arbitrary integration method.
@@ -229,14 +240,13 @@ Let's choose a different upsampling rate.
 interp_dt, interp_waveform = upsample(2)
 plot_freq(interp_dt, interp_waveform)
 plot_freq(interp_dt, double_convert(interp_dt, interp_waveform))
-plt.legend(['Original', 'Trap -> Newmark'])
-pass
+_ = plt.legend(["Original", "Trap -> Newmark"])
 ```
 
 
-    
+
 ![png](process-ground-motion_files/process-ground-motion_15_0.png)
-    
+
 
 
 From the figure, one can assert that, if the structure responds to 200 Hz signals, the response could be significant by choosing to integrate the acceleration using a method that is different from the one used in response history analysis (here, the Newmark method).
@@ -248,9 +258,9 @@ In the above example, we have demonstrated two things.
 1.  As discussed in [10.1080/13632469.2024.2372814](https://doi.org/10.1080/13632469.2024.2372814), when ground motion is applied in the form of inertial force, linear interpolation of acceleration introduces high frequency noise, the amplitude of which could be relatively large. This would introduce spurious responses.
 2.  When ground motion is applied in the form of support displacement, an inconsistent integration method that is used to integrate acceleration to displacement could introduce high frequency noise as well, if the integration method is different from the one used in response history analysis. This type of spurious response is not significant if the acceleration is not linearly interpolated.
 
-In conclusion, analysts shall be aware of two things.
+In conclusion, analysts should be aware of two things.
 
-1.  Linear interpolation is bad. It shall be avoided, or at least cannot be used alone.
+1.  Linear interpolation is bad. It should be avoided, or at least should not be used alone.
 2.  When converting acceleration to displacement, or vice versa, the integration method shall be consistent with the one used in response history analysis.
 
 No matter what, the applied load, in the form of either inertial force or support displacement, shall be processed based on the time step size used in response history analysis.

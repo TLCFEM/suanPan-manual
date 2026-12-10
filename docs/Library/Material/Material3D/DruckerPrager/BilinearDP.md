@@ -31,6 +31,10 @@ $$
 
 in which $$c_0$$ is the initial cohesion (similar to the initial yield stress), $$H$$ is the hardening modulus, and $$\bar{\varepsilon_p}$$ is the accumulated plastic strain.
 
+!!! info "deviation from theory"
+    For negative $$H$$ the cohesion is not allowed to become negative.
+    Cohesion is set to zero once $$\bar{\varepsilon_p}$$ exceeds the critical value $$-c_0/H$$, leaving a purely frictional cone at the origin.
+
 ### More
 
 If one sets $$\eta_y=\eta_f=0$$, the model effectively becomes the von Mises model with the associative plasticity.
@@ -103,9 +107,26 @@ with ErrorMap(
     f"material BilinearDP 1 {young_modulus} 0.3 0.31 0.31 1.219 6.983 100",
     ref_strain=ref_stress / young_modulus,
     ref_stress=ref_stress,
-    contour_samples=20,
+    contour_samples=30,
 ) as error_map:
-    error_map.contour("dp.uniaxial", center=(-2, 0.5, 0.5), size=1)
+    error_map.contour("dp.uniaxial", center=(-2, 0), size=4)
+    error_map.contour("dp.biaxial", center=(-2, -2), size=4)
 ```
 
 ![absolute error uniaxial](dp.uniaxial.abs.error.svg)
+![absolute error biaxial](dp.biaxial.abs.error.svg)
+
+## Remarks
+
+- There are no parser defaults for this model: all seven numeric arguments are required, and density is the only optional argument and defaults to zero.
+- The ratio $$\sigma_{b0}/\sigma_{c0}$$ is not an input here; $$\eta_y$$ and $$\xi$$ must be supplied directly, using the fitting formulas on the [`NonlinearDruckerPrager`](NonlinearDruckerPrager.md) page.
+- A positive $$H$$ gives monotonic hardening and is typical for soils; a negative $$H$$ gives softening towards zero cohesion and is typical for concrete.
+- The accumulated plastic strain is $$\bar\varepsilon_p=\xi\gamma$$, so the slope $$H$$ is measured against this scaled internal variable rather than against the equivalent plastic strain of classical von Mises plasticity.
+- Setting $$\eta_y=\eta_f=0$$ gives von Mises plasticity, for which the yield stress is $$\sqrt3\,\xi c_0$$ and the plastic hardening modulus with respect to axial plastic strain is $$3\xi^2H$$.
+- This class inherits no tension-cutoff surface from the base class; the cone apex at $$p=\xi c/\eta_y$$ is the only tension limit.
+- For an exponential cohesion law use [`ExpDP`](ExpDP.md), and for a user-defined law use [`CustomDP`](CustomDP.md).
+
+## References
+
+1. Mechanics of thermo-elastic-plastic materials with a thermoelastic-plastic change in volume
+2. [ISBN 978-1-932159-75-2](https://search.worldcat.org/search?q=bn:9781932159752)

@@ -4,7 +4,7 @@ $$N$$-$$M$$ Interaction Inelastic Section (Nonlinear Hardening)
 
 ## References
 
-1. [10.1061/JSENDH.STENG-12176](http://dx.doi.org/10.1061/JSENDH.STENG-12176)
+1. [10.1061/JSENDH.STENG-12176](https://doi.org/10.1061/JSENDH.STENG-12176)
 
 ## Syntax
 
@@ -27,8 +27,7 @@ section NM2D3 (1) (2...12) [(13) (14) (15) ...]
 # (15) double, c_i
 ```
 
-In the above command, parameters `(13)`, `(14)` and `(15)` form a triplet and can be appended as many groups as the
-analyst wishes.
+In the above command, parameters `(13)`, `(14)` and `(15)` form a triplet and can be appended as many groups as the analyst wishes.
 The surface is assumed to possess the following form,
 
 $$

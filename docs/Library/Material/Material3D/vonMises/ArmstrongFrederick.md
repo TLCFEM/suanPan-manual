@@ -7,6 +7,8 @@ Armstrong-Frederick Steel Model
 1. [10.1016/S0749-6419(01)00049-3](https://doi.org/10.1016/S0749-6419(01)00049-3)
 2. [10.1115/1.3264257](https://doi.org/10.1115/1.3264257)
 3. [10.1179/096034007X207589](https://doi.org/10.1179/096034007X207589)
+4. [10.1016/0749-6419(89)90015-6](https://doi.org/10.1016/0749-6419(89)90015-6)
+5. [ISBN 978-0-387-97520-7](https://search.worldcat.org/search?q=bn:9780387975207)
 
 ## Theory
 
@@ -27,14 +29,15 @@ $$
 k=\sigma_y+k_s(1-e^{-mp})+k_lp,
 $$
 
-where $$\sigma_y$$ is the initial elastic limit (yielding stress), $$k_s$$ is the saturation stress, $$k_l$$ is the
-linear hardening modulus, $$m$$ is a constant that controls the speed of hardening,
-$$\mathrm{d}p=\sqrt{\dfrac{2}{3}\mathrm{d}\varepsilon^p:\mathrm{d}\varepsilon^p}$$ is the rate of accumulated plastic
-strain $$p$$.
+where $$\sigma_y$$ is the initial elastic limit (yielding stress), $$k_s$$ is the saturation stress, $$k_l$$ is the linear hardening modulus, $$m$$ is a constant that controls the speed of hardening, $$\mathrm{d}p=\sqrt{\dfrac{2}{3}\mathrm{d}\varepsilon^p:\mathrm{d}\varepsilon^p}$$ is the rate of accumulated plastic strain $$p$$.
+
+!!! warning "implementation limitation"
+    A negative isotropic radius is clamped to zero and its derivative is discarded.
 
 ### Kinematic Hardening
 
-The Armstrong-Frederick type rule is used. Multiple back stresses are defined,
+The Armstrong-Frederick type rule is used.
+Multiple back stresses are defined,
 
 $$
 \beta=\sum\beta^i
@@ -46,9 +49,33 @@ $$
 \mathrm{d}\beta^i=\sqrt{\dfrac{2}{3}}a^i~\mathrm{d}\varepsilon^p-b^i\beta~\mathrm{d}p,
 $$
 
-where $$a^i$$ and $$b^i$$ are material constants. Note here a slightly different definition is adopted as in the
-original literature $$\dfrac{2}{3}$$ is used instead of $$\sqrt{\dfrac{2}{3}}$$. This is purely for a slightly more tidy
-derivation and does not affect anything.
+where $$a^i$$ and $$b^i$$ are material constants.
+Note here a slightly different definition is adopted as in the original literature $$\dfrac{2}{3}$$ is used instead of $$\sqrt{\dfrac{2}{3}}$$.
+This is purely for a slightly more tidy derivation and does not affect anything.
+
+!!! info "deviation from theory"
+    The recovery term in the displayed rate equation is written with the total back stress $$\beta$$.
+    The model applies recovery separately to each component $$\beta^i$$ using its own $$b^i$$, which is the form used in the derivation document.
+
+### Return Mapping
+
+With the multiplier normalisation $$\mathrm{d}\mathbf\varepsilon^p=\sqrt{3/2}\,\gamma\,\mathbf n$$ one has $$\mathrm{d}p=\gamma$$ and $$\mathrm{d}\mathbf\beta^i=a^i\gamma\mathbf n-b^i\gamma\mathbf\beta^i$$.
+The incremental update of each back stress is therefore available in closed form,
+
+$$
+\mathbf\beta^i=\dfrac{\mathbf\beta_n^i+a^i\gamma\,\mathbf n}{1+b^i\gamma},\qquad \mathbf n=\dfrac{\mathbf s^{tr}-\sum_i\mathbf\beta_n^i/(1+b^i\gamma)}{\left\lVert\mathbf s^{tr}-\sum_i\mathbf\beta_n^i/(1+b^i\gamma)\right\rVert}.
+$$
+
+The elastic predictor gives the trial deviatoric stress $$\mathbf s^{tr}$$, and the direction $$\mathbf n$$ is corrected iteratively together with the scalar multiplier.
+The scalar residual solved by Newton's method is
+
+$$
+F=\sqrt{\dfrac{3}{2}}\left(\left\lVert\mathbf s^{tr}-\sum_i\dfrac{\mathbf\beta_n^i}{1+b^i\gamma}\right\rVert-\sqrt{6}G\gamma-\sum_i\dfrac{a^i\gamma}{1+b^i\gamma}\right)-\left[\sigma_y+k_l(p_n+\gamma)+k_s\left(1-e^{-m(p_n+\gamma)}\right)\right].
+$$
+
+The stress is updated by radial return as $$\mathbf\sigma=\mathbf\sigma^{tr}-\sqrt{6}G\gamma\,\mathbf n$$.
+Because the Armstrong-Frederick rules are not associative, the consistent tangent is not symmetric and the user may need `set symm_mat 0` for non-symmetric solvers.
+The maximum back-stress magnitude contributed by one pair is $$\sqrt{3/2}\,a^i/b^i$$, which gives the saturation stress shown in the examples below.
 
 ## Syntax
 
@@ -78,14 +105,24 @@ material ArmstrongFrederick (1) (2) (3) (4) (5) (6) (7) [(8) (9)...] [10]
 | `initial_history(7-12)` | back stress for the second pair of $$a^2$$ and $$b^2$$ if defined |
 | ...                     | more back stresses                                                |
 
+## Remarks
+
+The parser supplies defaults for the first six numbers, namely $$E=2\times10^5$$, $$\nu=0.2$$, $$\sigma_y=4\times10^2$$, $$k_l=0$$, $$k_s=5\times10^2$$ and $$m=10$$.
+After those six numbers the remaining values are read as consecutive pairs of $$a^i$$ and $$b^i$$.
+An odd number of trailing values is interpreted as a final density.
+Setting $$b^i=0$$ with $$a^i\neq0$$ gives linear kinematic hardening rather than the classic J2 model, despite the wording in the example below.
+Setting all $$a^i=0$$ leaves pure isotropic hardening.
+The isotropic part is a Voce law plus a linear term, so the saturated stress is $$\sigma_y+k_s+k_l p$$.
+Use [`VAFCRP`](VAFCRP.md) when viscosity is required, and [`ArmstrongFrederick1D`](../../Material1D/vonMises/ArmstrongFrederick1D.md) for the uniaxial version.
+Use a three-dimensional solid element such as `C3D8` with this material.
+
 ## Example
 
 Here a few examples are shown.
 
 ### Isotropic Hardening Only
 
-There is no difference between the classic J2 plasticity model and this AF steel model if only isotropic hardening is
-defined.
+There is no difference between the classic J2 plasticity model and this AF steel model if only isotropic hardening is defined.
 
 ```
 material ArmstrongFrederick 1 2E2 .2 .1 1. .05 1000.
@@ -95,8 +132,9 @@ material ArmstrongFrederick 1 2E2 .2 .1 1. .05 1000.
 
 ### Kinematic Hardening Only
 
-If $$a\neq0$$ and $$b=0$$, there is no difference between the classic J2 plasticity model and this AF steel model. A
-linear kinematic hardening rule is implied. Normally at least one set of $$a^1$$ and $$b^1$$ is defined.
+If $$a\neq0$$ and $$b=0$$, there is no difference between the classic J2 plasticity model and this AF steel model.
+A linear kinematic hardening rule is implied.
+Normally at least one set of $$a^1$$ and $$b^1$$ is defined.
 
 ```
 material ArmstrongFrederick 1 2E2 .2 .1 0. 0. 0. 50. 500.

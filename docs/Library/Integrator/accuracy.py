@@ -2,6 +2,7 @@ import dataclasses
 import os
 import shutil
 import subprocess
+import sys
 from itertools import cycle
 
 import h5py
@@ -38,8 +39,7 @@ LS = get_line_style()
 def get_line_color():
     color_tuple = ["r", "g", "b"]
 
-    for v in cycle(color_tuple):
-        yield v
+    yield from cycle(color_tuple)
 
 
 LC = get_line_color()
@@ -149,7 +149,7 @@ results = {}
 
 def numerical(vibrator, pick):
     def read_h5(name):
-        with h5py.File(f"{name}-{str(pick)}.h5", "r") as f:
+        with h5py.File(f"{name}-{pick!s}.h5", "r") as f:
             data = f[f"/{name}/{name}2"]
             return data[:, 0], data[:, 1]
 
@@ -187,6 +187,7 @@ def run(config):
 
         subprocess.run(
             ["suanpan", "-np", "-f", "tester.sp"],
+            check=False,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
@@ -285,7 +286,7 @@ def run(config):
 if __name__ == "__main__":
     if not shutil.which("suanpan"):
         print("suanpan command not found.")
-        exit(1)
+        sys.exit(1)
 
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
 

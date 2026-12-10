@@ -5,7 +5,7 @@
 ## References
 
 1. [Distributed plasticity analysis of steel building structural systems](https://www.proquest.com/dissertations-theses/distributed-plasticity-analysis-steel-building/docview/304696456/se-2)
-2. [Analysis and Design of Elastic Beams: Computational Methods](https://doi.org/10.1002/9780470172667)
+2. [ISBN 978-0-470-17266-7](https://search.worldcat.org/search?q=bn:9780470172667)
 
 ## Syntax
 
@@ -50,8 +50,7 @@ The normal strain is defined according to Alemdar's thesis (Eq. 7.63).
 The shear strains are defined according to Pilkey's book (Eq. 5.3).
 
 Alemdar's thesis and its derivatives use $$\gamma=-2n\phi'$$ to define the shear strain.
-This definition is acceptable for thin-walled sections, where a clear physical implication of parameter $$n$$ can be
-found.
+This definition is acceptable for thin-walled sections, where a clear physical implication of parameter $$n$$ can be found.
 For arbitrary sections, such a definition would be problematic.
 We use a general definition instead.
 Then there are two shear components instead of one.

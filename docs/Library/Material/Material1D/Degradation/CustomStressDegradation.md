@@ -2,8 +2,21 @@
 
 Stress History Based Degradation With Custom Rules
 
-This model implements the [universal damage model](Degradation.md) assuming the degradation factor depends on
-the stress history.
+This model implements the [universal damage model](Degradation.md) assuming the degradation factor depends on the stress history.
+
+## Background
+
+This wrapper is the stress-driven member of the [degradation family](Degradation.md).
+It scales the intact stress of a host material by a factor that evolves with extreme values of that intact stress.
+Let $$\bar\sigma$$ denote the stress returned by the host material.
+The wrapper records $$\bar\sigma_{\max}$$ and $$\bar\sigma_{\min}$$ over the loading history and sets $$D_+=D_+(\bar\sigma_{\max})$$ and $$D_-=D_-(\bar\sigma_{\min})$$.
+On a new extreme the tangent stiffness follows the stress-dependent chain rule given in [`Degradation`](Degradation.md),
+
+$$
+K=\left(D+\bar\sigma\frac{\mathrm{d}D}{\mathrm{d}\bar\sigma_{\text{ext}}}\right)\bar K,
+$$
+
+while unloading below the previous extreme gives $$K=D\bar K$$.
 
 ## Syntax
 
@@ -19,8 +32,7 @@ material CustomStressDegradation (1) (2) (3) [4]
 
 It is possible to assign different degradation evolution rules for tension and compression.
 
-The degradation expression shall take one scalar input and return a vector of two scalars, of which the first is the 
-degradation factor while the second is the derivative of the degradation factor with respect to the input.
+The degradation expression shall take one scalar input and return a vector of two scalars, of which the first is the degradation factor while the second is the derivative of the degradation factor with respect to the input.
 
 The degradations for positive/negative stresses are defined separately.
 
@@ -29,8 +41,18 @@ D_{pos}=D_{pos}(\bar{\sigma}_{max}),\quad
 D_{neg}=D_{neg}(\bar{\sigma}_{min}).
 $$
 
-In which $$\bar{\sigma}_{max}$$ is the maximum stress (positive) of the whole loading history,
-and $$\bar{\sigma}_{min}$$ is the minimum stress (negative) of the whole loading history.
+Here $$\bar{\sigma}_{max}$$ is the maximum stress (positive) of the whole loading history, and $$\bar{\sigma}_{min}$$ is the minimum stress (negative) of the whole loading history.
+
+The host material tag `(2)` must refer to an already defined one-dimensional material.
+If the compression expression is omitted, the tension expression is reused with the absolute value of the stress as input and the derivative negated, so a single expression defines a symmetric law.
+
+!!! info "deviation from theory"
+    With one expression it is evaluated at $$|\bar\sigma|$$ and the derivative is negated instead of passing the negative stress directly.
+    The compression law is therefore the mirror image of the tension law and cannot be calibrated independently with a single expression.
+
+The branch is selected by the sign of the intact stress returned by the host material.
+The wrapper inherits the density of the host and records the two degradation factors as `DT` and `DC`.
+For a strain-driven law use [`CustomStrainDegradation`](CustomStrainDegradation.md).
 
 ## Example
 
@@ -66,8 +88,7 @@ To use it, one shall use the [`SimpleVector`](../../../../Collection/Define/expr
 expression SimpleVector 1 x y|2 exp_t
 ```
 
-Here we use $$x$$ as the input ($$\bar{\sigma}$$) and $$y[0]$$ as the degradation ($$D$$), $$y[1]$$ as the derivative 
-($$\dfrac{\mathrm{d}D}{\mathrm{d}\bar{\sigma}}$$).
+Here we use $$x$$ as the input ($$\bar{\sigma}$$) and $$y[0]$$ as the degradation ($$D$$), $$y[1]$$ as the derivative ($$\dfrac{\mathrm{d}D}{\mathrm{d}\bar{\sigma}}$$).
 
 ### Same Degradation for Tension and Compression
 

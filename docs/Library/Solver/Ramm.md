@@ -29,8 +29,7 @@ set fixed_step_size (1)
 
 1. A proper arc length shall be manually input to achieve an efficient analysis.
 2. Often the arc length is allowed to change depending on the smoothness of the turning point.
-3. If the arc length is not fixed, a positive minimum/maximum arc length (step size) will kick in to prevent the
-   arc length from being too small/large.
+3. If the arc length is not fixed, a positive minimum/maximum arc length (step size) will kick in to prevent the arc length from being too small/large.
 4. Any non-positive values for the minimum/maximum arc length will be ignored.
 
 A good overview of the method and its implementation details can be found in Crisfield's book (ISBN: 9780471929567), see Chapter 9.
@@ -45,28 +44,27 @@ set symm_mat 0
 
 If positive definiteness is known to be guaranteed, symmetric storage can also be used.
 
-For general cases, the (sign of) determinant of the tangent stiffness is required to identify turning points.
-**Not all solvers support the computation of determinant.**
+Turning-point detection uses `sign_det()` of the tangent stiffness.
 
 ### Without MPI
 
-Only `LAPACK` based solvers can be used.
-Thus, one needs to use the following settings.
-Note they are all default settings thus do not need to be explicitly set.
-The point is **do not choose something else**.
+`LAPACK`, `SPIKE` and GPU SPIKE provide `sign_det()` with asymmetric banded storage.
+`CUDA` requires a GPU build.
 
 ```text
 set symm_mat 0
 set band_mat 1
 set sparse_mat 0
 set system_solver LAPACK
+# LAPACK (default), SPIKE or CUDA
 ```
 
 ### With MPI
 
-Only the `MUMPS` solver is able to compute the determinant.
-`ScaLAPACK` based solvers do not support inspection of factorization thus cannot provide an efficient way of computing determinant.
-Thus, one needs to enable sparse storage and choose the `MUMPS` solver.
+Distributed builds are supported.
+An `ArcLength` step forces `MUMPS` for sparse storage and `LAPACK` (ScaLAPACK) for dense storage, because both distributed containers implement `sign_det()`.
+Explicit solver selection is therefore unnecessary for an `ArcLength` step.
+A `Ramm` solver used in another static step needs one of these containers, for example
 
 ```text
 set sparse_mat 1

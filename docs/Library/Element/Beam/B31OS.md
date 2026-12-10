@@ -6,9 +6,22 @@
 * Number of DoFs: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, Warping)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3, WARP
 
+## Background
+
+[`B31OS`](B31OS.md) is the inelastic three-dimensional beam element for thin-walled open sections and extends the kinematic framework of [`B31`](B31.md) with a warping degree of freedom.
+Here "OS" denotes open section, as in the `B3DOSL` and `B3DOSC` orientations.
+Following Vlasov theory, the twist $$\phi$$ of an open section is accompanied by an axial warping displacement, so that the section response includes the bimoment $$B=-EI_w\phi''$$ and the Wagner stress resultant in addition to the St. Venant torque.
+The element maps the seven nodal DoFs $$(U_1,U_2,U_3,UR_1,UR_2,UR_3,WARP)$$ to nine local deformations comprising uniform axial elongation, near- and far-end strong- and weak-axis bending rotations, near- and far-end twists and near- and far-end warping rates.
+Those nine quantities are interpolated to the twelve section strains listed in the remarks below.
+The twist $$\phi$$ is interpolated with cubic Hermite functions, which is the circumvention of membrane locking reported in the reference and noted in the remarks below.
+The section returns the six resultants $$\begin{bmatrix}P&M_z&M_y&W&B&T_{sv}\end{bmatrix}$$, and the tangent and resistance are assembled with a Lobatto rule in the same way as [`B31`](B31.md).
+For a purely elastic response with directly supplied $$E$$, $$G$$, $$A$$, $$I_z$$, $$I_y$$, $$J$$ and $$I_w$$, use [`EB31OS`](EB31OS.md) instead.
+
 ## References
 
 1. [Distributed plasticity analysis of steel building structural systems](https://www.proquest.com/dissertations-theses/distributed-plasticity-analysis-steel-building/docview/304696456/se-2)
+2. [Thin-Walled Elastic Beams](https://search.worldcat.org/search?q=ti:Thin-Walled+Elastic+Beams)
+3. [ISBN 978-0-486-41181-1](https://search.worldcat.org/search?q=bn:9780486411811)
 
 ## Syntax
 
@@ -25,25 +38,24 @@ element B31OS (1) (2) (3) (4) (5) [6] [7]
 
 ## Remarks
 
-1. The Lobatto integration is used by default. The number of integration points ranges from 3 to 20.
+1. The Lobatto integration is used by default.
+   The number of integration points ranges from 3 to 20.
 2. Please check [`orientation`](Orientation.md) for its definition.
-3. To use the corotational formulation for nonlinearity, please attach a corotational
-   transformation [`B3DOSC`](Orientation.md).
+3. To use the corotational formulation for nonlinearity, please attach a corotational transformation [`B3DOSC`](Orientation.md).
 4. The reference also introduced a circumvention of membrane locking.
    It _**is**_ implemented in this element.
    The Hermite shape function is used for the interpolation of $$\phi$$.
 5. A 3D OS section is required for this element.
 
-Alemdar's thesis contains a few typos. The following expressions are confirmed to be correct and used in the
-implementation.
+Alemdar's thesis contains a few typos.
+The following expressions are confirmed to be correct and used in the implementation.
 
 1. Eq. 7.12 (Eq. 7.63)
 2. Eq. 7.41
 3. Eq. 7.69
 
 Use `S` to record section forces.
-Each section contains six force components, namely axial force, bending moment about major axis, bending moment about
-minor axis, Wagner stress resultant, bi-moment and St. Venant torsion.
+Each section contains six force components, namely axial force, bending moment about major axis, bending moment about minor axis, Wagner stress resultant, bi-moment and St. Venant torsion.
 
 $$
 \begin{bmatrix}
@@ -95,8 +107,8 @@ The cantilever beam with the angle section is under an axial load applied at the
 #### Remarks
 
 1. The section is not rotated.
-2. The axial load is applied at the shear centre. The section is defined in the local coordinate system in which the shear centre is the origin.
-
+2. The axial load is applied at the shear centre.
+   The section is defined in the local coordinate system in which the shear centre is the origin.
 
 ```python
 from subprocess import run
@@ -118,25 +130,22 @@ geom = Geometry.from_points(
 geom.create_mesh(mesh_sizes=2)
 geom.plot_geometry()
 
-to_fibre_section(geom, save_to='angle.sp', material_mapping={'default': 1})
+to_fibre_section(geom, save_to="angle.sp", material_mapping={"default": 1})
 
 pass
 ```
-
 
     
 ![png](B31OS.BENCHMARK_files/B31OS.BENCHMARK_1_0.png)
     
 
-
 We use the following model to test.
-
 
 ```python
 from matplotlib import pyplot as plt
 from h5py import File
 
-model = '''# cantilever beam with angle section
+model = """# cantilever beam with angle section
 node 1 0 0 0
 node 2 350 0 0
 node 3 700 0 0
@@ -171,70 +180,64 @@ analyze
 save recorder 1
 
 exit
-'''
+"""
 
-with open('angle.analysis.sp', 'w') as f:
+with open("angle.analysis.sp", "w") as f:
     f.write(model)
 
-executable = ['suanPan', 'suanPan.exe', 'suanpan']
+executable = ["suanPan", "suanPan.exe", "suanpan"]
 is_run = False
 
 for exe in executable:
     if shutil.which(exe):
-        run([exe, '-f', 'angle.analysis.sp'])
+        run([exe, "-f", "angle.analysis.sp"])
         is_run = True
         break
 
 if is_run:
-    with File('R1-U.h5', 'r') as f:
-        data = f['R1-U/R1-U5']
+    with File("R1-U.h5", "r") as f:
+        data = f["R1-U/R1-U5"]
         U1 = -data[:, 1]
         U2 = data[:, 2]
         U3 = -data[:, 3]
         LOAD = data[:, 0] * 60
-    plt.plot(U1, LOAD, label='|U1|')
-    plt.plot(U2, LOAD, label='|U2|')
-    plt.plot(U3, LOAD, label='|U3|')
-    plt.xlabel('displacement magnitude')
-    plt.ylabel('axial load')
+    plt.plot(U1, LOAD, label="|U1|")
+    plt.plot(U2, LOAD, label="|U2|")
+    plt.plot(U3, LOAD, label="|U3|")
+    plt.xlabel("displacement magnitude")
+    plt.ylabel("axial load")
     plt.legend()
     plt.show()
 ```
-
 
     
 ![png](B31OS.BENCHMARK_files/B31OS.BENCHMARK_3_0.png)
     
 
-
 ### Flat Bar
 
 ![cantilever beam with flat bar](Flat.svg)
 
-
 ```python
 from sectionproperties.pre.library import rectangular_section
 
-geom = rectangular_section(d=30, b=.6).shift_section(-.3, -15)
-geom.create_mesh(mesh_sizes=.05)
+geom = rectangular_section(d=30, b=0.6).shift_section(-0.3, -15)
+geom.create_mesh(mesh_sizes=0.05)
 geom.plot_geometry()
 
-to_fibre_section(geom, save_to='flat.sp', material_mapping={'default': 1})
+to_fibre_section(geom, save_to="flat.sp", material_mapping={"default": 1})
 
 pass
 ```
-
 
     
 ![png](B31OS.BENCHMARK_files/B31OS.BENCHMARK_5_0.png)
     
 
-
 Here we use the arc-length algorithm to solve the problem.
 
-
 ```python
-model = '''# cantilever beam with angle section
+model = """# cantilever beam with angle section
 node 1 0 0 0
 node 2 60 0 0
 node 3 120 0 0
@@ -271,59 +274,53 @@ analyze
 save recorder 1
 
 exit
-'''
+"""
 
-with open('flat.analysis.sp', 'w') as f:
+with open("flat.analysis.sp", "w") as f:
     f.write(model)
 
 is_run = False
 
 for exe in executable:
     if shutil.which(exe):
-        run([exe, '-f', 'flat.analysis.sp'])
+        run([exe, "-f", "flat.analysis.sp"])
         is_run = True
         break
 
 if is_run:
-    with File('R1-U.h5', 'r') as f:
-        data = f['R1-U/R1-U5']
+    with File("R1-U.h5", "r") as f:
+        data = f["R1-U/R1-U5"]
         U2 = data[:, 2]
-        LOAD = data[:, 0] * .001  # reference load
-    plt.plot(U2, LOAD, label='U2')
-    plt.xlabel('displacement magnitude')
-    plt.ylabel('transverse load')
+        LOAD = data[:, 0] * 0.001  # reference load
+    plt.plot(U2, LOAD, label="U2")
+    plt.xlabel("displacement magnitude")
+    plt.ylabel("transverse load")
     plt.legend()
     plt.show()
 ```
-
 
     
 ![png](B31OS.BENCHMARK_files/B31OS.BENCHMARK_7_0.png)
     
 
-
 ### Flat Bar Twisting
-
 
 ```python
 geom = rectangular_section(d=200, b=10).shift_section(-5, -100)
 geom.create_mesh(mesh_sizes=2)
 geom.plot_geometry()
 
-to_fibre_section(geom, save_to='flat2.sp', material_mapping={'default': 1})
+to_fibre_section(geom, save_to="flat2.sp", material_mapping={"default": 1})
 
 pass
 ```
-
 
     
 ![png](B31OS.BENCHMARK_files/B31OS.BENCHMARK_9_0.png)
     
 
-
-
 ```python
-model = '''# cantilever beam with angle section
+model = """# cantilever beam with angle section
 node 1 0 0 0
 node 2 250 0 0
 node 3 500 0 0
@@ -358,33 +355,31 @@ analyze
 save recorder 1
 
 exit
-'''
+"""
 
-with open('flat2.analysis.sp', 'w') as f:
+with open("flat2.analysis.sp", "w") as f:
     f.write(model)
 
 is_run = False
 
 for exe in executable:
     if shutil.which(exe):
-        run([exe, '-f', 'flat2.analysis.sp'])
+        run([exe, "-f", "flat2.analysis.sp"])
         is_run = True
         break
 
 if is_run:
-    with File('R1-RF.h5', 'r') as f:
-        data = f['R1-RF/R1-RF5']
+    with File("R1-RF.h5", "r") as f:
+        data = f["R1-RF/R1-RF5"]
         torque = data[:, 4]
         twist = data[:, 0] * 1.4
     plt.plot(twist, torque)
-    plt.xlabel('twist')
-    plt.ylabel('torque')
+    plt.xlabel("twist")
+    plt.ylabel("torque")
     plt.show()
 ```
-
 
     
 ![png](B31OS.BENCHMARK_files/B31OS.BENCHMARK_10_0.png)
     
-
 

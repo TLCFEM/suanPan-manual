@@ -2,12 +2,25 @@
 
 Symmetric/Asymmetric Flag
 
-Some self-centering and rocking systems show flag shaped hysteresis behavior. The `Flag01` model defines a symmetric
-flag shaped hysteresis rule. The `Flag02` model is an extension of the `Flag01` model and defines an asymmetric flag
-shaped hysteresis rule.
+Some self-centering and rocking systems show flag-shaped hysteresis behavior.
+The `Flag01` model defines a symmetric flag-shaped hysteresis rule.
+The `Flag02` model is an extension of the `Flag01` model and defines an asymmetric flag-shaped hysteresis rule.
 
-More flexible flag shaped hysteresis behavior can be achieved by combining multilinear elastic model with for example
-bilinear hardening model.
+More flexible flag-shaped hysteresis behavior can be achieved by combining a multilinear elastic model with, for example, a bilinear hardening model.
+
+## Theory
+
+The flag-shaped rule reproduces the narrow loop of post-tensioned, rocking or self-centering systems.
+On first loading the stress follows $$\sigma=E\varepsilon$$ up to the yield strain $$\varepsilon_y=\sigma_y/E$$, after which the post-yield slope is $$E_h=\eta E$$.
+At a reversal the response unloads with the initial modulus $$E$$ until the stress reaches the residual value $$\sigma_r$$, which may be positive, zero or negative.
+The branch between this residual stress and the opposite yield point uses the reduced slope $$E_h$$, producing the two slender flaps of the flag.
+A positive residual stress gives a wide flag and significant energy dissipation, while a negative residual stress increases the self-centering tendency and reduces the residual deformation.
+The symmetric `Flag01` form sets the compression yield and residual stresses to the negatives of the tension values and uses the same hardening ratio in both directions.
+The four history variables record the tension and compression reversal strains and the strains where the low-stress branches begin.
+
+!!! info "deviation from theory"
+    The symmetric `Flag01` form fixes the compression yield and residual stresses to the negatives of the tension values and reuses the same hardening ratio.
+    Different tension and compression hardening ratios require the asymmetric `Flag02` form.
 
 ## Syntax
 
@@ -44,8 +57,11 @@ material Flag02 (1) (2) (3) (4) (5) (6) (7) (8) [9]
 ## Remarks
 
 1. `Flag01` is a wrapper of `Flag02`.
-2. If `Flag01` is used, the compression yield stress and residual stress would be `-(3)` and `-(4)` so that the response
-   would be symmetric.
+2. If `Flag01` is used, the compression yield stress and residual stress would be `-(3)` and `-(4)` so that the response would be symmetric.
+3. The yield stresses are converted to absolute values, but the residual stresses keep their sign so that the self-centering can be tuned.
+4. The hardening arguments are ratios that multiply the elastic modulus.
+5. When `Flag02` is used, the compression yield stress should be entered as a negative value as shown in the example.
+6. Use the model with one-dimensional truss or beam elements for self-centering braces, rocking piers or flag-shaped connections.
 
 ## Usage
 

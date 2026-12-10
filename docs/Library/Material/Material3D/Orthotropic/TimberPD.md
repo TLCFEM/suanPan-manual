@@ -2,6 +2,17 @@
 
 Timber Plastic-Damage Model
 
+## Background
+
+The model couples the bilinear Hoffman plasticity of [`BilinearHoffman`](BilinearHoffman.md) with two independent scalar damage variables, one for tensile stress and one for compressive stress.
+The trial stress is split into tensile and compressive parts by an eigen-decomposition of the stress tensor.
+Each part is filtered by a Hill-type equivalent measure built from the corresponding set of tensile or compressive strengths.
+The thresholds $$r_t$$ and $$r_c$$ are the largest equivalent stresses observed so far and are stored as history variables.
+The final stress is $$(1-\omega_t)\mathbf\sigma_t+(1-\omega_c)\mathbf\sigma_c$$, where $$\mathbf\sigma_t$$ and $$\mathbf\sigma_c$$ are the tensile and compressive parts.
+
+!!! info "deviation from theory"
+    The damage driving measures are Hill-type equivalent stresses of the split stress, not the Hoffman yield function used for the plastic backbone.
+
 ## References
 
 1. [Constitutive Modelling Cookbook](https://github.com/TLCFEM/constitutive-modelling-cookbook/releases/download/latest/COOKBOOK.pdf)
@@ -27,8 +38,7 @@ material TimberPD (1) (2...7) (8...10) (11...19) (20) (21) (22) (23) (24) (25) (
 
 ## Remarks
 
-1. The yield stress shall be arranged in the following order: $$\sigma_{11}^t$$, $$\sigma_{11}^c$$, $$\sigma_{22}^t$$,
-    $$\sigma_{22}^c$$, $$\sigma_{33}^t$$, $$\sigma_{33}^c$$, $$\sigma_{12}^0$$, $$\sigma_{23}^0$$, $$\sigma_{13}^0$$.
+1. The yield stress shall be arranged in the following order: $$\sigma_{11}^t$$, $$\sigma_{11}^c$$, $$\sigma_{22}^t$$, $$\sigma_{22}^c$$, $$\sigma_{33}^t$$, $$\sigma_{33}^c$$, $$\sigma_{12}^0$$, $$\sigma_{23}^0$$, $$\sigma_{13}^0$$.
 2. The original paper documents a comprehensive procedure to determine hardening parameter $$h$$.
 
 ## Damage
@@ -57,7 +67,17 @@ $$
 
 The parameter $$b_c$$ will be clamped to $$0\leq{}b_c\leq1$$.
 
+!!! warning "implementation limitation"
+    The parameters $$b_t$$ and $$b_c$$ are clamped to $$[0,1]$$.
+
+!!! note "developer note"
+    The initial thresholds $$r_t^0$$ and $$r_c^0$$ are floored at machine epsilon.
+
 View and edit parameters to see how they affect the damage evolution.
+
+!!! warning "implementation limitation"
+    The damage evolution is local and has no intrinsic length scale.
+    Softening results can therefore depend on mesh refinement.
 
 <iframe src="https://www.desmos.com/calculator/8v6hsu3iga?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
 
