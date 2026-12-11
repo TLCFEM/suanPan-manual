@@ -123,7 +123,7 @@ set sub_system_solver (1)
 # (1) string, auxiliary system solver name
 ```
 
-Accepted values are `LAPACK`, `SPIKE`, `SUPERLU`, `LIS`, `MUMPS`, `CUDA`, `MAGMA`, `PARDISO` and `FGMRES`, subject to the libraries available in the build.
+Accepted values are `LAPACK`, `SPIKE`, `SUPERLU`, `LIS`, `MUMPS`, `CUDA`, `PARDISO` and `FGMRES` for `sub_system_solver`, and additionally `MAGMA` for `system_solver`, subject to the libraries available in the build.
 
 #### Mixed Precision Algorithm
 
@@ -145,7 +145,7 @@ set iterative_refinement (1)
 # (1) integer, maximum number of refinements
 ```
 
-It **cannot** exceed 256.
+It **cannot** exceed 255.
 
 #### Iterative Refinement Tolerance
 
@@ -182,12 +182,13 @@ See [here](magma.md) for more details.
 
 #### For Single Node Machine
 
-With `SP_ENABLE_MPI` **disabled**, all available settings are summarised in the following table.
+With `SP_ENABLE_MPI` **disabled**, the commonly used settings are summarised in the following table.
+Additional combinations, such as `MAGMA` with banded or sparse storage, are also available.
 
 | storage       | configuration         | configuration        | system solver  | mixed precision | subroutine in external library |
 |---------------|-----------------------|----------------------|----------------|-----------------|--------------------------------|
 | full          | `set symm_mat false`  | `set band_mat false` | `LAPACK`       | yes             | (default) `d(s)gesv`           |
-|               |                       |                      | `CUDA`         | yes             | `cusolverDnD(S)gesv`           |
+|               |                       |                      | `CUDA`         | yes             | `cusolverDnD(S)getrf` + `cusolverDnD(S)getrs` |
 | symm. banded  | `set symm_mat true`   | `set band_mat true`  | `LAPACK`       | yes             | (default) `d(s)pbsv`           |
 | asymm. banded | `set symm_mat false`  | `set band_mat true`  | `LAPACK`       | yes             | (default) `d(s)gbsv`           |
 |               |                       |                      | `SPIKE`        | yes             | `d(s)spike_gbtrf` + `d(s)spike_gbtrs` |

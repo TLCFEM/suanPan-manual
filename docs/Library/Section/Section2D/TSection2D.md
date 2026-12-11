@@ -18,9 +18,9 @@ section TSection2D (1) (2...5) (6) [7] [8]
 ## Remarks
 
 1. Section dimensions are:
-   * `(2)` top flange height
+   * `(2)` top flange width
    * `(3)` top flange thickness
-   * `(4)` web width
+   * `(4)` web height
    * `(5)` web thickness
 2. The flange is at the top of the local coordinate system.
 

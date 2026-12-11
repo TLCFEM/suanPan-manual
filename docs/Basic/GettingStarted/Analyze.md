@@ -50,13 +50,13 @@ For this model, it is
 +--------------------------------------------------------+
 |             ____             suanPan is an open source |
 |   ___ _   _|  _ \ __ _ _ __     FEM framework (64-bit) |
-|  / __| | | | |_) / _` | '_ \           Canopus (3.8.0) |
-|  \__ \ |_| |  __/ (_| | | | |        by tlc @ 236da9bc |
+|  / __| | | | |_) / _` | '_ \             Deneb (4.4.0) |
+|  \__ \ |_| |  __/ (_| | | | |        by tlc @ 01880e66 |
 |  |___/\__,_|_|   \__,_|_| |_|      all rights reserved |
 |                                 10.5281/zenodo.1285221 |
 +--------------------------------------------------------+
 |  🧮 https://github.com/TLCFEM/suanPan                  |
-|  📚 https://tlcfem.github.io/suanPan-manual/latest     |
+|  📚 https://suanpan.tlcfem.top                         |
 +--------------------------------------------------------+
 |  🎧 https://bit.ly/vsc-sp                              |
 +--------------------------------------------------------+
@@ -84,7 +84,7 @@ $$
 The analytical solution of the vertical tip displacement is
 
 $$
-v=\dfrac{PL^3}{3EI}=\dfrac{23\times1.34^3}{3\times132\times6.835}=0.020476.
+v=\dfrac{PL^3}{3EI}=\dfrac{23\times1.34^3}{3\times132\times6.825}=0.020476.
 $$
 
 Continue with [Model Syntax](Syntax.md).

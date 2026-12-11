@@ -5,7 +5,7 @@ Newmark Time Integration
 ## Syntax
 
 ```text title="Newmark"
-integrator Newmark (1) [2] [3]
+integrator Newmark (1) [(2) (3)]
 # (1) int, unique tag
 # [2] double, alpha, default: 0.25
 # [3] double, beta, default: 0.5

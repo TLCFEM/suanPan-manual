@@ -8,14 +8,14 @@ The `RayleighNewmark` integrator is simply a wrapper of the `Newmark` integrator
 
 ```
 # valid starting from version 2.x
-integrator RayleighNewmark (1) (2) (3) (4) (5) (6) (7)
+integrator RayleighNewmark (1) (2) (3) [4] [5] [6] [7]
 # (1) int, unique tag
-# (2) double, alpha (beta in some references) in Newmark method, normally 0.25
-# (3) double, beta (gamma in some references) in Newmark method, normally 0.5
-# (4) double, alpha
-# (5) double, beta
-# (6) double, theta
-# (7) double, eta
+# (2) double, alpha (beta in some references) in Newmark method
+# (3) double, beta (gamma in some references) in Newmark method
+# [4] double, alpha, default: 0.0
+# [5] double, beta, default: 0.0
+# [6] double, theta, default: 0.0
+# [7] double, eta, default: 0.0
 ```
 
 ## Theory

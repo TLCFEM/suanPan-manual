@@ -36,7 +36,7 @@ Use the `domain` command to create or switch to other domains.
 ```
 suanPan ~<> domain 2
 debug: Domain 2 ctor() called.
-create_new_domain() successfully creates Domain 2.
+Domain 2 is successfully created.
 suanPan ~<>
 ```
 
@@ -45,27 +45,27 @@ Domains can be deleted with `erase`, `remove` or `delete`.
 ```
 suanPan ~<> domain 2
 debug: Domain 2 ctor() called.
-create_new_domain() successfully creates Domain 2.
+Domain 2 is successfully created.
 suanPan ~<> domain 3
 debug: Domain 3 ctor() called.
-create_new_domain() successfully creates Domain 3.
+Domain 3 is successfully created.
 suanPan ~<> domain 4
 debug: Domain 4 ctor() called.
-create_new_domain() successfully creates Domain 4.
+Domain 4 is successfully created.
 suanPan ~<> domain 5
 debug: Domain 5 ctor() called.
-create_new_domain() successfully creates Domain 5.
+Domain 5 is successfully created.
 suanPan ~<> remove domain 2
 debug: Domain 2 dtor() called.
 suanPan ~<> erase domain 5
 debug: Domain 5 dtor() called.
-erase_domain() switches to Domain 1.
+Switch to domain 1.
 suanPan ~<> domain 4
-create_new_domain() switches to Domain 4.
+Switch to domain 4.
 suanPan ~<> delete domain 3
 debug: Domain 3 dtor() called.
 suanPan ~<> remove domain 4
-erase_domain() switches to Domain 1.
+Switch to domain 1.
 suanPan ~<>
 ```
 

@@ -19,7 +19,7 @@ W=\dfrac{\mu}{2}\left[I_1-3+\dfrac{1}{\beta}\left(I_3^{-\beta}-1\right)\right],\
 $$
 
 Here $$E$$ and $$\nu$$ are the small-strain Young's modulus and Poisson's ratio.
-The code stores $$\mu$$ and $$\tfrac12(1+\beta)$$ and evaluates the stress as
+The code stores $$\mu$$ and $$1+\beta$$ and evaluates the stress as
 
 $$
 \mathbf S=\mu\left(\mathbf I-I_3^{-(1+\beta)}\operatorname{cof}\mathbf C\right)

@@ -67,7 +67,7 @@ The following key-value options are available to customise the solver:
 |               | `ISAI`, `NONE`                                                                              |
 | `--trisolver` | `CG`, `BICGSTAB`, `QMR`, `TFQMR`, `GMRES`, `JACOBI`, `VBJACOBI`                             |
 |               | `BA`, `BAO`, `IDR`, `CGS`, `CUSOLVE`, `SYNCFREESOLVE`, `ISAI`, `NONE`                       |
-| `--basic`     | `0` or `1`                                                                                  |
+| `--basic`     | flag, no value; enables the basic solver mode                                               |
 | `--blocksize` | positive integer                                                                            |
 | `--alignment` | positive integer                                                                            |
 | `--restart`   | positive integer                                                                            |

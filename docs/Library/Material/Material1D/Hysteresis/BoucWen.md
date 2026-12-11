@@ -58,13 +58,14 @@ The resulting nonlinear equation for the trial value of $$z$$ is solved by Newto
 ## Syntax
 
 ```text title="BoucWen"
-material BoucWen (1) (2) (3) (4) (5) (6)
+material BoucWen (1) (2) (3) (4) (5) (6) [7]
 # (1) int, unique material tag
 # (2) double, elastic modulus
 # (3) double, yield stress
 # (4) double, hardening ratio
 # (5) double, beta, a positive parameter
 # (6) double, n, a positive exponent
+# [7] double, density, default: 0.0
 ```
 
 ## Caveat

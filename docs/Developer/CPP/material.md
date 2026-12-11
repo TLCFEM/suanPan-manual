@@ -20,44 +20,52 @@ The material model shall compute the response of the trial state based on the cu
 
 ## Abstraction
 
-The abstraction of the `Material` class is given in the `MaterialBase` class.
+The `Material` class is defined in `Material/Material.h`.
 
 ## Data Storage
 
-All data is stored in a `struct` named `MaterialData`.
+All data is stored in a `struct` named `DataMaterial`.
 
 ```cpp
-struct MaterialData {
- const double tolerance = 1E-14;
- const double density = 0.; // density
+struct DataMaterial {
+ const double density = 0.;
  const MaterialType material_type = MaterialType::D0;
+ const PlaneType plane_type = PlaneType::N;
 
- vec current_strain;      // current status
- vec current_strain_rate; // current status
- vec current_stress;      // current status
- vec current_stress_rate; // current status
+ const double tolerance = 1E-14;
+ const double characteristic_length = 1.;
 
- vec trial_strain;      // trial status
- vec trial_strain_rate; // trial status
- vec trial_stress;      // trial status
- vec trial_stress_rate; // trial status
+ vec current_strain{}; // current status
+ vec trial_strain{};   // trial status
+ vec incre_strain{};   // incremental status
 
- vec incre_strain;      // incremental status
- vec incre_strain_rate; // incremental status
- vec incre_stress;      // incremental status
- vec incre_stress_rate; // incremental status
+ vec current_strain_rate{}; // current status
+ vec trial_strain_rate{};   // trial status
+ vec incre_strain_rate{};   // incremental status
 
- vec initial_history; // initial status
- vec current_history; // current status
- vec trial_history;   // trial status
+ vec current_strain_acc{}; // current status
+ vec trial_strain_acc{};   // trial status
+ vec incre_strain_acc{};   // incremental status
 
- mat initial_stiffness; // stiffness matrix
- mat current_stiffness; // stiffness matrix
- mat trial_stiffness;   // stiffness matrix
+ vec current_stress{}; // current status
+ vec trial_stress{};   // trial status
+ vec incre_stress{};   // incremental status
 
- mat initial_damping; // damping matrix
- mat current_damping; // damping matrix
- mat trial_damping;   // damping matrix
+ vec initial_history{}; // initial status
+ vec current_history{}; // current status
+ vec trial_history{};   // trial status
+
+ mat initial_stiffness{}; // stiffness matrix
+ mat current_stiffness{}; // stiffness matrix
+ mat trial_stiffness{};   // stiffness matrix
+
+ mat initial_damping{}; // damping matrix
+ mat current_damping{}; // damping matrix
+ mat trial_damping{};   // damping matrix
+
+ mat initial_inertial{}; // inertial matrix
+ mat current_inertial{}; // inertial matrix
+ mat trial_inertial{};   // inertial matrix
 };
 ```
 
@@ -82,7 +90,7 @@ Some methods are labelled as pure virtual methods, meaning that they need to be 
 ```cpp
  virtual void initialize(const shared_ptr<DomainBase>& = nullptr) = 0; // for initialization of the model
 
- virtual unique_ptr<Material> get_copy() = 0; // to get a deep copy for local usage
+ virtual unique_ptr<Material> unique_copy() = 0; // to get a deep copy for local usage
 
  virtual int clear_status() = 0; // state control
  virtual int commit_status() = 0; // state control
@@ -90,7 +98,7 @@ Some methods are labelled as pure virtual methods, meaning that they need to be 
 ```
 
 Apart from those five methods, the updater shall be overridden as well.
-Two methods are defined.
+Several overloads are defined.
 The first one accepts trial strain as input.
 **This method has no default behaviour, so it needs to be implemented in all derived classes; otherwise, it throws an exception.**
 
@@ -98,12 +106,13 @@ The first one accepts trial strain as input.
  virtual int update_trial_status(const vec&);
 ```
 
-The second one accepts trial strain and trial strain rate as inputs.
-By default, this method calls the above method with trial strain.
-If the material model is rate independent, this method can be left unchanged.
+The other overloads additionally accept trial strain rate and trial strain acceleration.
+By default, they call the above method with trial strain.
+If the material model is rate independent, they can be left unchanged.
 
 ```cpp
  virtual int update_trial_status(const vec&, const vec&);
+ virtual int update_trial_status(const vec&, const vec&, const vec&);
 ```
 
 Some element models may call the material model with increments.
@@ -112,22 +121,25 @@ The corresponding methods are defined as well.
 ```cpp
  virtual int update_incre_status(const vec&);
  virtual int update_incre_status(const vec&, const vec&);
+ virtual int update_incre_status(const vec&, const vec&, const vec&);
 ```
 
-By default, these two methods compute the trial state by adding increments to the current state and call the corresponding `update_trial_status()` method.
+By default, these methods compute the trial state by adding increments to the current state and call the corresponding `update_trial_status()` method.
 
-For 1D material models, the trial strain (rate) is often directly stored in a scalar.
-So the scalar versions of the above four methods are defined.
+For 1D material models, the trial strain (rate, acceleration) is often directly stored in a scalar.
+So the scalar versions of the above methods are defined.
 
 ```cpp
  int update_incre_status(double);
  int update_incre_status(double, double);
+ int update_incre_status(double, double, double);
  int update_trial_status(double);
  int update_trial_status(double, double);
+ int update_trial_status(double, double, double);
 ```
 
 By default, these methods wrap the input scalars into `vec` variables and call the corresponding vector versions of these methods.
-If there are no special considerations, these four methods do not need to be overridden.
+If there are no special considerations, these methods do not need to be overridden.
 
 ## Material In Details
 
@@ -168,7 +180,7 @@ By implementing the copy constructor (if necessary), the copier can be written i
 Each integration point needs a material object for local use.
 
 ```cpp
-unique_ptr<Material> DerivedClassName::get_copy() { return make_unique<DerivedClassName>(*this); }
+unique_ptr<Material> DerivedClassName::unique_copy() { return std::make_unique<DerivedClassName>(*this); }
 ```
 
 ### State Control
@@ -180,10 +192,12 @@ For example,
 int Material::clear_status() {
  if(!current_strain.is_empty()) current_strain.zeros();
  if(!current_strain_rate.is_empty()) current_strain_rate.zeros();
+ if(!current_strain_acc.is_empty()) current_strain_acc.zeros();
  if(!current_stress.is_empty()) current_stress.zeros();
 
  if(!trial_strain.is_empty()) trial_strain.zeros();
  if(!trial_strain_rate.is_empty()) trial_strain_rate.zeros();
+ if(!trial_strain_acc.is_empty()) trial_strain_acc.zeros();
  if(!trial_stress.is_empty()) trial_stress.zeros();
 
  if(initial_history.is_empty()) {
@@ -192,6 +206,8 @@ int Material::clear_status() {
  } else trial_history = current_history = initial_history;
 
  if(!initial_stiffness.is_empty()) trial_stiffness = current_stiffness = initial_stiffness;
+ if(!initial_damping.is_empty()) trial_damping = current_damping = initial_damping;
+ if(!initial_inertial.is_empty()) trial_inertial = current_inertial = initial_inertial;
 
  return SUANPAN_SUCCESS;
 }
@@ -199,9 +215,12 @@ int Material::clear_status() {
 int Material::commit_status() {
  if(!trial_strain.is_empty()) current_strain = trial_strain;
  if(!trial_strain_rate.is_empty()) current_strain_rate = trial_strain_rate;
+ if(!trial_strain_acc.is_empty()) current_strain_acc = trial_strain_acc;
  if(!trial_stress.is_empty()) current_stress = trial_stress;
  if(!trial_history.is_empty()) current_history = trial_history;
  if(!trial_stiffness.is_empty()) current_stiffness = trial_stiffness;
+ if(!trial_damping.is_empty()) current_damping = trial_damping;
+ if(!trial_inertial.is_empty()) current_inertial = trial_inertial;
 
  return SUANPAN_SUCCESS;
 }
@@ -209,9 +228,12 @@ int Material::commit_status() {
 int Material::reset_status() {
  if(!trial_strain.is_empty()) trial_strain = current_strain;
  if(!trial_strain_rate.is_empty()) trial_strain_rate = current_strain_rate;
+ if(!trial_strain_acc.is_empty()) trial_strain_acc = current_strain_acc;
  if(!trial_stress.is_empty()) trial_stress = current_stress;
  if(!trial_history.is_empty()) trial_history = current_history;
  if(!trial_stiffness.is_empty()) trial_stiffness = current_stiffness;
+ if(!trial_damping.is_empty()) trial_damping = current_damping;
+ if(!trial_inertial.is_empty()) trial_inertial = current_inertial;
 
  return SUANPAN_SUCCESS;
 }
