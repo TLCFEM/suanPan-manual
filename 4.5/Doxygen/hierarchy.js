@@ -979,7 +979,8 @@ var hierarchy =
               [ "RigidWallPenalty1D", "d4/d7b/class_rigid_wall_penalty1_d.html", null ],
               [ "RigidWallPenalty2D", "d0/d5a/class_rigid_wall_penalty2_d.html", null ],
               [ "RigidWallPenalty3D", "db/dd2/class_rigid_wall_penalty3_d.html", null ]
-            ] ]
+            ] ],
+            [ "UniformDisplacement", "d4/d5e/class_uniform_displacement.html", null ]
           ] ],
           [ "Load", "df/d07/class_load.html", [
             [ "BodyForce", "d6/d28/class_body_force.html", [

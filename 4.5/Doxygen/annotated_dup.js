@@ -726,6 +726,7 @@ var annotated_dup =
     [ "UDDNewmark", "d6/dea/class_u_d_d_newmark.html", "d6/dea/class_u_d_d_newmark" ],
     [ "UDNewmark", "de/d87/class_u_d_newmark.html", "de/d87/class_u_d_newmark" ],
     [ "Uniaxial", "d7/de2/class_uniaxial.html", "d7/de2/class_uniaxial" ],
+    [ "UniformDisplacement", "d4/d5e/class_uniform_displacement.html", "d4/d5e/class_uniform_displacement" ],
     [ "UniqueTag", "db/db8/class_unique_tag.html", "db/db8/class_unique_tag" ],
     [ "UniversalOS", "da/d4f/class_universal_o_s.html", "da/d4f/class_universal_o_s" ],
     [ "VAFCRP", "d9/d6d/class_v_a_f_c_r_p.html", "d9/d6d/class_v_a_f_c_r_p" ],
