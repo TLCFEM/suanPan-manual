@@ -14,7 +14,7 @@ docker run --rm -d -p 8000:8000/tcp ghcr.io/tlcfem/suanpan-manual:latest
 
 ## Python
 
-For development purposes, this manual can be built locally using [`mkdocs`](https://www.mkdocs.org/).
+For development purposes, this manual can be built locally using [`zensical`](https://zensical.org/).
 To do so, a python environment must be created.
 
 ### Tools
@@ -65,14 +65,21 @@ python -m pip install -e .
 ```
 
 Note that `doxygen` and `git` are required to be available.
-This also installs a custom mkdocs plugin to overwrite inline math expressions to properly render them.
+This also installs a custom MkDocs plugin to overwrite inline math expressions.
+Zensical does not run MkDocs plugins, so after `zensical build` the same corrections can be applied with `python plugins/overwrite/post_build.py site`.
 
 #### Build and Run
 
 The following command builds and runs the server on `localhost:8000`.
 
 ```bash
-mkdocs serve
+zensical serve
+```
+
+To build the static site into `site/` without starting a server, run the following command.
+
+```bash
+zensical build
 ```
 
 #### Make Changes
