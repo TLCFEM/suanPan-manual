@@ -19,14 +19,18 @@ The stress field uses seven modes assembled from the mapped polynomial vector $$
 The compatible strain is $$\mathbf\varepsilon_c=\mathbf B\mathbf a$$, and two enhanced strain modes $$\mathbf\varepsilon_e=\mathbf B_I\mathbf\lambda$$ are added, so $$\mathbf\varepsilon=\mathbf B\mathbf a+\mathbf B_I\mathbf\lambda$$.
 The independent strain parameters $$\mathbf\alpha$$ and stress parameters $$\mathbf\beta$$ are related through the compliance matrix $$\mathbf A=\mathbf D^{-1}\mathbf P$$.
 The discrete equations contain the arrays
+
 $$
 \mathbf H=\sum_q\mathbf P_q^\mathrm T\mathbf A_qw_q,\quad \mathbf L=\sum_q\mathbf P_q^\mathrm T\mathbf B_qw_q,\quad \mathbf L_I=\sum_q\mathbf P_q^\mathrm T\mathbf B_{Iq}w_q.
 $$
+
 The local unknowns are eliminated by static condensation.
 Since $$\mathbf H$$ is symmetric, the condensed stiffness assembled in the code is
+
 $$
 \mathbf K^e=\mathbf L^\mathrm T\mathbf H^{-1}\mathbf L-\left(\mathbf L_I^\mathrm T\mathbf H^{-1}\mathbf L\right)^\mathrm T\left(\mathbf L_I^\mathrm T\mathbf H^{-1}\mathbf L_I\right)^{-1}\left(\mathbf L_I^\mathrm T\mathbf H^{-1}\mathbf L\right).
 $$
+
 The condensation matrices $$\mathbf L$$, $$\mathbf L_I$$, $$\mathbf H$$ and their inverses are formed once at initialisation from the initial material tangent.
 The local stiffness is refreshed from the current trial tangent at every iteration and the reduced matrices are recomputed from it, so the element remains usable with nonlinear materials.
 The enhanced modes relieve shear locking and reduce sensitivity to element distortion compared with the bilinear [`CP4`](../Plane/CP4.md).

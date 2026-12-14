@@ -13,9 +13,11 @@ Linear Cube/Brick With Incompatible Modes
 
 `C3D8I` is the eight-node hexahedron with incompatible displacement modes, intended to remove the shear locking of the fully integrated Q1 brick.
 The displacement field is enriched by nine element-internal modes, three per coordinate direction:
+
 $$
 \mathbf u=\sum_{I=1}^8N_I\mathbf u_I+\sum_{\alpha=1}^9 M_\alpha\mathbf a_\alpha,
 $$
+
 with $$M_1=1-\xi^2$$, $$M_2=1-\eta^2$$, $$M_3=1-\zeta^2$$ and the analogous functions for the other displacement directions.
 
 The enrichment gradients in the parent domain are $$-2\xi$$, $$-2\eta$$ and $$-2\zeta$$, which the implementation maps to the physical frame through $$\mathbf J^{-1}$$ at each sampling point.
@@ -23,9 +25,11 @@ The strain field is $$\mathbf\varepsilon=\mathbf B_1\mathbf u_e+\mathbf B_2\math
 
 The enhanced modes are not global DoFs and are eliminated by static condensation of the element equations.
 With $$\mathbf K_{uu}=\sum_g w_g\det\mathbf J_g\,\mathbf B_1^{\mathrm T}\mathbf D\mathbf B_1$$, $$\mathbf K_{ua}=\sum_g w_g\det\mathbf J_g\,\mathbf B_1^{\mathrm T}\mathbf D\mathbf B_2$$ and $$\mathbf K_{aa}=\sum_g w_g\det\mathbf J_g\,\mathbf B_2^{\mathrm T}\mathbf D\mathbf B_2$$, the condensed stiffness is
+
 $$
 \mathbf K_e^{\mathrm{cond}}=\mathbf K_{uu}-\mathbf K_{ua}\mathbf K_{aa}^{-1}\mathbf K_{ua}^{\mathrm T}.
 $$
+
 The residual is condensed in the same way, with the internal amplitudes recovered locally from $$\mathbf a=-\mathbf K_{aa}^{-1}(\mathbf K_{ua}^{\mathrm T}\mathbf u_e+\mathbf r_a)$$, where $$\mathbf r_a=\sum_g w_g\det\mathbf J_g\,\mathbf B_2^{\mathrm T}\mathbf\sigma$$.
 
 !!! note "developer note"

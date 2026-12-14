@@ -20,9 +20,11 @@ Unlike a conventional fibre section, a `SectionNM` takes element-level deformati
 The element transformation removes the rigid-body modes and gives the local deformation $$\mathbf d_e=[d_1,d_2,d_3]^\mathrm T$$, whose entries are the axial elongation and the two end rotations relative to the chord.
 This vector is divided by the element length $$L$$ before it is passed to the section, and the section resistance contains the conjugate axial force and the two end moments.
 The local stiffness and resistance are
+
 $$
 \mathbf k_e=\frac{1}{L}\mathbf k_s,\qquad \mathbf r_e=\mathbf r_s,
 $$
+
 where $$\mathbf k_s$$ and $$\mathbf r_s$$ are the tangent and resistance returned by the section, and both are transformed to the global system by the beam transformation.
 The section defines an interaction surface in the normalised force space, together with a back force and an equivalent plastic strain, so that yielding is governed by a combined $$N$$-$$M$$ criterion rather than by independent uniaxial laws.
 

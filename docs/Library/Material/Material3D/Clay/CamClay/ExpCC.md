@@ -39,13 +39,17 @@ where $$p_0$$ is the initial value of the equivalent pressure stress and $$e_1$$
 
 The exponential form follows from integrating $$de=-\lambda\,d(\ln p')$$ along the virgin compression line and using the elastic swelling relation to eliminate the current void ratio.
 In terms of the logarithmic volumetric plastic strain the source evaluates
+
 $$
 a(\alpha)=a_0\exp\left[(1+e_0)\frac{1-\alpha}{\lambda-\kappa\alpha}\right].
 $$
+
 Differentiating gives the closed-form derivative used by the local Newton iteration,
+
 $$
 \frac{\mathrm da}{\mathrm d\alpha}=a(\alpha)\frac{(1+e_0)(\kappa-\lambda)}{(\lambda-\kappa\alpha)^2}.
 $$
+
 The ABAQUS theory guide writes the same law in terms of $$J^{\mathrm{pl}}=\exp(\varepsilon_v^{\mathrm{pl}})$$ rather than the logarithmic strain itself.
 Since suanPan substitutes $$\alpha$$ directly for $$J^{\mathrm{pl}}$$, the exponential factor at $$\alpha=0$$ is $$\exp[(1+e_0)/\lambda]$$ rather than one.
 The argument `(7)` is therefore a scaling prefactor in this implementation, and the initial half-width is $$a(0)=a_0\exp[(1+e_0)/\lambda]$$.

@@ -11,9 +11,11 @@ Bilinear Infinite Quadrilateral
 [`CINP4`](CINP4.md) is a mapped infinite quadrilateral for two-dimensional unbounded domains.
 It attaches to the boundary of a finite-element mesh through the two nodes at $$\eta=-1$$, while the two nodes at $$\eta\to+1$$ are placed at infinity.
 The mapping functions are
+
 $$
 M_1=\frac{(1-\xi)\eta}{\eta-1},\quad M_2=\frac{(1+\xi)\eta}{\eta-1},\quad M_3=\frac{(1+\xi)(1+\eta)}{2(1-\eta)},\quad M_4=\frac{(1-\xi)(1+\eta)}{2(1-\eta)}.
 $$
+
 At $$\eta=-1$$ the functions reduce to the linear shape functions of the two finite nodes and $$M_3=M_4=0$$.
 As $$\eta$$ tends to $$1$$ the mapping sends the parent point to infinity, so the far field is represented without truncating the mesh.
 The strain-displacement matrix is formed from the derivatives of $$M_a$$ mapped by the inverse Jacobian, $$\nabla N_a=\mathbf J^{-\mathrm T}\nabla_{\!\xi}M_a$$.

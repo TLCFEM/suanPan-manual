@@ -11,18 +11,22 @@ Each node carries three translational DoFs and one DAMAGE DoF, giving 32 element
 The damage field is interpolated by the same trilinear shape functions as the displacement field, and a scalar field replaces a sharp crack surface.
 
 The total potential energy is
+
 $$
 \Psi=\int_\Omega g(d)\psi(\mathbf\varepsilon)\,\mathrm d\Omega+G_c\int_\Omega\left[\frac{d^2}{2l}+\frac l2|\nabla d|^2\right]\mathrm d\Omega,
 $$
+
 where $$\psi=\frac12\mathbf\varepsilon:\mathbf\sigma$$ is the elastic energy density built from the strain and stress returned by the material, $$g(d)$$ is the degradation function, $$G_c$$ is the energy release rate and $$l$$ is the characteristic length.
 
 !!! info "deviation from theory"
     The quadratic form $$\frac12\mathbf\varepsilon:\mathbf\sigma$$ equals the strain energy density only for a linear elastic host, whereas the element uses it as the damage driver for any 3D material so a nonlinear host is not driven by the true $$\int\mathbf\sigma:\mathrm d\mathbf\varepsilon$$.
 
 The implementation uses
+
 $$
 g(d)=\min\left\{1,(1-\mathbf N\mathbf d)^2+\epsilon\right\},\qquad \epsilon=\mathrm{eps}(\mathrm{float}),
 $$
+
 where $$\mathbf d$$ collects the nodal damage values and $$d$$ is thereby limited to $$[0,1]$$.
 
 !!! info "deviation from theory"
@@ -39,14 +43,17 @@ No tension-compression split of the elastic energy is applied in this implementa
     Standard phase-field fracture models split the elastic energy into tensile and compressive parts so that compression does not drive cracking, but this element uses the full $$\frac12\mathbf\varepsilon:\mathbf\sigma$$ as the history-field driver, so compressive states also grow damage.
 
 With $$\mathbf N$$ and $$\nabla\mathbf N$$ the shape functions and their physical gradients, the displacement and damage blocks are
+
 $$
 \mathbf K_{uu}=\int_\Omega g(d)\mathbf B^{\mathrm T}\mathbf D\mathbf B\,\mathrm d\Omega,\qquad
 \mathbf r_u=\int_\Omega g(d)\mathbf B^{\mathrm T}\mathbf\sigma\,\mathrm d\Omega,
 $$
+
 $$
 \mathbf K_{dd}=\int_\Omega\left[(2\mathcal H+G_c/l)\mathbf N^{\mathrm T}\mathbf N+G_c l\,(\nabla\mathbf N)^{\mathrm T}\nabla\mathbf N\right]\mathrm d\Omega,\qquad
 \mathbf r_d=\mathbf K_{dd}\mathbf d-2\mathcal H\int_\Omega\mathbf N^{\mathrm T}\,\mathrm d\Omega.
 $$
+
 The monolithic variant `DC3D8M` adds the coupling block $$\mathbf K_{ud}=-2\int_\Omega(1-d)\mathbf B^{\mathrm T}\mathbf\sigma\mathbf N^{\mathrm T}\,\mathrm d\Omega$$ and its transpose, and advances $$\mathcal H$$ to the trial value.
 The staggered `DC3D8` variant omits the coupling blocks and holds $$\mathcal H$$ at its committed value during the damage solve.
 

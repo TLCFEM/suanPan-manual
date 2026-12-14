@@ -19,9 +19,11 @@ The integration weight is $$2\pi r_c A$$, with $$A$$ the area of the meridian tr
     A centroid at or near zero radius makes the strain row singular.
 
 The stiffness is
+
 $$
 \mathbf K^e=2\pi r_c A\,\mathbf B^\mathrm T\mathbf D\mathbf B.
 $$
+
 The material must supply an axisymmetric tangent matrix, and the parent page [`CAX4`](CAX4.md) derives the full four-component formulation.
 
 ## Syntax

@@ -14,9 +14,11 @@ Constant Strain Triangle With Crack Phase
 
 [`DCP3`](DCP3.md) implements a phase-field model of brittle fracture on the constant-strain triangle.
 The total potential energy contains a degraded bulk term and a crack-surface term,
+
 $$
 \Psi=\int_\Omega g(d)\,\psi(\mathbf\varepsilon)\,\mathrm d\Omega+G_c\int_\Omega\left[\frac{d^2}{2l}+\frac{l}{2}|\nabla d|^2\right]\mathrm d\Omega.
 $$
+
 Here $$d\in[0,1]$$ is the damage field, $$g(d)=(1-d)^2$$ is the degradation function, $$\psi=\tfrac12\mathbf\varepsilon^\mathrm T\mathbf\sigma$$ is the strain energy density, $$G_c$$ is the fracture energy release rate and $$l$$ is the characteristic length.
 The second integral is the regularised crack length, and the two terms give the damage stiffness blocks $$G_c\,l^{-1}\mathbf N^\mathrm T\mathbf N$$ and $$G_c\,l\,\mathbf B^\mathrm T\mathbf B$$.
 Stationarity with respect to the displacement gives $$\nabla\cdot[g(d)\mathbf\sigma]+\mathbf b=\mathbf 0$$, and stationarity with respect to $$d$$ gives the Allen-Cahn-type equation $$\frac{G_c}{l}d-G_c l\nabla^2d=2(1-d)\mathcal H$$.

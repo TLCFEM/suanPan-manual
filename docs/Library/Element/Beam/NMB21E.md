@@ -13,14 +13,18 @@ The general formulation of the element and its `SectionNM` interaction law are d
 
 Let $$a$$ denote the released deformation component, which is the rotation at node $$i$$ for `NMB21EL` and the rotation at node $$j$$ for `NMB21EH`, and let $$b$$ collect the remaining components.
 After the section returns its trial tangent $$\mathbf k_s$$ and resistance $$\mathbf r_s$$, the released deformation is adjusted so that the released moment vanishes,
+
 $$
 d_a\leftarrow d_a-\dfrac{r_{s,a}L+\mathbf k_{s,ab}\Delta\mathbf d_b}{k_{s,aa}}.
 $$
+
 The resistance and stiffness are then statically condensed to the retained components,
+
 $$
 \mathbf r_b'=\mathbf r_{s,b}-\mathbf k_{s,ba}k_{s,aa}^{-1}r_{s,a},\qquad
 \mathbf k_{bb}'=\mathbf k_{s,bb}-\mathbf k_{s,ba}k_{s,aa}^{-1}\mathbf k_{s,ab}.
 $$
+
 This condensation is performed in closed form, which is why the implementation is non-iterative.
 
 !!! info "deviation from theory"

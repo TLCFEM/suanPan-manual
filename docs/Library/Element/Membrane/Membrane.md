@@ -23,14 +23,18 @@ The axisymmetric family uses a four-component strain vector $$[\varepsilon_{rr},
     The element parser registers a single token per geometry for most membrane elements, with plane stress and plane strain distinguished by the material plane type.
 
 All elements on this page are isoparametric, meaning geometry and displacement use the same nodal shape functions $$N_a(\xi,\eta)$$.
+
 $$
 \mathbf x=\sum_{a=1}^{n}N_a(\xi,\eta)\,\mathbf x_a,\qquad \mathbf u=\sum_{a=1}^{n}N_a(\xi,\eta)\,\mathbf u_a,\qquad \mathbf\varepsilon=\mathbf B\mathbf a.
 $$
+
 Here $$\mathbf a$$ collects the nodal displacements and $$B_{ia}=\partial N_a/\partial x_i$$ is assembled in Voigt form, with physical derivatives obtained from $$\mathbf J^{-1}\partial N_a/\partial\mathbf\xi$$ and $$\mathbf J=\partial\mathbf x/\partial\mathbf\xi$$.
 The element stiffness is evaluated by numerical quadrature,
+
 $$
 \mathbf K^e=\int_{\Omega^e}\mathbf B^\mathrm T\mathbf D\mathbf B\,t\,\mathrm d\Omega=\sum_{q=1}^{n_q}\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q\,t\,J_q\,w_q,
 $$
+
 where $$J_q$$ is the Jacobian determinant, $$w_q$$ the quadrature weight, $$t$$ the thickness and $$n_q$$ the number of integration points.
 
 The node-ordering convention is counter-clockwise around the element.

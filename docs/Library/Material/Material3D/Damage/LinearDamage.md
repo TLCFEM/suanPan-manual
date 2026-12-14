@@ -45,11 +45,14 @@ $$
 $$
 
 The source uses the von Mises norm of the deviatoric strain as the damage-driving measure,
+
 $$
 \varepsilon_{eq}=\sqrt{\dfrac{2}{3}\,\mathbf e:\mathbf e},\qquad \mathbf e=\operatorname{dev}\mathbf\varepsilon,
 $$
+
 with engineering shear entries weighted by the usual Voigt factors.
 The factor is then
+
 $$
 d=\begin{cases}
 1,&\varepsilon_{eq}\leq\varepsilon_s,\\
@@ -57,6 +60,7 @@ d=\begin{cases}
 d_e,&\varepsilon_{eq}\geq\varepsilon_e,
 \end{cases}
 $$
+
 where $$\varepsilon_s$$ and $$\varepsilon_e$$ are the start and end strains and $$d_e$$ is the end damage value.
 The stored history variable is $$\kappa=\max\varepsilon_{eq}$$, so the factor is evaluated at the current maximum and never increases back towards one during unloading.
 Inside the linear branch the derivative required by the tangent is $$\partial d/\partial\mathbf\varepsilon=\mathrm{slope}\,\mathbf W\mathbf e/(1.5\,\varepsilon_{eq})$$, where $$\mathbf W$$ contains the Voigt weights and $$\mathrm{slope}=(1-d_e)/(\varepsilon_s-\varepsilon_e)$$.

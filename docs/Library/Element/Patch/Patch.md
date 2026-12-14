@@ -14,9 +14,11 @@ A univariate B-spline basis of degree $$p$$ is built from an open knot vector $$
 The number of basis functions, and therefore the number of control points along that direction, is $$n=\mathrm{length}(\Xi)-p-1$$.
 
 The rational basis functions are
+
 $$
 R_i(\xi)=\frac{N_{i,p}(\xi)w_i}{\sum_{j=1}^n N_{j,p}(\xi)w_j},
 $$
+
 where $$w_i$$ is the weight attached to control point $$i$$ and $$N_{i,p}$$ is the corresponding B-spline basis function.
 In this implementation the weight is stored as the last coordinate of each control node, so setting all weights to one recovers a B-spline basis.
 

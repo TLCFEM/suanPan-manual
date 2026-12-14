@@ -8,14 +8,17 @@ The two-dimensional elasticity models are obtained by reducing the three-dimensi
 With engineering shear strain $$\gamma_{12}=2\varepsilon_{12}$$, the 3D law is $$\mathbf\sigma=2G\mathbf\varepsilon+\lambda\,\mathrm{tr}(\mathbf\varepsilon)\mathbf I$$ with $$G=E/[2(1+\nu)]$$ and $$\lambda=E\nu/[(1+\nu)(1-2\nu)]$$.
 
 Under plane stress, $$\sigma_{33}=\tau_{23}=\tau_{13}=0$$ and the out-of-plane strain $$\varepsilon_{33}=-\nu(\sigma_{11}+\sigma_{22})/E$$ is eliminated, giving the reduced stiffness
+
 $$
 \mathbf D^{(S)}=\dfrac{E}{1-\nu^2}\begin{bmatrix}1&\nu&0\\\nu&1&0\\0&0&(1-\nu)/2\end{bmatrix}.
 $$
 
 Under plane strain, $$\varepsilon_{33}=\gamma_{23}=\gamma_{13}=0$$ and the constraint stress $$\sigma_{33}=\nu(\sigma_{11}+\sigma_{22})/(1-\nu)$$ is eliminated, giving
+
 $$
 \mathbf D^{(E)}=\dfrac{E(1-\nu)}{(1+\nu)(1-2\nu)}\begin{bmatrix}1&\nu/(1-\nu)&0\\\nu/(1-\nu)&1&0\\0&0&(1-2\nu)/[2(1-\nu)]\end{bmatrix}.
 $$
+
 Both cases can be written in the unified form $$\mathbf D=E'/[(1-\nu'^2)]\begin{bmatrix}1&\nu'&0\\\nu'&1&0\\0&0&(1-\nu')/2\end{bmatrix}$$ with $$E'=E$$ and $$\nu'=\nu$$ for plane stress, and $$E'=E/(1-\nu^2)$$ and $$\nu'=\nu/(1-\nu)$$ for plane strain.
 The source implements exactly this substitution and then sets the shear entry to $$G=E/[2(1+\nu)]$$, so the material response is linear and path independent.
 

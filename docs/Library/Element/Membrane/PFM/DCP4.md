@@ -14,9 +14,11 @@ Bilinear Quadrilateral With Crack Phase
 
 [`DCP4`](DCP4.md) implements the phase-field brittle-fracture formulation of [`DCP3`](DCP3.md) on the bilinear quadrilateral.
 The energy functional is
+
 $$
 \Psi=\int_\Omega (1-d)^2\,\psi(\mathbf\varepsilon)\,\mathrm d\Omega+G_c\int_\Omega\left[\frac{d^2}{2l}+\frac{l}{2}|\nabla d|^2\right]\mathrm d\Omega,
 $$
+
 with $$d$$ the damage field, $$G_c$$ the energy release rate and $$l$$ the characteristic length.
 The displacement and damage fields share the bilinear shape functions, so each node carries `U1`, `U2` and `DAMAGE`.
 At each of the four Gauss points the strain is $$\mathbf\varepsilon=\mathbf B\mathbf a$$ and the local damage is $$d=\sum_aN_ad_a$$, which gives the degradation $$g=(1-d)^2$$.

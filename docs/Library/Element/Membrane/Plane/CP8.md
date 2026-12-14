@@ -15,9 +15,11 @@ Second Order Quadrilateral
 
 [`CP8`](CP8.md) is the eight-node quadratic serendipity quadrilateral.
 The four corner shape functions are the bilinear functions minus one half of the adjacent midside functions, and the four midside functions are
+
 $$
 N_5=\tfrac12(1-\xi^2)(1-\eta),\quad N_6=\tfrac12(1+\xi)(1-\eta^2),\quad N_7=\tfrac12(1-\xi^2)(1+\eta),\quad N_8=\tfrac12(1-\xi)(1-\eta^2).
 $$
+
 The nodes are ordered counter-clockwise from $$(\xi,\eta)=(-1,-1)$$, with midside nodes on the bottom, right, top and left edges.
 The quadratic interpolation allows curved edges and a strain field that varies linearly within each element.
 The strain is assembled as $$\mathbf\varepsilon=\mathbf B\mathbf a$$ with the same Voigt pattern as [`CP4`](CP4.md), and the stiffness is $$\mathbf K^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q$$.

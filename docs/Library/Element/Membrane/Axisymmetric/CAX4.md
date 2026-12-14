@@ -11,13 +11,16 @@ Axisymmetric Linear Quadrilateral
 [`CAX4`](CAX4.md) models a body of revolution by discretising its meridional $$(r,z)$$ section with four-node quadrilaterals.
 The only nodal DoFs are the radial displacement $$u_r$$ and the axial displacement $$u_z$$; the circumferential displacement vanishes by symmetry.
 A material point is described by the triple $$(r,\theta,z)$$ and the nonzero small-strain components are
+
 $$
 \varepsilon_{rr}=\frac{\partial u_r}{\partial r},\qquad \varepsilon_{zz}=\frac{\partial u_z}{\partial z},\qquad \varepsilon_{\theta\theta}=\frac{u_r}{r},\qquad \gamma_{rz}=\frac{\partial u_r}{\partial z}+\frac{\partial u_z}{\partial r}.
 $$
+
 The hoop strain $$\varepsilon_{\theta\theta}$$ is the essential difference from plane strain: a radial displacement changes the radius of the material circle and therefore its circumference.
 The strain vector is ordered as $$\mathbf\varepsilon=[\varepsilon_{rr},\varepsilon_{zz},\varepsilon_{\theta\theta},\gamma_{rz}]^\mathrm T$$, and the material must return a $$4\times4$$ tangent matrix for the axisymmetric plane type.
 
 With the isoparametric interpolation $$\mathbf x=\sum_aN_a\mathbf x_a$$ and $$\mathbf u=\sum_aN_a\mathbf u_a$$, the strain-displacement matrix contains one extra row,
+
 $$
 \mathbf B_a=\begin{bmatrix}
 N_{a,r}&0\\
@@ -26,12 +29,15 @@ N_a/r&0\\
 N_{a,z}&N_{a,r}
 \end{bmatrix}.
 $$
+
 The volume element of the revolve is $$\mathrm dV=2\pi r\,\mathrm dA=2\pi r\,J\,\mathrm d\xi\,\mathrm d\eta$$, so the quadrature weight at each Gauss point is $$2\pi r_q J_q w_q$$.
 The implementation evaluates $$r_q$$ by interpolating the four nodal radii with the quadratic monomial vector $$[1,\xi,\eta,\xi\eta]$$, which reproduces the exact bilinear geometry.
 The stiffness and resistance are
+
 $$
 \mathbf K^e=\sum_{q=1}^{4}2\pi r_qJ_qw_q\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q,\qquad \mathbf f^e=\sum_{q=1}^{4}2\pi r_qJ_qw_q\,\mathbf B_q^\mathrm T\mathbf\sigma_q.
 $$
+
 The default quadrature is the full $$2\times2$$ Gauss rule, and no reduced-integration token is registered for [`CAX4`](CAX4.md) in the element parser.
 
 Because the hoop strain contains $$1/r$$, the formulation is singular on the symmetry axis and the Gauss points should stay at positive radius.

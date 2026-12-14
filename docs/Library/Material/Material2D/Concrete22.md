@@ -42,9 +42,11 @@ Once either cracking or crushing is detected the angle is frozen, which is the p
 The normal stress components are $$\hat\sigma_i=f(\hat\varepsilon_i)$$ with $$f$$ the selected uniaxial backbone.
 The shear response is initially elastic with modulus $$G=E/2$$ until the shear strain reaches $$\gamma_s=\tau_s/G$$, where $$\tau_s$$ is the input shear stress.
 Beyond that threshold the shear modulus is reduced to $$\beta_s G$$ and the shear stress continues as
+
 $$
 \hat\tau=\operatorname{sign}(\hat\gamma)\left[\tau_s+\left(|\hat\gamma|-\gamma_s\right)\beta_s G\right],
 $$
+
 with $$\beta_s$$ the shear retention factor.
 
 !!! warning "implementation limitation"

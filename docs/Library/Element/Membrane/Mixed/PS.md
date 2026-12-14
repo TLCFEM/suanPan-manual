@@ -16,6 +16,7 @@ Pian-Sumihara Quadrilateral Element
 [`PS`](PS.md) is the four-node assumed-stress quadrilateral of Pian and Sumihara.
 It is based on a Hellinger-Reissner or complementary-energy functional in which the stress field and the displacement field are interpolated independently.
 The stress interpolation uses the five-parameter pattern
+
 $$
 \mathbf P=\begin{bmatrix}
 1&0&0&T_{11}\eta&T_{12}\xi\\
@@ -23,16 +24,21 @@ $$
 0&0&1&T_{31}\eta&T_{32}\xi
 \end{bmatrix},
 $$
+
 where the first column of $$\mathbf T$$ is $$[(\partial x/\partial\xi)^2,(\partial y/\partial\xi)^2,(\partial x/\partial\xi)(\partial y/\partial\xi)]^\mathrm T$$ and the second column is the same expression with $$\xi$$ replaced by $$\eta$$.
 The last two columns are therefore the natural-coordinate linear terms $$\eta$$ and $$\xi$$ mapped to physical strain components, which makes the element insensitive to distortion.
 With the strain interpolation $$\mathbf\varepsilon=\mathbf B\mathbf a$$ and the elastic compliance $$\mathbf D^{-1}$$, the compatibility and equilibrium matrices are
+
 $$
 \mathbf H=\sum_q\mathbf P_q^\mathrm T\mathbf D^{-1}\mathbf P_q\,w_q,\qquad \mathbf N=\sum_q\mathbf P_q^\mathrm T\mathbf B_q\,w_q.
 $$
+
 The stress parameters follow from stationarity as $$\mathbf\beta=\mathbf H^{-1}\mathbf N\mathbf a$$, and the stiffness reduces to
+
 $$
 \mathbf K^e=\mathbf N^\mathrm T\mathbf H^{-1}\mathbf N.
 $$
+
 Because the strain is recovered directly from the assumed stress through $$\mathbf\varepsilon=\mathbf D^{-1}\mathbf P\mathbf\beta$$, no local nonlinear solve is needed when the material is nonlinear.
 The element therefore keeps the low cost of [`CP4`](../Plane/CP4.md) while avoiding shear locking.
 

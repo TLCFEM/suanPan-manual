@@ -21,16 +21,19 @@ It was developed to reproduce the flexural response through axial fibre action a
 The local displacement vector is $$\mathbf a=[u_1,v_1,\theta_1,u_2,v_2,\theta_2]^\mathrm T$$, where $$u$$ and $$v$$ are the horizontal and vertical translations of the bottom and top rigid bars and $$\theta$$ are their rotations.
 Let $$h$$ be the wall height, $$c\in[0,1]$$ the normalised height of the shear spring measured from the bottom, and $$x_i$$ the eccentricity of vertical fibre $$i$$ from the centroidal axis.
 The deformation of vertical spring $$i$$ and of the shear spring are obtained from the rigid-bar kinematics,
+
 $$
 \Delta l_i=\begin{bmatrix}0&-1&-x_i&0&1&x_i\end{bmatrix}\mathbf a,\qquad
 \Delta l_H=\begin{bmatrix}1&0&-ch&-1&0&(c-1)h\end{bmatrix}\mathbf a.
 $$
+
 With a uniaxial law of stiffness $$k$$ for a spring, its force is $$f=k\,\Delta l$$, where $$k=E A/L$$ for a linear spring and $$L=h$$ for the vertical springs.
 
 ### Stiffness matrix
 
 Denote by $$k_i$$ the stiffness of vertical spring $$i$$ and by $$k_H$$ the stiffness of the shear spring, and let sums run over all vertical springs.
 The local stiffness matrix is the sum $$\mathbf K=\mathbf K^V+\mathbf K^H$$, where the vertical springs control flexure and the shear spring controls shear:
+
 $$
 \mathbf K=\begin{bmatrix}
 k_H&0&-chk_H&-k_H&0&(c-1)hk_H\\
@@ -41,6 +44,7 @@ k_H&0&-chk_H&-k_H&0&(c-1)hk_H\\
 (c-1)hk_H&-\sum k_ix_i&c(1-c)h^2k_H-\sum k_ix_i^2&(1-c)hk_H&\sum k_ix_i&(1-c)^2h^2k_H+\sum k_ix_i^2
 \end{bmatrix}.
 $$
+
 In the implementation $$k_i=(E_{c,i}A_{c,i}+E_{s,i}A_{s,i})/h$$ and $$k_H=A_\mathrm{total}G_H/h$$, where $$A_\mathrm{total}$$ is the sum of all fibre areas and $$G_H$$ is the tangent of the shear material.
 The axial forces of the vertical springs and the shear force are computed from the same spring deformations and assembled into the local resistance vector, which is then transformed to the global system.
 

@@ -25,13 +25,17 @@ The first column enhances $$\varepsilon_{xx}$$ with $$\partial f/\partial x$$, t
     The element name and the documentation retain the incompatible-mode terminology even though the enhancement enters through the strain interpolation.
 
 The mixed equilibrium equations are
+
 $$
 \begin{bmatrix}\mathbf K_{aa}&\mathbf K_{a\alpha}\\ \mathbf K_{\alpha a}&\mathbf K_{\alpha\alpha}\end{bmatrix}\begin{bmatrix}\mathbf a\\ \mathbf\alpha\end{bmatrix}=\begin{bmatrix}\mathbf f\\ \mathbf 0\end{bmatrix}.
 $$
+
 Because $$\mathbf\alpha$$ has no external load, it can be condensed out at element level,
+
 $$
 \mathbf K^\mathrm{eff}=\mathbf K_{aa}-\mathbf K_{a\alpha}\mathbf K_{\alpha\alpha}^{-1}\mathbf K_{\alpha a},\qquad \mathbf f^\mathrm{eff}=\mathbf f-\mathbf K_{a\alpha}\mathbf K_{\alpha\alpha}^{-1}\mathbf 0.
 $$
+
 The same condensation is repeated with the current tangent at every iteration, so the formulation works with nonlinear materials.
 A $$2\times2$$ Gauss rule is used, and the extra modes relieve the shear locking of the fully integrated bilinear quad.
 The assumed-stress alternatives [`PS`](../Mixed/PS.md) and [`QE2`](../Mixed/QE2.md) achieve a similar improvement without incompatible displacements.

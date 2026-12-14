@@ -15,12 +15,15 @@ Bilinear Quadrilateral
 
 [`CP4`](CP4.md) is the four-node isoparametric quadrilateral, also known as the bilinear quad or Q4.
 Its shape functions in parent coordinates $$(\xi,\eta)\in[-1,1]^2$$ are
+
 $$
 N_1=\tfrac14(1-\xi)(1-\eta),\quad N_2=\tfrac14(1+\xi)(1-\eta),\quad N_3=\tfrac14(1+\xi)(1+\eta),\quad N_4=\tfrac14(1-\xi)(1+\eta).
 $$
+
 The nodes are ordered counter-clockwise starting at $$(\xi,\eta)=(-1,-1)$$, so node 5 of a quadratic edge is inserted between nodes 1 and 2 in [`CP5`](CP5.md).
 The isoparametric map $$\mathbf x=\sum_aN_a\mathbf x_a$$ gives the Jacobian $$\mathbf J=\partial\mathbf x/\partial\mathbf\xi$$, and the physical shape-function gradients are $$\nabla N_a=\mathbf J^{-\mathrm T}\nabla_{\!\xi}N_a$$.
 The small-strain vector is $$\mathbf\varepsilon=\mathbf B\mathbf a$$, with
+
 $$
 \mathbf B=\begin{bmatrix}
 N_{1,x}&0&N_{2,x}&0&N_{3,x}&0&N_{4,x}&0\\
@@ -28,6 +31,7 @@ N_{1,x}&0&N_{2,x}&0&N_{3,x}&0&N_{4,x}&0\\
 N_{1,y}&N_{1,x}&N_{2,y}&N_{2,x}&N_{3,y}&N_{3,x}&N_{4,y}&N_{4,x}
 \end{bmatrix}.
 $$
+
 The stiffness and internal force are assembled as $$\mathbf K^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q$$ and $$\mathbf f^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf\sigma_q$$.
 
 Full integration uses a $$2\times2$$ Gauss rule, which is exact for the bilinear stiffness of a parallelogram.
@@ -36,9 +40,11 @@ One-point integration admits the two hourglass displacement patterns $$\mathbf h
 
 The stabilisation follows the orthogonal hourglass projection of Flanagan, Belytschko and co-workers.
 The physical hourglass vector is obtained by projecting the algebraic mode $$\mathbf h$$ orthogonal to the rigid-body and constant-strain modes,
+
 $$
 \mathbf\gamma=\mathbf h-(\mathbf h\cdot\mathbf x)\,\mathbf b_1-(\mathbf h\cdot\mathbf y)\,\mathbf b_2.
 $$
+
 Here $$\mathbf b_1$$ and $$\mathbf b_2$$ are the centre-point shape-function gradients divided by $$\texttt{double\_area}$$, the quantity computed from the nodal coordinates that equals twice the element area $$A$$.
 The stabilisation matrix is added to the stiffness as $$\mu\,(2t/A)\,\mathbf\gamma\mathbf\gamma^\mathrm T$$, and the corresponding hourglass force is $$\mu\,(2t/A)(\mathbf\gamma^\mathrm T\mathbf a)\mathbf\gamma$$.
 
