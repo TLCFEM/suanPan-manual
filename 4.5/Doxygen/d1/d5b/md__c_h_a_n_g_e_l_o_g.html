@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>suanPan: Changelog</title>
+<title>suanPan: CHANGELOG</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -99,10 +99,11 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Changelog </div></div>
+  <div class="headertitle"><div class="title">CHANGELOG </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><h1>version 4.4</h1>
+<div class="textblock"><h1>Changelog</h1>
+<h2>version 4.4</h2>
 <ol type="1">
 <li>(<b>breaking</b>) pass the object tag as an additional argument to C++ external module creation functions and update module signatures accordingly</li>
 <li>add <span class="tt"><a class="el" href="../../dd/dd7/class_modal_recorder.html" title="A ModalRecorder class.">ModalRecorder</a></span> for modal properties and <span class="tt"><a class="el" href="../../dc/d56/class_modal_force_recorder.html" title="A ModalForceRecorder class.">ModalForceRecorder</a></span> for nodal and elemental modal elastic forces <a href="https://github.com/TLCFEM/suanPan/pull/395">#395</a> <a href="https://github.com/TLCFEM/suanPan/pull/396">#396</a></li>
@@ -123,14 +124,14 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add 64-bit indexing support for <span class="tt"><a class="el" href="../../d9/df9/class_f_e_a_s_t.html" title="A FEAST class defines a solver using FEAST iteration.">FEAST</a></span> and MPI builds, and fix distributed recording to process only local elements and reduce global quantities across ranks <a href="https://github.com/TLCFEM/suanPan/pull/440">#440</a></li>
 <li>fix <span class="tt"><a class="el" href="../../d4/dbd/class_n_z_strong_motion.html" title="A NZStrongMotion class that can generate Amplitude pattern.">NZStrongMotion</a></span> to handle unloaded data gracefully</li>
 </ol>
-<h1>version 4.3</h1>
+<h2>version 4.3</h2>
 <ol type="1">
 <li>fix the tangent stiffness matrix formulation in <a class="el" href="../../d7/d86/class_g_c_m_q.html" title="A GCMQ class.">GCMQ</a> element <a href="https://github.com/TLCFEM/suanPan/pull/389">#389</a></li>
 <li>bump up various dependencies</li>
 <li>bug fixes</li>
 <li>introduce <a href="https://github.com/yhirose/cpp-linenoise">cpp-linenoise</a> in CLI mode</li>
 </ol>
-<h1>version 4.2</h1>
+<h2>version 4.2</h2>
 <ol type="1">
 <li>(<b>breaking</b>) change the behaviour of criterion DoF tokens, similar to the change made in v4.0, use explicit tokens for unconventional DoFs <a href="https://github.com/TLCFEM/suanPan/pull/368">#368</a></li>
 <li>reduce memory footprint by isolating couple stress implementation <a href="https://github.com/TLCFEM/suanPan/pull/378">#378</a></li>
@@ -138,7 +139,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">VTK</span> to version <span class="tt">9.7.0</span></li>
 <li>improve robustness of <a class="el" href="../../d9/d11/class_c_d_p.html" title="The CDP class.">CDP</a> concrete model</li>
 </ol>
-<h1>version 4.1.1</h1>
+<h2>version 4.1.1</h2>
 <ol type="1">
 <li>update <span class="tt">MinGW-w64</span> with UCRT and GCC 15.3.0, see SDK <a href="https://github.com/brechtsanders/winlibs_mingw/releases/download/15.3.0posix-14.0.0-ucrt-r1/winlibs-x86_64-posix-seh-gcc-15.3.0-mingw-w64ucrt-14.0.0-r1.7z">link</a></li>
 <li>deprecate <span class="tt">macos-14</span> runners and default to <span class="tt">macos-15</span></li>
@@ -148,7 +149,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">OpenBLAS</span> to version <span class="tt">0.3.34</span></li>
 <li>fix <span class="tt"><a class="el" href="../../d6/d61/class_table_c_d_p.html" title="The TableCDP class.">TableCDP</a></span> implementation <a href="https://github.com/TLCFEM/suanPan/pull/360">#360</a> with a robust handling of tables</li>
 </ol>
-<h1>version 4.1</h1>
+<h2>version 4.1</h2>
 <ol type="1">
 <li>add global uniform/universal damping model <span class="tt"><a class="el" href="../../d6/dea/class_u_d_d_newmark.html">UDDNewmark</a></span> <a href="https://github.com/TLCFEM/suanPan/pull/348">#348</a></li>
 <li>bump up various dependencies</li>
@@ -156,14 +157,14 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>extend <span class="tt">(S)<a class="el" href="../../d7/d86/class_g_c_m_q.html" title="A GCMQ class.">GCMQ</a></span> to accept an additional objective length parameter <a href="https://github.com/TLCFEM/suanPan/pull/355">#355</a></li>
 <li>add support to define variables/macros via <span class="tt">variable</span> command <a href="https://github.com/TLCFEM/suanPan/pull/356">#356</a></li>
 </ol>
-<h1>version 4.0</h1>
+<h2>version 4.0</h2>
 <ol type="1">
 <li>(<b>breaking</b>) change the behaviour of constraint DoF tokens, natural ordering (1, 2, 3, etc.) may break in this version, use explicit tokens for unconventional DoFs</li>
 <li>fix implementation of UDL <a href="https://github.com/TLCFEM/suanPan/pull/317">#317</a></li>
 <li>bump up various dependencies</li>
 <li>add <span class="tt"><a class="el" href="../../d2/d24/class_balloon.html" title="A Balloon material class.">Balloon</a></span> models for metals</li>
 </ol>
-<h1>version 3.9</h1>
+<h2>version 3.9</h2>
 <ol type="1">
 <li>fix computation of elasticity matrix in orthotropic materials <a href="https://github.com/TLCFEM/suanPan/pull/280">#280</a></li>
 <li>update <span class="tt">Armadillo</span> to version <span class="tt">15.0.1</span></li>
@@ -172,7 +173,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt"><a class="el" href="../../d2/d69/class_y_l_d0418_p.html" title="The YLD0418P class.">YLD0418P</a></span> anisotropic yield material <a href="https://github.com/TLCFEM/suanPan/pull/281">#281</a> <a href="https://github.com/TLCFEM/suanPan/pull/282">#282</a></li>
 <li>add Tsai-Wu failure criterion for orthotropic materials</li>
 </ol>
-<h1>version 3.8</h1>
+<h2>version 3.8</h2>
 <ol type="1">
 <li>add optional hourglassing control for <span class="tt">CP4R</span> and <span class="tt">C3D8R</span> elements</li>
 <li>add <span class="tt"><a class="el" href="../../dd/dd2/class_prestrain.html" title="A Prestrain material class.">Prestrain</a></span> wrapper for uniaxial materials to apply prestrain <a href="https://github.com/TLCFEM/suanPan/pull/266">#266</a></li>
@@ -184,7 +185,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">OpenBLAS</span> to version <span class="tt">0.3.30</span></li>
 <li>fix damage variable output in <span class="tt"><a class="el" href="../../dd/d13/class_timber_p_d.html" title="The TimberPD class.">TimberPD</a></span> <a href="https://github.com/TLCFEM/suanPan/pull/276">#276</a></li>
 </ol>
-<h1>version 3.7</h1>
+<h2>version 3.7</h2>
 <ol type="1">
 <li>update <span class="tt">Armadillo</span> to version <span class="tt">14.4.1</span></li>
 <li>(<b>breaking</b>) remove general iterative solvers <a href="https://github.com/TLCFEM/suanPan/pull/250">#250</a></li>
@@ -193,7 +194,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add cluster support <a href="https://github.com/TLCFEM/suanPan/pull/253">#253</a></li>
 <li>(<b>breaking</b>) refactor argument parser, some arguments are changed <a href="https://github.com/TLCFEM/suanPan/pull/257">#257</a></li>
 </ol>
-<h1>version 3.6</h1>
+<h2>version 3.6</h2>
 <ol type="1">
 <li>add <span class="tt">AFCO1D</span> material with strain memory <a href="https://github.com/TLCFEM/suanPan/pull/217">#217</a></li>
 <li>update <span class="tt">Catch2</span> to version <span class="tt">3.7.1</span></li>
@@ -208,7 +209,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add support of <span class="tt">AMD Optimizing CPU Libraries (AOCL)</span> on linux</li>
 <li>update <span class="tt">TBB</span> to version <span class="tt">2022.0.0</span></li>
 </ol>
-<h1>version 3.5</h1>
+<h2>version 3.5</h2>
 <ol type="1">
 <li>add <span class="tt"><a class="el" href="../../d7/dce/class_max_force.html" title="A MaxForce class.">MaxForce</a></span> constraint <a href="https://github.com/TLCFEM/suanPan/pull/204">#204</a></li>
 <li>update <span class="tt">Armadillo</span> to version <span class="tt">14.0.2</span></li>
@@ -217,7 +218,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>revise stiffness matrix formulation in shell elements <a href="https://github.com/TLCFEM/suanPan/pull/208">#208</a></li>
 <li>add dev containers for easier DE setup</li>
 </ol>
-<h1>version 3.4</h1>
+<h2>version 3.4</h2>
 <ol type="1">
 <li>update <span class="tt">Armadillo</span> to version <span class="tt">12.8.2</span> <a href="https://github.com/TLCFEM/suanPan/pull/193">#193</a></li>
 <li>plane strain Duncan-Selig soil model <a href="https://github.com/TLCFEM/suanPan/pull/195">#195</a></li>
@@ -225,7 +226,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">TBB</span> to version <span class="tt">2021.12.0</span> <a href="https://github.com/TLCFEM/suanPan/pull/199">#199</a></li>
 <li>update <span class="tt">MUMPS</span> to version <span class="tt">5.7.1</span> <a href="https://github.com/TLCFEM/suanPan/pull/202">#202</a></li>
 </ol>
-<h1>version 3.3</h1>
+<h2>version 3.3</h2>
 <ol type="1">
 <li>(<b>breaking</b>) revise syntax for <span class="tt"><a class="el" href="../../d6/dbf/class_concrete_tsai.html" title="A ConcreteTsai material class.">ConcreteTsai</a></span>, <span class="tt"><a class="el" href="../../d0/d1d/class_concrete21.html" title="A Concrete21 material class.">Concrete21</a></span> and <span class="tt"><a class="el" href="../../d6/d6e/class_concrete22.html" title="A Concrete22 material class.">Concrete22</a></span> using a more consistent definition</li>
 <li>fix tangent stiffness in <span class="tt"><a class="el" href="../../d7/d14/class_concrete_k4.html">ConcreteK4</a></span> model <a href="https://github.com/TLCFEM/suanPan/pull/171">#171</a></li>
@@ -239,7 +240,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">fmt</span> to version <span class="tt">10.2.1</span></li>
 <li>add nonviscous damping: <span class="tt"><a class="el" href="../../d9/d75/class_nonviscous_newmark.html" title="A NonviscousNewmark class defines a solver using Newmark algorithm.">NonviscousNewmark</a></span> (global level integrator), <span class="tt"><a class="el" href="../../df/df2/class_elemental_nonviscous.html" title="An ElementalNonviscous damping class.">ElementalNonviscous</a></span> (element level modifier) and <span class="tt"><a class="el" href="../../dc/d77/class_nonviscous01.html" title="A 1D Viscosity class.">Nonviscous01</a></span> (material level model)</li>
 </ol>
-<h1>version 3.2</h1>
+<h2>version 3.2</h2>
 <ol type="1">
 <li>revise uniaxial universal damage models <a href="https://github.com/TLCFEM/suanPan/pull/153">#153</a></li>
 <li>update <span class="tt">OpenBLAS</span> to version <span class="tt">0.3.24</span></li>
@@ -252,13 +253,13 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt"><a class="el" href="../../db/d21/class_a_i_c_n.html">AICN</a></span> cubic <a class="el" href="../../de/d8e/class_newton.html" title="A Newton class defines a solver using Newton–Raphson iteration.">Newton</a> solver <a href="https://github.com/TLCFEM/suanPan/pull/165">#165</a></li>
 <li>remove <span class="tt">Bilinear2D</span> material, use <span class="tt"><a class="el" href="../../d4/dac/class_plane_stress.html" title="A PlaneStress class.">PlaneStress</a></span>/<span class="tt"><a class="el" href="../../d3/d16/class_plane_strain.html" title="A PlaneStrain class.">PlaneStrain</a></span> wrapper and <span class="tt"><a class="el" href="../../d3/d0e/class_bilinear_j2.html" title="The BilinearJ2 class defines a bilinear hardening material with mixed hardening (isotropic and kinema...">BilinearJ2</a></span> 3D model instead</li>
 </ol>
-<h1>version 3.1</h1>
+<h2>version 3.1</h2>
 <ol type="1">
 <li>iterative solvers by the Lis library <a href="https://github.com/TLCFEM/suanPan/pull/145">#145</a></li>
 <li>update <span class="tt">Armadillo</span> to version <span class="tt">12.6.3</span> <a href="https://github.com/TLCFEM/suanPan/pull/149">#149</a></li>
 <li>add <span class="tt"><a class="el" href="../../dd/d13/class_timber_p_d.html" title="The TimberPD class.">TimberPD</a></span> 3D material for timber <a href="https://github.com/TLCFEM/suanPan/pull/151">#151</a></li>
 </ol>
-<h1>version 3.0</h1>
+<h2>version 3.0</h2>
 <ol type="1">
 <li>add experimental <span class="tt">MAGMA</span> based GPU sparse solver <a href="https://github.com/TLCFEM/suanPan/pull/123">#123</a></li>
 <li>add nonlinear transformation for shell elements <a href="https://github.com/TLCFEM/suanPan/pull/124">#124</a></li>
@@ -271,7 +272,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">TBB</span> to version <span class="tt">2021.9.0</span></li>
 <li>update <span class="tt">MUMPS</span> to version <span class="tt">5.6.0</span></li>
 </ol>
-<h1>version 2.9</h1>
+<h2>version 2.9</h2>
 <ol type="1">
 <li>matrix optimisation</li>
 <li>update <span class="tt">Catch2</span> to version <span class="tt">3.3.1</span></li>
@@ -280,7 +281,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt">CustomDegradation</span>, <span class="tt"><a class="el" href="../../de/d4b/class_custom_gurson.html" title="The CustomGurson class.">CustomGurson</a></span> and <span class="tt"><a class="el" href="../../d5/de0/class_custom_gurson1_d.html" title="The CustomGurson1D class.">CustomGurson1D</a></span> models</li>
 <li>update <span class="tt">Armadillo</span> to version <span class="tt">12.0</span> <a href="https://github.com/TLCFEM/suanPan/pull/121">#121</a></li>
 </ol>
-<h1>version 2.8</h1>
+<h2>version 2.8</h2>
 <ol type="1">
 <li>better on screen display with the <span class="tt">fmt</span> library <a href="https://github.com/TLCFEM/suanPan/pull/99">#99</a></li>
 <li>add command <span class="tt">overview</span></li>
@@ -291,7 +292,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt"><a class="el" href="../../df/d03/class_expression.html" title="A mathematical expression.">Expression</a></span> to support custom function definition <a href="https://github.com/TLCFEM/suanPan/pull/105">#105</a></li>
 <li>add <span class="tt"><a class="el" href="../../dd/dd2/class_custom_mises1_d.html" title="A CustomMises1D material class.">CustomMises1D</a></span>, <span class="tt"><a class="el" href="../../d6/d0d/class_custom_c_c.html" title="The CustomCC class.">CustomCC</a></span>, <span class="tt"><a class="el" href="../../d4/d09/class_custom_c_d_p.html" title="The CustomCDP class.">CustomCDP</a></span>, <span class="tt"><a class="el" href="../../d1/d95/class_custom_d_p.html" title="The CustomDP class.">CustomDP</a></span>, <span class="tt"><a class="el" href="../../dc/dcb/class_custom_j2.html" title="The CustomJ2 class.">CustomJ2</a></span> and <span class="tt"><a class="el" href="../../d9/d84/class_custom_hoffman.html">CustomHoffman</a></span> models</li>
 </ol>
-<h1>version 2.7</h1>
+<h2>version 2.7</h2>
 <ol type="1">
 <li>optimise assembling of symmetric global matrices <a href="https://github.com/TLCFEM/suanPan/pull/79">#79</a></li>
 <li>extend <span class="tt"><a class="el" href="../../d9/dd7/class_bathe_two_step.html" title="A BatheTwoStep class defines a solver using BatheTwoStep algorithm.">BatheTwoStep</a></span> to allow customisation of spectral radius <a href="https://github.com/TLCFEM/suanPan/pull/81">#81</a> and sub-step size <a href="https://github.com/TLCFEM/suanPan/pull/82">#82</a></li>
@@ -303,12 +304,12 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt"><a class="el" href="../../dd/d36/class_sinh1_d.html" title="A 1-D nonlinear elastic material using a sinh law.">Sinh1D</a></span> and <span class="tt"><a class="el" href="../../d7/d37/class_tanh1_d.html" title="A 1-D nonlinear elastic material using a tanh law.">Tanh1D</a></span> nonlinear elastic 1D material</li>
 <li>add <span class="tt">linear_system</span> flag to speed up linear system analysis</li>
 </ol>
-<h1>version 2.6.1</h1>
+<h2>version 2.6.1</h2>
 <ol type="1">
 <li>add <span class="tt">-nu</span> (<span class="tt">--noupdate</span>) flag to skip check of new version on startup</li>
 <li>fix issue <a href="https://github.com/TLCFEM/suanPan/issues/74">#74</a></li>
 </ol>
-<h1>version 2.6</h1>
+<h2>version 2.6</h2>
 <ol type="1">
 <li>update <span class="tt">MKL</span> to version <span class="tt">2022.2.0</span></li>
 <li>update <span class="tt">TBB</span> to version <span class="tt">2021.7.0</span></li>
@@ -319,7 +320,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt"><a class="el" href="../../d1/d81/command_8cpp.html#ad429fc785e9b064ed31a1fefc4717a41" title="compute response of a linear SDOF system">sdof_response</a></span> command to compute response of single degree of freedom system</li>
 <li>add <span class="tt"><a class="el" href="../../d1/d81/command_8cpp.html#a633f56c727bac969bd2721c520657342" title="compute response spectrum of the given ground motion">response_spectrum</a></span> command to compute response spectrum for given ground motion</li>
 </ol>
-<h1>version 2.5</h1>
+<h2>version 2.5</h2>
 <ol type="1">
 <li>reformulate NM sections, add <span class="tt"><a class="el" href="../../d2/dcd/class_n_m_b21_e.html" title="The NMB21E class.">NMB21E</a></span> element with end moment release</li>
 <li>add couple stress membranes <span class="tt">CST3</span>, <span class="tt">CST6</span>, <span class="tt">CSM4-8</span></li>
@@ -328,7 +329,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>fix a bug in <span class="tt"><a class="el" href="../../d8/da3/class_g_s_s_s_s.html" title="A GSSSS class defines a solver using GSSSS algorithm.">GSSSS</a></span> with loads are applied as support motions, add <span class="tt"><a class="el" href="../../d7/d02/class_g_s_s_s_s_optimal.html">GSSSSOptimal</a></span> scheme</li>
 <li>add <span class="tt"><a class="el" href="../../db/df9/class_mass_point2_d.html">MassPoint2D</a></span> and <span class="tt"><a class="el" href="../../db/dd4/class_mass_point3_d.html">MassPoint3D</a></span> elements</li>
 </ol>
-<h1>version 2.4</h1>
+<h2>version 2.4</h2>
 <ol type="1">
 <li>add <span class="tt">RestitutionWall</span> constraint which conserves momentum and energy</li>
 <li>add <span class="tt">benchmark</span> command to benchmark platform</li>
@@ -336,7 +337,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add 3D viscous damper <span class="tt">Damper03</span> and <span class="tt">Damper04</span></li>
 <li>bugfixes</li>
 </ol>
-<h1>version 2.3</h1>
+<h2>version 2.3</h2>
 <ol type="1">
 <li>update <span class="tt">Armadillo</span> to version 11.0</li>
 <li>relocate history record file under home folder</li>
@@ -346,7 +347,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt">MOMENTUM</span> to record system momentum</li>
 <li>use non-iterative algorithm for force based beams <span class="tt"><a class="el" href="../../db/d7d/class_f21.html" title="The F21 class.">F21</a></span>, <span class="tt"><a class="el" href="../../d1/dd4/class_f21_h.html" title="The F21H class.">F21H</a></span> and <span class="tt"><a class="el" href="../../de/d6c/class_f31.html" title="The F31 class.">F31</a></span></li>
 </ol>
-<h1>version 2.2</h1>
+<h2>version 2.2</h2>
 <ol type="1">
 <li>add <span class="tt">example</span> command to showcase the creation of a simple model</li>
 <li>update <span class="tt">VTK</span> to version 9.1.0</li>
@@ -354,7 +355,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">oneMKL</span> to <span class="tt">2022.0.3</span> on Windows</li>
 <li>move to <span class="tt">VS2022</span></li>
 </ol>
-<h1>version 2.1</h1>
+<h2>version 2.1</h2>
 <ol type="1">
 <li>update <span class="tt">Armadillo</span> to version 10.8</li>
 <li>add recorder tag to recorded files, remove timestamp for hdf5 files, easier to manage different recorders</li>
@@ -363,7 +364,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>correct multithreaded <span class="tt">SuperLU</span> implementation, change default number of threads to 10</li>
 <li>bugfixes regarding sparse matrix representation</li>
 </ol>
-<h1>version 2.0</h1>
+<h2>version 2.0</h2>
 <ol type="1">
 <li>fix a bug in elastic stiffness in <a class="el" href="../../d9/d11/class_c_d_p.html" title="The CDP class.">CDP</a> model</li>
 <li>add porous media plane strain elements <span class="tt"><a class="el" href="../../db/d53/class_p_c_p_e4_u_c.html" title="The PCPE4 class handles CPE4 elements with pore pressure.">PCPE4UC</a></span>, <span class="tt"><a class="el" href="../../d4/ddd/class_p_c_p_e8_u_c.html" title="The PCPE8 class handles CPE8 elements with pore pressure.">PCPE8UC</a></span>, <span class="tt"><a class="el" href="../../d1/db2/class_p_c_p_e4_d_c.html" title="The PCPE4 class handles CPE4 elements with pore pressure.">PCPE4DC</a></span>, <span class="tt"><a class="el" href="../../d9/d88/class_p_c_p_e8_d_c.html" title="The PCPE8 class handles CPE8 elements with pore pressure.">PCPE8DC</a></span></li>
@@ -374,7 +375,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>revise section definition</li>
 <li>add <span class="tt"><a class="el" href="../../df/dcf/class_b3_d_c.html" title="A B3DC class.">B3DC</a></span> corotational formulation support to 3D beams</li>
 </ol>
-<h1>version 1.9</h1>
+<h2>version 1.9</h2>
 <ol type="1">
 <li>update <span class="tt">Armadillo</span> to version 10.7</li>
 <li>update <span class="tt">TBB</span> version 2021.4.0</li>
@@ -383,13 +384,13 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>fix the visualisation bug with installation via snap</li>
 <li>add <span class="tt"><a class="el" href="../../d6/d5f/class_line_u_d_l2_d.html">LineUDL2D</a></span> and <span class="tt"><a class="el" href="../../d5/d3e/class_line_u_d_l3_d.html">LineUDL3D</a></span> loads</li>
 </ol>
-<h1>version 1.8</h1>
+<h2>version 1.8</h2>
 <ol type="1">
 <li>add <span class="tt">PlaneSymmetric13</span> and <span class="tt">PlaneSymmetric23</span> wrappers</li>
 <li>add <span class="tt"><a class="el" href="../../de/d6b/class_coulomb_friction.html" title="The CoulombFriction class.">CoulombFriction</a></span> material</li>
 <li>update <span class="tt">Armadillo</span> to version 10.6</li>
 </ol>
-<h1>version 1.7</h1>
+<h2>version 1.7</h2>
 <ol type="1">
 <li>revise <span class="tt"><a class="el" href="../../de/d26/class_simple_sand.html" title="The SimpleSand class.">SimpleSand</a></span> model</li>
 <li>add <span class="tt"><a class="el" href="../../d6/de0/class_dafalias_manzari.html" title="The DafaliasManzari class.">DafaliasManzari</a></span> sand model</li>
@@ -398,12 +399,12 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>bugfix: wrong update of plastic strain in <span class="tt"><a class="el" href="../../d9/d11/class_c_d_p.html" title="The CDP class.">CDP</a></span> model</li>
 <li>add <span class="tt"><a class="el" href="../../dc/dfb/class_c_d_p_m2.html" title="The CDPM2 class.">CDPM2</a></span> model with isotropic damage</li>
 </ol>
-<h1>version 1.6</h1>
+<h2>version 1.6</h2>
 <ol type="1">
 <li>add <span class="tt">terminal</span> command and <span class="tt">output_folder</span> setting</li>
 <li>some minor updates</li>
 </ol>
-<h1>version 1.5</h1>
+<h2>version 1.5</h2>
 <ol type="1">
 <li>add <span class="tt">scoop</span> support</li>
 <li>add <span class="tt"><a class="el" href="../../d8/d1c/class_contact3_d.html" title="A Contact3D class.">Contact3D</a></span> 3D node-triangular facet contact element</li>
@@ -412,7 +413,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>update <span class="tt">OpenBLAS</span> to version 0.3.15</li>
 <li>update <span class="tt"><a class="el" href="../../dc/dee/class_material.html" title="A Material abstract base class.">Material</a></span> class to accommodate couple stress related quantities</li>
 </ol>
-<h1>version 1.4</h1>
+<h2>version 1.4</h2>
 <ol type="1">
 <li>add <span class="tt">R2D2</span> and <span class="tt">R3D2</span> alias for fixed length constraint</li>
 <li>add <span class="tt">MinGap2D</span> and <span class="tt">MinGap3D</span> inequality constraints</li>
@@ -423,7 +424,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>improve mixed precision solver performance</li>
 <li>add <span class="tt">CUDA</span> solver for dense matrix</li>
 </ol>
-<h1>version 1.3</h1>
+<h2>version 1.3</h2>
 <ol type="1">
 <li>update handling of constraints and loads</li>
 <li>store commands in backup file in CLI mode</li>
@@ -432,7 +433,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add <span class="tt">NLE1D01</span> model</li>
 <li>minor bugfixes</li>
 </ol>
-<h1>version 1.2</h1>
+<h2>version 1.2</h2>
 <ol type="1">
 <li>remove dependency on <span class="tt">MAGMA</span>, now <span class="tt">CUDA</span> is directly used as the GPU solver</li>
 <li>add <span class="tt">PARDISO</span> sparse solver</li>
@@ -440,7 +441,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add C interface material model</li>
 <li>remove all reinforced elements, reinforcement can be handled by material models</li>
 </ol>
-<h1>version 1.1</h1>
+<h2>version 1.1</h2>
 <ol type="1">
 <li>add phase field enabled elements: <span class="tt"><a class="el" href="../../d1/d82/class_d_c_p3.html" title="The DCP3 class.">DCP3</a></span>, <span class="tt"><a class="el" href="../../dd/d4f/class_d_c_p4.html" title="The DCP4 class.">DCP4</a></span>, <span class="tt"><a class="el" href="../../d7/da1/class_d_c3_d4.html" title="The DC3D4 class defines DC3D4 elements.">DC3D4</a></span>, <span class="tt"><a class="el" href="../../d1/d82/class_d_c3_d8.html" title="The DC3D8 class.">DC3D8</a></span> elements</li>
 <li>add support to record nodal damping/inertial force <span class="tt">DF</span> and <span class="tt">IF</span></li>
@@ -452,7 +453,7 @@ $(function(){initNavTree('d1/d5b/md__c_h_a_n_g_e_l_o_g.html','../../',''); });
 <li>add displacement based beam element with end moment release: <span class="tt">B21EL</span> and <span class="tt">B21EH</span> elements</li>
 <li>correct name of <span class="tt"><a class="el" href="../../d9/d46/class_kelvin.html" title="A 1D Kelvin material class.">Kelvin</a></span> model</li>
 </ol>
-<h1>version 1.0</h1>
+<h2>version 1.0</h2>
 <ol type="1">
 <li>initial release </li>
 </ol>

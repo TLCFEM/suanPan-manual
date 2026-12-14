@@ -96,7 +96,7 @@ $(function(){initNavTree('dc/dfe/_graph_test_8h_source.html','../../',''); });
 </div><!--header-->
 <div class="contents">
 <a href="../../dc/dfe/_graph_test_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/*******************************************************************************</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * Copyright (C) 2017-2026 Theodore Chang</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * Copyright (C) 2017-2027 Theodore Chang</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> *</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * This program is free software: you can redistribute it and/or modify</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * it under the terms of the GNU General Public License as published by</span></div>
@@ -137,7 +137,7 @@ $(function(){initNavTree('dc/dfe/_graph_test_8h_source.html','../../',''); });
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            off.emplace_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(idx.size()));</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        }</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dc/da3/structsuanpan_1_1graph.html#a54c5890425cb60c4d44057860bdd4856">suanpan::graph&lt;unsigned&gt;::from_cliques</a>(off, idx, <a class="code hl_enumvalue" href="../../de/db5/group___material.html#ggab64cf36e331cfb4f1d2ebc9803ae725ca8d9c307cb7f3c4a32822a51922d1ceaa">N</a>);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dc/da3/structsuanpan_1_1graph.html#ae55ec6506b63a699445e6b97ee9823ba">suanpan::graph&lt;unsigned&gt;::from_cliques</a>(off, idx, <a class="code hl_enumvalue" href="../../de/db5/group___material.html#ggab64cf36e331cfb4f1d2ebc9803ae725ca8d9c307cb7f3c4a32822a51922d1ceaa">N</a>);</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
 </div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
@@ -163,8 +163,8 @@ $(function(){initNavTree('dc/dfe/_graph_test_8h_source.html','../../',''); });
 <div class="ttc" id="anamespacesuanpan_1_1test_html"><div class="ttname"><a href="../../d4/df5/namespacesuanpan_1_1test.html">suanpan::test</a></div><div class="ttdef"><b>Definition</b> GraphTest.h:33</div></div>
 <div class="ttc" id="anamespacesuanpan_1_1test_html_a48a84f7b5be17c109ad8cb53d4f61ee8"><div class="ttname"><a href="../../d4/df5/namespacesuanpan_1_1test.html#a48a84f7b5be17c109ad8cb53d4f61ee8">suanpan::test::make_random_graph</a></div><div class="ttdeci">suanpan::graph&lt; unsigned &gt; make_random_graph(const unsigned N, const double density, std::mt19937 &amp;engine)</div><div class="ttdef"><b>Definition</b> GraphTest.h:54</div></div>
 <div class="ttc" id="anamespacesuanpan_1_1test_html_abb535549ecacd9a0d8a562de1ef0c35c"><div class="ttname"><a href="../../d4/df5/namespacesuanpan_1_1test.html#abb535549ecacd9a0d8a562de1ef0c35c">suanpan::test::make_graph</a></div><div class="ttdeci">suanpan::graph&lt; unsigned &gt; make_graph(const unsigned N, const std::vector&lt; std::pair&lt; unsigned, unsigned &gt; &gt; &amp;edges)</div><div class="ttdef"><b>Definition</b> GraphTest.h:34</div></div>
-<div class="ttc" id="astructsuanpan_1_1graph_html"><div class="ttname"><a href="../../dc/da3/structsuanpan_1_1graph.html">suanpan::graph</a></div><div class="ttdef"><b>Definition</b> graph.hpp:43</div></div>
-<div class="ttc" id="astructsuanpan_1_1graph_html_a54c5890425cb60c4d44057860bdd4856"><div class="ttname"><a href="../../dc/da3/structsuanpan_1_1graph.html#a54c5890425cb60c4d44057860bdd4856">suanpan::graph::from_cliques</a></div><div class="ttdeci">static graph from_cliques(const std::vector&lt; T &gt; &amp;off, const std::vector&lt; T &gt; &amp;idx, const T num_node)</div><div class="ttdoc">Build a graph from connectivity cliques given in compressed sparse row form.</div><div class="ttdef"><b>Definition</b> graph.hpp:74</div></div>
+<div class="ttc" id="astructsuanpan_1_1graph_html"><div class="ttname"><a href="../../dc/da3/structsuanpan_1_1graph.html">suanpan::graph</a></div><div class="ttdef"><b>Definition</b> graph.hpp:38</div></div>
+<div class="ttc" id="astructsuanpan_1_1graph_html_ae55ec6506b63a699445e6b97ee9823ba"><div class="ttname"><a href="../../dc/da3/structsuanpan_1_1graph.html#ae55ec6506b63a699445e6b97ee9823ba">suanpan::graph::from_cliques</a></div><div class="ttdeci">static graph from_cliques(const std::vector&lt; T &gt; &amp;clique_offsets, const std::vector&lt; T &gt; &amp;clique_indices, const T num_node)</div><div class="ttdoc">Build a graph from connectivity cliques given in compressed sparse row form.</div><div class="ttdef"><b>Definition</b> graph.hpp:68</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

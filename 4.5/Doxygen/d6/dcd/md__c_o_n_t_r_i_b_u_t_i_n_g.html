@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>suanPan: Contributing to suanPan</title>
+<title>suanPan: CONTRIBUTING</title>
 <link href="../../tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="../../jquery.js"></script>
 <script type="text/javascript" src="../../dynsections.js"></script>
@@ -99,12 +99,13 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Contributing to suanPan </div></div>
+  <div class="headertitle"><div class="title">CONTRIBUTING </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>Thank you for your interest in <b><a class="el" href="../../d3/d9f/namespacesuan_pan.html">suanPan</a></b>. Contributions of all kinds are welcome: bug reports, feature requests, documentation, tests, example models and code.</p>
+<div class="textblock"><h1>Contributing to <a class="el" href="../../d3/d9f/namespacesuan_pan.html">suanPan</a></h1>
+<p>Thank you for your interest in <b><a class="el" href="../../d3/d9f/namespacesuan_pan.html">suanPan</a></b>. Contributions of all kinds are welcome: bug reports, feature requests, documentation, tests, example models and code.</p>
 <p>This guide covers the development workflow, the coding style used in the project, and the release procedure.</p>
-<h1>Contents</h1>
+<h2>Contents</h2>
 <ul>
 <li>Before you contribute</li>
 <li>Development workflow</li>
@@ -113,18 +114,18 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Project layout</li>
 <li>Release procedure</li>
 </ul>
-<h1>Before you contribute</h1>
+<h2>Before you contribute</h2>
 <ol type="1">
 <li>Search the existing <a href="https://github.com/TLCFEM/suanPan/issues">issues</a> and pull requests before starting.</li>
 <li>Open an issue before large changes, breaking changes or significant refactors. This avoids duplicated work and lets the design be discussed first.</li>
 <li>Keep each pull request focused. Do not mix unrelated refactoring, formatting changes and new features in one pull request.</li>
 <li>Feature requests should be submitted by opening an issue. Templates are available for feature request submissions.</li>
 </ol>
-<h2>Contribution terms</h2>
+<h3>Contribution terms</h3>
 <p>By submitting a pull request, you acknowledge and agree that project maintainers may modify your contribution without prior notice. This may include changes to the submitted code and, where applicable, updates to the project's overall licensing terms.</p>
 <p>If you intend to retain full copyright control over your work, please consider contributing through dynamically linked libraries.</p>
 <p>Private-domain collaboration in any form is also available; please contact <span class="tt">tlcfem(at)gmail(dot)com</span>.</p>
-<h1>Development workflow</h1>
+<h2>Development workflow</h2>
 <p>The default development branch is <span class="tt">dev</span>. The <span class="tt">master</span> branch is used for releases.</p>
 <ol type="1">
 <li><p class="startli">Fork the repository and clone it with submodules:</p>
@@ -159,8 +160,8 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>contains no unrelated changes, commented-out code or debug output;</li>
 <li>documents user-visible changes, especially breaking changes.</li>
 </ul>
-<h1>Coding style</h1>
-<h2>Formatting</h2>
+<h2>Coding style</h2>
+<h3>Formatting</h3>
 <p>Use the repository <a href="../../.clang-format"><span class="tt">.clang-format</span></a> file. It is based on the LLVM style with the following important settings:</p>
 <ul>
 <li>4-space indentation, no tabs;</li>
@@ -172,7 +173,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>one space before trailing comments.</li>
 </ul>
 <p>Also run <a href="../../.clang-tidy"><span class="tt">.clang-tidy</span></a> where practical, for example via <a href="../../Script/Tidy.sh"><span class="tt">Script/Tidy.sh</span></a>. Do not disable checks or add blanket suppressions to silence warnings. Fix the cause, or suppress a single diagnostic with a short justification.</p>
-<h2>Naming</h2>
+<h3>Naming</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Item  </th><th class="markdownTableHeadNone">Convention  </th><th class="markdownTableHeadNone">Example  </th></tr>
@@ -193,7 +194,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Avoid abbreviations except common ones such as <span class="tt">ptr</span> and <span class="tt">tmp</span>.</li>
 <li>Follow the naming already used by the surrounding module when extending existing code.</li>
 </ol>
-<h2>Modern C++</h2>
+<h3>Modern C++</h3>
 <p>The project uses C++20. Prefer modern, explicit and safe C++:</p>
 <ul>
 <li>Use RAII and smart pointers (<span class="tt">std::unique_ptr</span>, <span class="tt">std::make_unique</span>, <span class="tt">std::shared_ptr</span>, <span class="tt">std::make_shared</span>) for ownership.</li>
@@ -207,7 +208,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Use the project logging macros (<span class="tt"><a class="el" href="../../da/d46/group___utility.html#ga1b7bae14c4dfe910f55137b7de12fb46">suanpan_info</a></span>, <span class="tt"><a class="el" href="../../da/d46/group___utility.html#ga25eeaeba608fccad92ecab15a5bdb909">suanpan_debug</a></span>, <span class="tt"><a class="el" href="../../da/d46/group___utility.html#ga98b8fc049aeb3dc50098fc33bb498947">suanpan_warning</a></span>, <span class="tt"><a class="el" href="../../da/d46/group___utility.html#gadd7f710d53ecd5c25e781b0f949a7c32">suanpan_error</a></span>, <span class="tt"><a class="el" href="../../da/d46/group___utility.html#ga4246523945b56b1676f44e88d5b3abc6">suanpan_fatal</a></span>) instead of <span class="tt">std::cout</span> or <span class="tt">printf</span> in library code.</li>
 <li>Use the project's approximate comparison helpers for floating-point comparisons where appropriate.</li>
 </ul>
-<h2>Constants and <span class="tt">constexpr</span></h2>
+<h3>Constants and <span class="tt">constexpr</span></h3>
 <p>Use <span class="tt">constexpr</span> for values known at compile time, and reserve plain <span class="tt">const</span> for runtime values and per-object instance state. Which specifiers to add depends on the scope:</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -234,7 +235,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>A non-<span class="tt">static</span> <span class="tt">const</span> data member such as <span class="tt">const <a class="el" href="../../df/de6/classdouble.html">double</a> length = 0.;</span> is per-object instance state, often written through <span class="tt">access::rw</span>. Do not convert it into a <span class="tt">static constexpr</span> class member.</li>
 <li>When a literal-type class member becomes <span class="tt">static constexpr</span>, delete its old out-of-line definition rather than keeping both declarations.</li>
 </ol>
-<h2>Headers and includes</h2>
+<h3>Headers and includes</h3>
 <ol type="1">
 <li>Keep the copyright and license header used by the file.</li>
 <li>Use the existing include-guard style (<span class="tt">#ifndef ... #define ... #endif</span>). Do not introduce <span class="tt">#pragma once</span> in new files.</li>
@@ -244,7 +245,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Add Doxygen comments for public classes and functions, following the existing <span class="tt">@class</span>, <span class="tt">@brief</span>, <span class="tt">@author</span>, <span class="tt">@date</span>, <span class="tt">@file</span> and <span class="tt">@addtogroup</span> style.</li>
 <li>Put utility code under the <span class="tt"><a class="el" href="../../d6/d9c/namespacesuanpan.html">suanpan</a></span> namespace; model classes (elements, materials, sections, solvers, steps, ...) stay global. Run <span class="tt">Script/NamespaceCheck.sh</span> before opening a pull request.</li>
 </ol>
-<h2>Tests and examples</h2>
+<h3>Tests and examples</h3>
 <ol type="1">
 <li>Provide <a href="https://github.com/catchorg/Catch2">Catch2</a> tests for new behaviour when applicable. Add test files under <span class="tt">UnitTest/</span> and register them in <span class="tt">UnitTest/CMakeLists.txt</span>.</li>
 <li>Tests must be deterministic. Avoid relying on random data unless the seed is fixed.</li>
@@ -252,7 +253,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>When a unit test is not practical, provide example models under <span class="tt">Example/</span> or <span class="tt">Resource/</span> that cover the implementation as much as possible.</li>
 <li>Check similar existing implementations before adding a new element, material, section, solver or command.</li>
 </ol>
-<h1>Discouraged styles</h1>
+<h2>Discouraged styles</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Avoid  </th><th class="markdownTableHeadNone">Prefer  </th></tr>
@@ -289,7 +290,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Abbreviations such as <span class="tt">stf</span>, <span class="tt">idx2</span>, <span class="tt">tmpmat</span>  </td><td class="markdownTableBodyNone">Descriptive names such as <span class="tt">stiffness</span>, <span class="tt">second_index</span>, <span class="tt">temporary_matrix</span>  </td></tr>
 </table>
-<h1>Project layout</h1>
+<h2>Project layout</h2>
 <ul>
 <li><span class="tt">CMakeLists.txt</span> — top-level CMake build file.</li>
 <li><span class="tt">Include/</span> — public headers and vendored dependencies.</li>
@@ -303,18 +304,18 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li><span class="tt">Solver/</span>, <span class="tt">Converger/</span>, <span class="tt">Constraint/</span>, <span class="tt">Element/</span>, <span class="tt">Material/</span>, <span class="tt">Section/</span>, <span class="tt">Checker/</span>, <span class="tt">Recorder/</span>, <span class="tt">Toolbox/</span>, <span class="tt">Step/</span>, <span class="tt">Load/</span>, <span class="tt">Database/</span> — core modules grouped by functionality.</li>
 </ul>
 <p>When contributing, add or modify code in the appropriate module directory, update <span class="tt">CMakeLists.txt</span> as needed, and include tests or example models that demonstrate the behaviour. For large changes, open an issue first to discuss the design.</p>
-<h1>Release procedure</h1>
+<h2>Release procedure</h2>
 <p>The release procedure is for maintainers. It assumes write access to the code repository, the documentation repository, the Fedora rpkg/COPR project, the Snapcraft project and the Flathub repository.</p>
 <p>Release tags in the code repository use the form <span class="tt">suanPan-vX.Y.Z</span>. Documentation tags use the version without the prefix, for example <span class="tt">4.3.1</span>.</p>
-<h2>1. Update the version and citation date</h2>
+<h3>1. Update the version and citation date</h3>
 <p>Run the version script from the repository root:</p>
 <div class="fragment"><div class="line">./Script/Version.sh 4 3 2</div>
 </div><!-- fragment --><p>Then edit <span class="tt">CITATION.cff</span> and set <span class="tt">date-released</span> to the release date. Confirm that <span class="tt">version</span> in <span class="tt">CITATION.cff</span> matches the new version.</p>
 <p>Add a new section at the top of <span class="tt"><a class="el" href="../../da/d00/_c_h_a_n_g_e_l_o_g_8md.html">CHANGELOG.md</a></span> for the release. Describe user-visible changes, fixes and breaking changes, and link the relevant pull requests. Commit these changes on <span class="tt">dev</span>.</p>
 <p><span class="tt">Script/Version.sh</span> updates the version in the build files, packaging files and CI workflows. Review the diff to make sure every version reference is consistent.</p>
-<h2>2. Merge the release to <span class="tt">master</span></h2>
+<h3>2. Merge the release to <span class="tt">master</span></h3>
 <p>Open a pull request from <span class="tt">dev</span> to <span class="tt">master</span> and merge it after CI passes. Merging to <span class="tt">master</span> triggers the <span class="tt">Build: Stable</span> CI/CD workflow.</p>
-<h2>3. Promote the CI release</h2>
+<h3>3. Promote the CI release</h3>
 <ol type="1">
 <li>Open the Actions tab and wait for the <span class="tt">Build: Stable</span> workflow for the release merge commit to finish. It creates a prerelease tagged <span class="tt">daily-YYMMDD</span> and uploads the platform archives.</li>
 <li>Open the repository's Releases page and edit the <span class="tt">daily-YYMMDD</span> release.</li>
@@ -325,7 +326,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Publish the release.</li>
 </ol>
 <p>Do not create a separate release from scratch. Rename and edit the CI-created release so that the uploaded assets remain attached.</p>
-<h2>4. Trigger the Fedora rpkg build</h2>
+<h3>4. Trigger the Fedora rpkg build</h3>
 <ol type="1">
 <li>Confirm that <span class="tt">Version:</span> in <span class="tt">suanPan.spec.rpkg</span> matches the new version.</li>
 <li>Push the updated spec to the rpkg repository used by COPR.</li>
@@ -333,14 +334,14 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Verify that the build succeeds for all supported Fedora and EPEL chroots.</li>
 </ol>
 <p>The spec uses the <span class="tt">rpkg</span> <span class="tt">git_dir_*</span> macros, so build from the release tag or the corresponding release commit.</p>
-<h2>5. Trigger the Snapcraft build</h2>
+<h3>5. Trigger the Snapcraft build</h3>
 <ol type="1">
 <li>Confirm that <span class="tt">version</span> in <span class="tt">snapcraft.yaml</span> matches the new version.</li>
 <li>Trigger new builds for <span class="tt">amd64</span> and <span class="tt">arm64</span> in the Snap Store.</li>
 <li>After the builds pass review, promote the new revision to the stable channel.</li>
 <li>Verify the published version with <span class="tt">snap info <a class="el" href="../../d6/d9c/namespacesuanpan.html">suanpan</a></span>.</li>
 </ol>
-<h2>6. Create the Flatpak release pull request</h2>
+<h3>6. Create the Flatpak release pull request</h3>
 <ol type="1">
 <li>Run the <span class="tt">Release: Flatpak</span> workflow from the Actions tab, or open the pull request manually.</li>
 <li>The pull request must target <span class="tt">flathub/io.github.tlcfem.suanPan</span> on the <span class="tt">beta</span> branch.</li>
@@ -348,20 +349,20 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Confirm that the pinned commit is the release commit, not an arbitrary <span class="tt">dev</span> commit.</li>
 <li>Wait for Flathub CI to pass and merge the pull request.</li>
 </ol>
-<h2>7. Release the documentation</h2>
+<h3>7. Release the documentation</h3>
 <ol type="1">
 <li>Open the documentation repository, <span class="tt">TLCFEM/suanPan-manual</span>.</li>
 <li>Merge the documentation changes into <span class="tt">master</span>.</li>
 <li>Confirm that Read the Docs rebuilds the <span class="tt">latest</span> version successfully.</li>
 </ol>
-<h2>8. <a class="el" href="../../d0/d57/class_tag.html" title="A base Tag class.">Tag</a> the documentation repository</h2>
+<h3>8. <a class="el" href="../../d0/d57/class_tag.html" title="A base Tag class.">Tag</a> the documentation repository</h3>
 <p>Create a tag without the <span class="tt">suanPan-v</span> prefix and push it:</p>
 <div class="fragment"><div class="line">git switch master</div>
 <div class="line">git pull</div>
 <div class="line">git tag 4.3.2</div>
 <div class="line">git push origin 4.3.2</div>
 </div><!-- fragment --><p>The tag triggers the Read the Docs build for that version. Confirm that the new version appears in the Read the Docs version selector and that the build succeeds.</p>
-<h2>Release checklist</h2>
+<h3>Release checklist</h3>
 <ul class="check">
 <li class="unchecked">Version updated with <span class="tt">Script/Version.sh</span></li>
 </ul>

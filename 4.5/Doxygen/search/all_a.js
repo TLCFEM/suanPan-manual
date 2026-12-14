@@ -358,7 +358,7 @@ var searchData=
   ['gq12_2eh_355',['GQ12.h',['../da/d2b/_g_q12_8h.html',1,'']]],
   ['gr_356',['gr',['../de/d38/struct_data_dafalias_manzari.html#aa66e56dd1512763c72367ad513ea7492',1,'DataDafaliasManzari']]],
   ['gradient_357',['gradient',['../df/d03/class_expression.html#a003d6322665d381c5370209c6e178eed',1,'Expression::gradient(double)'],['../df/d03/class_expression.html#a51a2f54ade74bd00b44336a1872f7856',1,'Expression::gradient(const Col&lt; double &gt; &amp;)=0'],['../d7/d10/class_simple_scalar_expression.html#a8a85d2346339ebfbf258787cea31ae2c',1,'SimpleScalarExpression::gradient()'],['../d2/d5e/class_simple_vector_expression.html#afcf2b362ca12f5f50ae5109cafae6afd',1,'SimpleVectorExpression::gradient()']]],
-  ['graph_358',['graph',['../dd/d9b/classgraph.html',1,'graph'],['../dc/da3/structsuanpan_1_1graph.html',1,'suanpan::graph&lt; T &gt;'],['../dc/da3/structsuanpan_1_1graph.html#aaa184d5334c11bbdea25ea7b4a46850d',1,'suanpan::graph::graph()=default'],['../dc/da3/structsuanpan_1_1graph.html#aa28be57c4654d0cc36b238f928dba276',1,'suanpan::graph::graph(const T N)']]],
+  ['graph_358',['graph',['../dd/d9b/classgraph.html',1,'graph'],['../dc/da3/structsuanpan_1_1graph.html',1,'suanpan::graph&lt; T &gt;'],['../dc/da3/structsuanpan_1_1graph.html#aaa184d5334c11bbdea25ea7b4a46850d',1,'suanpan::graph::graph()=default'],['../dc/da3/structsuanpan_1_1graph.html#aa20f772605b4aec9c50ef271c1f92ed0',1,'suanpan::graph::graph(const T num_node)']]],
   ['graph_2ehpp_359',['graph.hpp',['../d9/de9/graph_8hpp.html',1,'']]],
   ['graph_3c_20unsigned_20_3e_360',['graph&lt; unsigned &gt;',['../dc/da3/structsuanpan_1_1graph.html',1,'suanpan']]],
   ['graphtest_2eh_361',['GraphTest.h',['../dc/dfe/_graph_test_8h.html',1,'']]],

@@ -12,7 +12,7 @@ var searchData=
   ['debug_9',['debug',['../d6/d9c/namespacesuanpan.html#a6669c5d0bfd4ac0e93b6620520482ea9',1,'suanpan']]],
   ['decay_10',['Decay',['../d9/d89/class_decay.html#a7227f34879ed06b9e098efd10029635d',1,'Decay']]],
   ['degradation_11',['Degradation',['../db/d75/class_degradation.html#aa23158b560076ba2808725355487a798',1,'Degradation::Degradation()'],['../d6/d69/class_strain_degradation.html#aa23158b560076ba2808725355487a798',1,'StrainDegradation::Degradation()'],['../d3/ddf/class_stress_degradation.html#aa23158b560076ba2808725355487a798',1,'StressDegradation::Degradation()']]],
-  ['degree_12',['degree',['../dc/da3/structsuanpan_1_1graph.html#a6346d7d6542c317fadca1fc2eade3194',1,'suanpan::graph']]],
+  ['degree_12',['degree',['../dc/da3/structsuanpan_1_1graph.html#ab33049c51511723f19ed19e83687b008',1,'suanpan::graph']]],
   ['degrees_13',['degrees',['../dc/da3/structsuanpan_1_1graph.html#a99886f459213a135405e65433c00ee29',1,'suanpan::graph']]],
   ['deinitialize_14',['deinitialize',['../da/d44/class_conditional_modifier.html#a38783e6943d204069dcc363a2e745ebe',1,'ConditionalModifier::deinitialize()'],['../dc/d8f/class_node.html#a85553021f1e51ac66b6b5bca9512e3ef',1,'Node::deinitialize()']]],
   ['densemat_15',['DenseMat',['../d0/de9/class_dense_mat.html#a643aac1782e2ac2ac328403b1fc0dc12',1,'DenseMat::DenseMat(const uword in_rows, const uword in_cols, const std::uint64_t in_elem)'],['../d0/de9/class_dense_mat.html#a5aff6890d81d8e635b65fafd1f63dc56',1,'DenseMat::DenseMat(const DenseMat &amp;old_mat)'],['../d0/de9/class_dense_mat.html#a8e955c89380adcdf2d284fdef22bf01c',1,'DenseMat::DenseMat(DenseMat &amp;&amp;)=delete']]],

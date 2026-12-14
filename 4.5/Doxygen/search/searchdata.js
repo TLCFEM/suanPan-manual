@@ -12,7 +12,7 @@ var indexSectionsWithContent =
   9: "cgopst",
   10: "s",
   11: "123abcdegilmnoprstuv",
-  12: "acmst",
+  12: "acs",
   13: "his"
 };
 
