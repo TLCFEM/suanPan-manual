@@ -42,13 +42,19 @@ grouppenaltybc 2 1 2
 grouppenaltybc 3 2 1
 ```
 
-Two displacement loads are applied.
+The horizontal tension is applied as a total force of 5kN.
+A [`UniformDisplacement`](../../../Library/Constraint/UniformDisplacement.md) constraint ties the horizontal DoFs of edges 1 and 4, so the force applied to one node is redistributed over both edges and they share the same horizontal displacement.
+Node 6 is excluded from the constraint since it is fixed horizontally.
+The vertical displacement is applied to edges 2 and 3.
 Two files `h` and `v` are used to define the amplitudes.
 
 ```
-# horizontal displacement to generate a 5kN total horizontal tension force
+# edges 1 and 4 share the same horizontal displacement, node 6 is fixed horizontally
+uniformdisp 4 1 13 14 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 5 8 11 66 67 68 120 121 122 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160
+
+# horizontal tension force of 5kN
 amplitude Tabular 1 h
-groupdisplacement 1 1 -16.5E-3 1 4
+cload 1 1 -5E3 1 13
 
 amplitude Tabular 2 v
 groupdisplacement 2 2 .1 2 3
@@ -71,9 +77,9 @@ In the first second, the horizontal tension is applied; then the vertical load i
 ```
 step static 1 2
 set fixed_step_size 1
-set ini_step_size 5E-3
+set ini_step_size 2E-3
 
-converger RelIncreDisp 1 1E-4 20 1
+converger RelIncreDisp 1 1E-9 20 1
 ```
 
 ## Results
