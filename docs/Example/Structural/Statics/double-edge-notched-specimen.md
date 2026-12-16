@@ -43,14 +43,15 @@ grouppenaltybc 3 2 1
 ```
 
 The horizontal tension is applied as a total force of 5kN.
-A [`UniformDisplacement`](../../../Library/Constraint/UniformDisplacement.md) constraint ties the horizontal DoFs of edges 1 and 4, so the force applied to one node is redistributed over both edges and they share the same horizontal displacement.
-Node 6 is excluded from the constraint since it is fixed horizontally.
+A [`GroupUniformDisplacement`](../../../Library/Constraint/UniformDisplacement.md) constraint ties the horizontal DoFs of edges 1 and 4, so the force applied to one node is redistributed over both edges and they share the same horizontal displacement.
+Node 6 is excluded from the constraint since it is fixed horizontally, so group 5 is generated as the bottom edge without that corner.
 The vertical displacement is applied to edges 2 and 3.
 Two files `h` and `v` are used to define the amplitudes.
 
 ```
 # edges 1 and 4 share the same horizontal displacement, node 6 is fixed horizontally
-uniformdisp 4 1 13 14 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 5 8 11 66 67 68 120 121 122 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160
+generatebypoint nodegroup 5 0. 0. 199. 0.
+groupuniformdisp 4 1 4 5
 
 # horizontal tension force of 5kN
 amplitude Tabular 1 h

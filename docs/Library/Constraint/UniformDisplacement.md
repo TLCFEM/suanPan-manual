@@ -20,6 +20,22 @@ constraint uniformdisplacement (1) (2) [(3) (4)...]
 At least two nodes are required.
 All targeted nodes must have the specified DoF.
 
+The group variant collects the nodes from the given node groups instead of listing them directly.
+
+```text title="GroupUniformDisplacement"
+groupuniformdisp (1) (2) (3) [(4)...]
+groupuniformdisplacement (1) (2) (3) [(4)...]
+constraint groupuniformdisp (1) (2) (3) [(4)...]
+constraint groupuniformdisplacement (1) (2) (3) [(4)...]
+# (1) int, unique constraint tag
+# (2) string, dof token
+# (3) int, node group tag
+# (4) int, additional node group tag
+```
+
+At least one group is required.
+Nodes that appear in more than one group are collected once.
+
 ## Theory
 
 For the collected DoFs $$u_0,u_1,\dots,u_{N-1}$$, the constraint enforces
@@ -29,6 +45,7 @@ u_i-u_0=0,\qquad i=1,\dots,N-1.
 $$
 
 The first node in the input list is used as the reference node.
+For the group variant, the collected node tags are sorted, so the smallest tag is the reference node.
 The constraint contributes $$N-1$$ multiplier equations to the auxiliary bordered system.
 
 ## Remarks
