@@ -1,7 +1,8 @@
 # [★★★☆☆] Double Edge Notched Specimen
 
 The double edge notched specimen was investigated by [Nooru-Mohamed (1992)](http://resolver.tudelft.nl/uuid:a6a773f1-dacd-4598-aa6a-960dddf71117).
-
+The specimen is a 200x200x50 mm plate of 2 mm mortar with 25 mm deep saw cuts on both sides, so the notch to depth ratio is $$a/d=.125$$.
+The analysis follows load-path 4a of the thesis: a lateral shear force is applied first and held constant while axial tension is applied in displacement control.
 This example is taken from the [thesis](https://doi.org/10.5281/zenodo.3731921).
 The details of the model can be seen in Section 6.3.
 
@@ -11,9 +12,35 @@ The model can be downloaded [here](double-edge-notched-specimen.zip).
 
 The definitions of nodes and elements can be seen in `element_f.supan` and `node_f.supan`.
 
-To ease the work of defining boundary conditions and load, some node groups can be defined first.
+The model parameters are collected at the beginning of `dens_f.supan` so they can be edited without touching the rest of the file.
+The `variable` command defines a macro that the parser replaces where it is referenced.
 
-In total, four edges will be used.
+```
+# elastic modulus and Poisson's ratio
+variable E 3E4
+variable nu .2
+# tensile and compressive strengths
+variable ft 3.3
+variable fc 38.4
+# normalized crack energy, gt = Gf / lc
+variable gt 16E-3
+# normalized crush energy
+variable gc 8E-1
+# constant lateral shear force in N, load-path 4a: 5E3, 4b: 10E3
+variable Ps 5E3
+# axial displacement in mm
+variable ua .1
+# initial sub-step size
+variable dt 2E-3
+# relative convergence tolerance
+variable tol 1E-9
+```
+
+The material parameters follow the numerical simulation of the thesis, namely $$E=30\,\mathrm{GPa}$$, $$\nu=.2$$ and $$f_t=3.3\,\mathrm{MPa}$$.
+The normalized crack energy is $$g_t=G_F/l_c$$, where $$G_F=.1\,\mathrm{N/mm}$$ and the characteristic element length is $$l_c=6.25\,\mathrm{mm}$$.
+
+To ease the work of defining boundary conditions and load, some node groups can be defined first.
+In total, four edges are used.
 Here the `generatebypoint` command is used to find all relevant nodes.
 
 ```
@@ -30,33 +57,37 @@ generatebypoint nodegroup 3 0. 200. 200. 200.
 generatebypoint nodegroup 4 0. 100. 0. 200.
 ```
 
-The boundary conditions are explicitly assigned to the corresponding node groups.
+The boundary conditions reproduce the two stiff loading frames of the mixed-mode machine.
+The inner frame is fixed in the horizontal direction and the outer frame is fixed in the vertical direction.
 
 ```
-# for all four edges, the drilling DoFs are constrained
+# the drilling DoFs of all four edges are constrained
 grouppenaltybc 1 ur3 1 2 3 4
 
-# constrain horizontal movement of edge 2
+# the inner frame is fixed in the horizontal direction
 grouppenaltybc 2 1 2
-# constrain vertical movement of edge 1
+# the outer frame is fixed in the vertical direction
 grouppenaltybc 3 2 1
 ```
 
-The horizontal tension is applied as a total force of 5kN.
-A [`GroupUniformDisplacement`](../../../Library/Constraint/UniformDisplacement.md) constraint ties the horizontal DoFs of edge 4, so the force applied to one node is redistributed over the edge and all its nodes share the same horizontal displacement.
-The vertical displacement is applied to edges 2 and 3.
+The lateral shear is applied as a total force of 5kN on the loading platen of edge 4.
+A [`GroupUniformDisplacement`](../../../Library/Constraint/UniformDisplacement.md) constraint makes the platen rigid, so all its nodes share the same horizontal displacement and the nodal force is redistributed over the edge.
+
+```
+# all nodes of the lateral loading platen share the same horizontal displacement
+groupuniformdisp 4 1 4
+
+# lateral shear force
+amplitude Tabular 1 h
+cload 1 1 -$Ps 1 13
+```
+
+The axial tension is applied as a displacement on edges 2 and 3.
 Two files `h` and `v` are used to define the amplitudes.
 
 ```
-# edge 4 shares the same horizontal displacement
-groupuniformdisp 4 1 4
-
-# horizontal tension force of 5kN
-amplitude Tabular 1 h
-cload 1 1 -5E3 1 13
-
 amplitude Tabular 2 v
-groupdisplacement 2 2 .1 2 3
+groupdisplacement 2 2 $ua 2 3
 ```
 
 If **VTK** is enabled, it is possible to record the distribution of tension damage at each converged substep.
@@ -71,14 +102,17 @@ The width is changed to three in this example.
 The generated visualisation files can be loaded into **ParaView** as a group to generate animations.
 
 The analysis has a duration of two seconds.
-In the first second, the horizontal tension is applied; then the vertical load is applied.
+In the first second, the lateral shear force is ramped up while the axial DoFs are held at zero displacement.
+In the second second, the axial displacement is ramped up while the lateral force is held constant.
+The axial direction is displacement controlled since stable crack growth in tension requires deformation control.
+The lateral direction is load controlled, as in load-path 4a of the thesis.
+The thesis maintains zero axial load with free axial deformation during the lateral phase; in this single-step model the axial DoFs are held at zero displacement instead.
 
 ```
 step static 1 2
 set fixed_step_size 1
-set ini_step_size 2E-3
-
-converger RelIncreDisp 1 1E-9 20 1
+set ini_step_size $dt
+converger RelIncreDisp 1 $tol 20 1
 ```
 
 ## Results
