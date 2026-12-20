@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['main_0',['main',['../d6/dfd/suan_pan_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627',1,'suanPan.cpp']]],
+  ['main_0',['main',['../d3/dc0/namespaceupdater.html#a73cb598bbe88537667ef45a1df07a253',1,'updater.main()'],['../d6/dfd/suan_pan_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627',1,'main():&#160;suanPan.cpp']]],
   ['make_5fcdpm2_1',['make_cdpm2',['../d3/d5f/namespacesuanpan_1_1test_1_1cdpm2.html#a21385a0eb2d429a1b48bc454c63a2593',1,'suanpan::test::cdpm2']]],
   ['make_5fgraph_2',['make_graph',['../d4/df5/namespacesuanpan_1_1test.html#abb535549ecacd9a0d8a562de1ef0c35c',1,'suanpan::test']]],
   ['make_5frandom_5fgraph_3',['make_random_graph',['../d4/df5/namespacesuanpan_1_1test.html#a48a84f7b5be17c109ad8cb53d4f61ee8',1,'suanpan::test']]],

@@ -237,5 +237,8 @@ var searchData=
   ['externalmodule_234',['ExternalModule',['../d7/d04/class_external_module.html',1,'ExternalModule'],['../d7/d04/class_external_module.html#a341e8efdd3e5b3d36464ca2a147f7781',1,'ExternalModule::ExternalModule(std::string)'],['../d7/d04/class_external_module.html#a6529e08307ed1feba538ffccf5f63fb9',1,'ExternalModule::ExternalModule(const ExternalModule &amp;)=delete'],['../d7/d04/class_external_module.html#a8de9cb80d62203d95dd4a0c55fc56223',1,'ExternalModule::ExternalModule(ExternalModule &amp;&amp;)=delete']]],
   ['externalmodule_2ecpp_235',['ExternalModule.cpp',['../d1/df7/_external_module_8cpp.html',1,'']]],
   ['externalmodule_2eh_236',['ExternalModule.h',['../d4/d14/_external_module_8h.html',1,'']]],
-  ['externalmodulequeue_237',['ExternalModuleQueue',['../d9/df2/group___domain.html#ga6c883a3b03c0ef927527857ab0d0056d',1,'Domain.h']]]
+  ['externalmodulequeue_237',['ExternalModuleQueue',['../d9/df2/group___domain.html#ga6c883a3b03c0ef927527857ab0d0056d',1,'Domain.h']]],
+  ['extract_5farchive_238',['extract_archive',['../d3/dc0/namespaceupdater.html#a3ffce37a7d2c5337f42ca7008203fa64',1,'updater']]],
+  ['extract_5ftar_5fgz_239',['extract_tar_gz',['../d3/dc0/namespaceupdater.html#a7720bc9b895f0ed9046b88e683385303',1,'updater']]],
+  ['extract_5fzip_240',['extract_zip',['../d3/dc0/namespaceupdater.html#a28b8905fc324961f7204b4153b387d4e',1,'updater']]]
 ];

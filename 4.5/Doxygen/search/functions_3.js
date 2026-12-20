@@ -56,9 +56,10 @@ var searchData=
   ['domain_53',['Domain',['../d4/df4/class_domain.html#ac657441d7c9de9ee7df794ba484a12d9',1,'Domain::Domain(unsigned=0)'],['../d4/df4/class_domain.html#a4153534ef354db677c7de7ef31f5ef59',1,'Domain::Domain(const Domain &amp;)=delete'],['../d4/df4/class_domain.html#a238ab6cce957657259b15b64956460b1',1,'Domain::Domain(Domain &amp;&amp;)=delete']]],
   ['domainbase_54',['DomainBase',['../d4/d83/class_domain_base.html#a8e539ba6b62ebccd056d6b7e3e4e71fa',1,'DomainBase']]],
   ['double_5fcontraction_55',['double_contraction',['../d5/d62/namespacesuanpan_1_1tensor_1_1strain.html#ad2211a153c83e747e287186fee67b661',1,'suanpan::tensor::strain::double_contraction(const vec &amp;)'],['../d5/d62/namespacesuanpan_1_1tensor_1_1strain.html#a1bea7c496f420151232f980cf67314a7',1,'suanpan::tensor::strain::double_contraction(const vec &amp;, const vec &amp;)'],['../d5/d62/namespacesuanpan_1_1tensor_1_1strain.html#a768c04405ec7f825e7288e8f6257fad6',1,'suanpan::tensor::strain::double_contraction(vec &amp;&amp;, vec &amp;&amp;)'],['../d6/d6b/namespacesuanpan_1_1tensor_1_1stress.html#a5a7f73a96da77fb2e75900a8a94c1073',1,'suanpan::tensor::stress::double_contraction(const vec &amp;)'],['../d6/d6b/namespacesuanpan_1_1tensor_1_1stress.html#a426e6e2241ca9138b5241acf88761bac',1,'suanpan::tensor::stress::double_contraction(const vec &amp;, const vec &amp;)'],['../d6/d6b/namespacesuanpan_1_1tensor_1_1stress.html#a49b1ee1b60c21febe9de36a738a1ccbc',1,'suanpan::tensor::stress::double_contraction(vec &amp;&amp;, vec &amp;&amp;)']]],
-  ['dspike_5fgbtrf_5f_56',['dspike_gbtrf_',['../de/d8b/group___meta_mat.html#ga22909f0b3bfb78606725c1e671528f73',1,'BandMatSpike.hpp']]],
-  ['dspike_5fgbtrs_5f_57',['dspike_gbtrs_',['../de/d8b/group___meta_mat.html#ga5a83473564cadf13f720a1816b94120f',1,'BandMatSpike.hpp']]],
-  ['duncanselig_58',['DuncanSelig',['../de/d0b/class_duncan_selig.html#a1f899d0fcbc21474d5056489ceeef655',1,'DuncanSelig']]],
-  ['dynamic_59',['Dynamic',['../db/d7f/class_dynamic.html#accac2227c938670a0cd30f7069c53b32',1,'Dynamic']]],
-  ['dynamic_5fupdate_60',['dynamic_update',['../d7/d98/_elastic_external_8cpp.html#a6c9f0b0e059b061fd7b79a04873004c7',1,'ElasticExternal.cpp']]]
+  ['download_5ffile_56',['download_file',['../d3/dc0/namespaceupdater.html#a5865aa6ae0025a6e712aeed6b624e496',1,'updater']]],
+  ['dspike_5fgbtrf_5f_57',['dspike_gbtrf_',['../de/d8b/group___meta_mat.html#ga22909f0b3bfb78606725c1e671528f73',1,'BandMatSpike.hpp']]],
+  ['dspike_5fgbtrs_5f_58',['dspike_gbtrs_',['../de/d8b/group___meta_mat.html#ga5a83473564cadf13f720a1816b94120f',1,'BandMatSpike.hpp']]],
+  ['duncanselig_59',['DuncanSelig',['../de/d0b/class_duncan_selig.html#a1f899d0fcbc21474d5056489ceeef655',1,'DuncanSelig']]],
+  ['dynamic_60',['Dynamic',['../db/d7f/class_dynamic.html#accac2227c938670a0cd30f7069c53b32',1,'Dynamic']]],
+  ['dynamic_5fupdate_61',['dynamic_update',['../d7/d98/_elastic_external_8cpp.html#a6c9f0b0e059b061fd7b79a04873004c7',1,'ElasticExternal.cpp']]]
 ];
