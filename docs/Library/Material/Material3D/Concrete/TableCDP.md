@@ -72,7 +72,7 @@ However, mapping $$\kappa_\aleph$$ to the corresponding plastic strain is not st
 In `TableCDP`, we adopt the ABAQUS framework: all tables are formulated as functions of plastic strain $$\varepsilon_p$$.
 Because the table definitions for tension and compression are functionally identical, the following single example applies to both regimes.
 
-<iframe src="https://www.desmos.com/calculator/fwvthokom8?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
+{% embed url="https://www.desmos.com/calculator/fwvthokom8?embed" %}
 
 The green curve represents the actual stress backbone, yielding several key properties:
 

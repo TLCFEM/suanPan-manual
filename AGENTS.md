@@ -18,7 +18,7 @@
 - `zensical.toml` mirrors `mkdocs.yml` for features supported by Zensical; `zensical build` uses it automatically.
 - `zensical build` builds `site/`, copies `.ipynb` files without executing them, and requires no `suanpan` binary.
 - Zensical uses the modern variant with a custom light/dark palette defined in `docs/zensical.css`.
-- `plugins/overwrite/post_build.py` applies the `overwrite_math` rewrites to Zensical output because Zensical does not run MkDocs plugins.
+- `plugins/overwrite/post_build.py` applies the `overwrite_math` rewrites and GitBook embed conversion to Zensical output because Zensical does not run MkDocs plugins.
 - `mkdocs-jupyter` executes non-ignored `.ipynb` pages during an MkDocs build, so `suanpan` must be on `PATH`.
 - `plugins/scripts/optimize_svg.py` optimizes built SVGs in place by batching them across parallel `svgo` processes, skipping `inherit_graph.*` names; CI and Read the Docs call it instead of invoking `svgo` directly.
 - The publish job copies the helper to `$RUNNER_TEMP` before checking out `gh-pages`, which does not contain `plugins/`.

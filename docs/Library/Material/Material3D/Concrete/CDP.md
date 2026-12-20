@@ -26,7 +26,7 @@ Apart from the listed references, readers can also refer to the corresponding se
 
 The following shows the backbone of effective stress and the corresponding damage variable as functions of $$\kappa$$.
 
-<iframe src="https://www.desmos.com/calculator/5qxxcya0jt?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
+{% embed url="https://www.desmos.com/calculator/5qxxcya0jt?embed" %}
 
 ## Background
 

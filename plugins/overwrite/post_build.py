@@ -17,7 +17,8 @@
 
 Zensical does not run MkDocs plugins, so the rewrites performed by
 ``plugins/overwrite/overwrite.py`` are applied to the generated HTML after
-``zensical build`` instead. Usage::
+``zensical build`` instead. This includes converting GitBook embed tags into
+iframes. Usage::
 
     python plugins/overwrite/post_build.py [site_dir]
 """
@@ -27,6 +28,11 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+
+try:
+    from .embed import replace_embeds
+except ImportError:
+    from embed import replace_embeds
 
 # Each pattern maps to its literal replacement. A callable is used so that
 # backslashes in the replacement are never interpreted as regex escapes.
@@ -50,7 +56,8 @@ def rewrite(html: str) -> tuple[str, int]:
     for pattern, replacement in REWRITES:
         html, count = pattern.subn(lambda _, text=replacement: text, html)
         total += count
-    return html, total
+    html, count = replace_embeds(html)
+    return html, total + count
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -69,7 +76,7 @@ def main(argv: list[str] | None = None) -> int:
             changed_files += 1
             total += count
 
-    print(f"Overwrite math: {total} replacements in {changed_files} files.")
+    print(f"Overwrite: {total} replacements in {changed_files} files.")
     return 0
 
 

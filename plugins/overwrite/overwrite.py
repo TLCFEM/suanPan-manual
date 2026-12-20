@@ -17,6 +17,8 @@ import re
 
 from mkdocs.plugins import BasePlugin
 
+from .embed import replace_embeds
+
 
 class OverwriteMath(BasePlugin):
     def on_post_page(self, output, /, *, page, config):
@@ -32,4 +34,5 @@ class OverwriteMath(BasePlugin):
             output,
         )
         output = re.sub(r"\\\)</span>\$", r"\\)</span>", output)
+        output, _ = replace_embeds(output)
         return output

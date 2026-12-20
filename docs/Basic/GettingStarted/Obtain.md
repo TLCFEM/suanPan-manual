@@ -129,7 +129,7 @@ suanPan
 
 The full walkthrough is shown in the video below.
 
-<iframe width="315" height="560" src="https://www.youtube.com/embed/LX_QzORQdF0" title="suanPan on Android" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{% embed url="https://www.youtube.com/shorts/LX_QzORQdF0" %}
 
 ## Execute Program
 

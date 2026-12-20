@@ -44,7 +44,7 @@ Furthermore, $$q_1$$, $$q_2$$ and $$q_3=q_1^2$$ are model constants, $$f(\vareps
 
 The following is a visualization of the yield surface in the $$p-q$$ plane.
 
-<iframe src="https://www.desmos.com/calculator/e3b2fbea70?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
+{% embed url="https://www.desmos.com/calculator/e3b2fbea70?embed" %}
 
 ## Evolution of Equivalent Plastic Strain
 

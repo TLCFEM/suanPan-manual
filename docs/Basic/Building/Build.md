@@ -65,7 +65,7 @@ python -m pip install -e .
 ```
 
 Note that `doxygen` and `git` are required to be available.
-This also installs a custom MkDocs plugin to overwrite inline math expressions.
+This also installs a custom MkDocs plugin to overwrite inline math expressions and convert GitBook embed tags into iframes.
 Zensical does not run MkDocs plugins, so after `zensical build` the same corrections can be applied with `python plugins/overwrite/post_build.py site`.
 
 #### Build and Run

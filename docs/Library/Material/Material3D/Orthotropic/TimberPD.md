@@ -79,7 +79,7 @@ View and edit parameters to see how they affect the damage evolution.
     The damage evolution is local and has no intrinsic length scale.
     Softening results can therefore depend on mesh refinement.
 
-<iframe src="https://www.desmos.com/calculator/8v6hsu3iga?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
+{% embed url="https://www.desmos.com/calculator/8v6hsu3iga?embed" %}
 
 ## Recording
 

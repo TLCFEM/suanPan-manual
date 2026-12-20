@@ -64,7 +64,7 @@ where $$s$$ is the deviatoric stress, $$p$$ is the hydrostatic stress, $$\alpha$
 
 The following is a visualization of the yield surface in the $$p-q$$ plane.
 
-<iframe src="https://www.desmos.com/calculator/2ed6067910?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
+{% embed url="https://www.desmos.com/calculator/2ed6067910?embed" %}
 
 ### Flow Rule
 

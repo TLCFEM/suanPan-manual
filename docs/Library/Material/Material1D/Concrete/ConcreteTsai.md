@@ -10,7 +10,7 @@ The `ConcreteTsai` model is a simple concrete model using Tsai's equation.
 
 The backbone is governed by a normalized function which is controlled by two parameters $$m$$ and $$n$$.
 
-<iframe src="https://www.desmos.com/calculator/l5lebk1toq?embed" width="800" height="400" style="border: 1px solid #ccc" frameborder=0></iframe>
+{% embed url="https://www.desmos.com/calculator/l5lebk1toq?embed" %}
 
 ## Syntax
 
