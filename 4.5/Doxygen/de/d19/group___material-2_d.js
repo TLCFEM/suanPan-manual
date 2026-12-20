@@ -8,7 +8,6 @@ var group___material_2_d =
       [ "initialize", "d0/d1d/class_concrete21.html#ad5754736e1cf7c3a78e1897cc9923cb9", null ],
       [ "print", "d0/d1d/class_concrete21.html#a84512804e15ac7c133e8912ec6dda004", null ],
       [ "reset_status", "d0/d1d/class_concrete21.html#a8fc8e1d60e03ac8b0d4bf056238f9179", null ],
-      [ "unique_copy", "d0/d1d/class_concrete21.html#a479a6b624e13c6f62e1d198da9ddb6eb", null ],
       [ "update_trial_status", "d0/d1d/class_concrete21.html#a212e30cac7b55543e62cd811c1b019a4", null ]
     ] ],
     [ "Concrete22", "d6/d6e/class_concrete22.html", [
@@ -19,7 +18,6 @@ var group___material_2_d =
       [ "initialize", "d6/d6e/class_concrete22.html#a40c6dec55a2abe14d5238e642add0329", null ],
       [ "print", "d6/d6e/class_concrete22.html#abbcc87124bf1d2341c1e6f299f875628", null ],
       [ "reset_status", "d6/d6e/class_concrete22.html#aa987a3fee4680d1e4558cf56798c290d", null ],
-      [ "unique_copy", "d6/d6e/class_concrete22.html#a1cb989a0af3f285260f99a7bf00a5a3f", null ],
       [ "update_trial_status", "d6/d6e/class_concrete22.html#af99d86fc16a5dc06c2ad2c702e6160de", null ]
     ] ],
     [ "DuncanSelig", "de/d0b/class_duncan_selig.html", [
@@ -29,7 +27,6 @@ var group___material_2_d =
       [ "initialize", "de/d0b/class_duncan_selig.html#ac680a5db7794ffea52039fc00641dc96", null ],
       [ "print", "de/d0b/class_duncan_selig.html#a8779738f83901980bd612241878ad5fc", null ],
       [ "reset_status", "de/d0b/class_duncan_selig.html#ae638d42f04687bff08e41e0390fff5f6", null ],
-      [ "unique_copy", "de/d0b/class_duncan_selig.html#ab145a47077295e096eb965391497c085", null ],
       [ "update_trial_status", "de/d0b/class_duncan_selig.html#a5f1619b1331cbb7af1a04c28a2a0b36b", null ]
     ] ],
     [ "AxisymmetricElastic", "dc/d1a/class_axisymmetric_elastic.html", [
@@ -41,7 +38,6 @@ var group___material_2_d =
       [ "print", "dc/d1a/class_axisymmetric_elastic.html#ac1acf46ad2b3568d30dc5f780497b105", null ],
       [ "record", "dc/d1a/class_axisymmetric_elastic.html#a34ab194a7e99f33f4c539a6c0225bd99", null ],
       [ "reset_status", "dc/d1a/class_axisymmetric_elastic.html#afd847167d54bc016a76cc1c47825a748", null ],
-      [ "unique_copy", "dc/d1a/class_axisymmetric_elastic.html#a81c1ba9ca8215043277db510007e9789", null ],
       [ "update_trial_status", "dc/d1a/class_axisymmetric_elastic.html#a2c6b038774c0bd9de44b239c3828ca78", null ]
     ] ],
     [ "Elastic2D", "d3/d70/class_elastic2_d.html", [
@@ -53,10 +49,10 @@ var group___material_2_d =
       [ "print", "d3/d70/class_elastic2_d.html#a85b622b21409c1efc732f699424914d9", null ],
       [ "record", "d3/d70/class_elastic2_d.html#a8f20926ed3e9b27e63ae7c1e2b672cd3", null ],
       [ "reset_status", "d3/d70/class_elastic2_d.html#a3aa1980789d98cbf762f8342167e4a4e", null ],
-      [ "unique_copy", "d3/d70/class_elastic2_d.html#a316e7c924cea11c3e5cd0dd843794793", null ],
       [ "update_trial_status", "d3/d70/class_elastic2_d.html#a700d1dcd3483f042699c6f69d7da4fe2", null ]
     ] ],
     [ "Material2D", "d1/d0a/class_material2_d.html", [
+      [ "Clone", "d1/d0a/class_material2_d.html#a9921fdbab4b1a97218a77dce2b5663df", null ],
       [ "Material2D", "d1/d0a/class_material2_d.html#aaadbc7cf059eb71d4da53ef096c857fa", null ],
       [ "record", "d1/d0a/class_material2_d.html#ac6cdd1bb5968cc1062e9a3a00e5aae67", null ]
     ] ],
@@ -69,7 +65,6 @@ var group___material_2_d =
       [ "print", "db/d80/class_axisymmetric.html#a217a925cc980fe7bb1978a716ce1bcc3", null ],
       [ "record", "db/d80/class_axisymmetric.html#a18f341080f05ed4b8d8aa4d0f06ee233", null ],
       [ "reset_status", "db/d80/class_axisymmetric.html#a14aa12eeaf32c7478d63bf2850576c7d", null ],
-      [ "unique_copy", "db/d80/class_axisymmetric.html#a39d426a9a76f0a32a7d98eacd10aa159", null ],
       [ "update_trial_status", "db/d80/class_axisymmetric.html#a1aa88c9e6dabbbaca059c99427059112", null ]
     ] ],
     [ "Laminated", "df/d55/class_laminated.html", [
@@ -80,7 +75,6 @@ var group___material_2_d =
       [ "print", "df/d55/class_laminated.html#aac01f74ed021f89f6fa34653464d0765", null ],
       [ "record", "df/d55/class_laminated.html#a7968355f4075bf2b194a1f7ec5d22112", null ],
       [ "reset_status", "df/d55/class_laminated.html#ae0a942c31c6de97ba6d9a65cb83b9872", null ],
-      [ "unique_copy", "df/d55/class_laminated.html#a4acb17e6ac076d27cd95b15dce39cf0a", null ],
       [ "update_trial_status", "df/d55/class_laminated.html#ae4758ddca07788b0e2ffe0a2292e4910", null ]
     ] ],
     [ "PlaneStrain", "d3/d16/class_plane_strain.html", [
@@ -92,13 +86,11 @@ var group___material_2_d =
       [ "print", "d3/d16/class_plane_strain.html#a9f0dc5dadfbb78521bd92a84a079221c", null ],
       [ "record", "d3/d16/class_plane_strain.html#a8e92ed50f8d456cf646bcc86ea5607e3", null ],
       [ "reset_status", "d3/d16/class_plane_strain.html#a3dfdbc485de42765edb5b32d766b2bf7", null ],
-      [ "unique_copy", "d3/d16/class_plane_strain.html#abf060b15837a12ef96d03f540b05315c", null ],
       [ "update_trial_status", "d3/d16/class_plane_strain.html#a1dd49c6b1049998ae072d78a04e98f90", null ]
     ] ],
     [ "PlaneStress", "d4/dac/class_plane_stress.html", [
       [ "PlaneStress", "d4/dac/class_plane_stress.html#ab730091124132c86a422e24f15e35acf", null ],
-      [ "print", "d4/dac/class_plane_stress.html#aeaa8dd690adebfbc9263150a6a5aac88", null ],
-      [ "unique_copy", "d4/dac/class_plane_stress.html#a111e618340e650e2c54a02f2d6b5ec15", null ]
+      [ "print", "d4/dac/class_plane_stress.html#aeaa8dd690adebfbc9263150a6a5aac88", null ]
     ] ],
     [ "Rebar2D", "da/dba/class_rebar2_d.html", [
       [ "Rebar2D", "da/dba/class_rebar2_d.html#a90da3389843f1622b0640313b3ece5a1", null ],
@@ -108,7 +100,6 @@ var group___material_2_d =
       [ "print", "da/dba/class_rebar2_d.html#a1de0f0f9733d8c19d21acc7ad9c3cca3", null ],
       [ "record", "da/dba/class_rebar2_d.html#a1c0c9206ebe58c810d1c856e4fa8e6bf", null ],
       [ "reset_status", "da/dba/class_rebar2_d.html#a728bddaeef305bccced9a3e59ec1e638", null ],
-      [ "unique_copy", "da/dba/class_rebar2_d.html#ab738b5f2a379acf2dd86ffdc3c5a5cd7", null ],
       [ "update_trial_status", "da/dba/class_rebar2_d.html#a8fd075016149e9be8abf87de40887646", null ]
     ] ],
     [ "Rotation2D", "df/dee/class_rotation2_d.html", [
@@ -120,7 +111,6 @@ var group___material_2_d =
       [ "print", "df/dee/class_rotation2_d.html#a1f0bc6d4d3ecdaa6be5f4c1ce6a57aad", null ],
       [ "record", "df/dee/class_rotation2_d.html#add42b80133cd4395e4e87572d02110d4", null ],
       [ "reset_status", "df/dee/class_rotation2_d.html#a0c45ed3817ff179c8a12642f9bf89e1d", null ],
-      [ "unique_copy", "df/dee/class_rotation2_d.html#acefc31d53b5f7e8fe5e05e6cb5950c15", null ],
       [ "update_trial_status", "df/dee/class_rotation2_d.html#acfca91a029f078f11819ae71c079ed73", null ]
     ] ]
 ];

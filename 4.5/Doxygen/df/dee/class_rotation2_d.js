@@ -8,6 +8,5 @@ var class_rotation2_d =
     [ "print", "df/dee/class_rotation2_d.html#a1f0bc6d4d3ecdaa6be5f4c1ce6a57aad", null ],
     [ "record", "df/dee/class_rotation2_d.html#add42b80133cd4395e4e87572d02110d4", null ],
     [ "reset_status", "df/dee/class_rotation2_d.html#a0c45ed3817ff179c8a12642f9bf89e1d", null ],
-    [ "unique_copy", "df/dee/class_rotation2_d.html#acefc31d53b5f7e8fe5e05e6cb5950c15", null ],
     [ "update_trial_status", "df/dee/class_rotation2_d.html#acfca91a029f078f11819ae71c079ed73", null ]
 ];

@@ -39,7 +39,7 @@ var searchData=
   ['optimize_36',['optimize',['../d2/db1/classsuanpan_1_1math_1_1_l_b_f_g_s.html#a51e1d5d90f2ace0c08492c880a7db329',1,'suanpan::math::LBFGS']]],
   ['option_37',['option',['../d5/d59/struct_solver_setting.html#a5fcf293adc0cfedc444b170dd440de0e',1,'SolverSetting']]],
   ['order_38',['order',['../dd/dd9/class_b_spline.html#ad14c94e5eee9351a080f3525307c21b3',1,'BSpline']]],
-  ['orientation_39',['Orientation',['../d2/dcd/class_orientation.html',1,'Orientation'],['../d2/dcd/class_orientation.html#acdea9b091a8d2a62a54935fd231598e7',1,'Orientation::Orientation()'],['../d6/d93/class_b2_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'B2DL::Orientation()'],['../d7/da8/class_b3_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'B3DL::Orientation()'],['../d9/d8e/class_t2_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'T2DL::Orientation()'],['../d9/dc2/class_t3_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'T3DL::Orientation()']]],
+  ['orientation_39',['Orientation',['../d2/dcd/class_orientation.html',1,'Orientation'],['../d2/dcd/class_orientation.html#acdea9b091a8d2a62a54935fd231598e7',1,'Orientation::Orientation()']]],
   ['orientation_2ecpp_40',['Orientation.cpp',['../d3/df3/_orientation_8cpp.html',1,'']]],
   ['orientation_2eh_41',['Orientation.h',['../dc/db8/_orientation_8h.html',1,'']]],
   ['orientationqueue_42',['OrientationQueue',['../d9/df2/group___domain.html#ga1932e5de91b089ae28a4dede0d596d5d',1,'DomainBase.h']]],

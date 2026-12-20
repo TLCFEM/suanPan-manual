@@ -8,6 +8,5 @@ var class_plane_strain =
     [ "print", "d3/d16/class_plane_strain.html#a9f0dc5dadfbb78521bd92a84a079221c", null ],
     [ "record", "d3/d16/class_plane_strain.html#a8e92ed50f8d456cf646bcc86ea5607e3", null ],
     [ "reset_status", "d3/d16/class_plane_strain.html#a3dfdbc485de42765edb5b32d766b2bf7", null ],
-    [ "unique_copy", "d3/d16/class_plane_strain.html#abf060b15837a12ef96d03f540b05315c", null ],
     [ "update_trial_status", "d3/d16/class_plane_strain.html#a1dd49c6b1049998ae072d78a04e98f90", null ]
 ];

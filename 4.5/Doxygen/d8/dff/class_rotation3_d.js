@@ -8,6 +8,5 @@ var class_rotation3_d =
     [ "initialize", "d8/dff/class_rotation3_d.html#abde6ad818c194a4f169ec0f84773d6c2", null ],
     [ "record", "d8/dff/class_rotation3_d.html#a227ce330a8f8c0acef929d1b738018c8", null ],
     [ "reset_status", "d8/dff/class_rotation3_d.html#a3bc5e70566f9266917a0fe2b69a818d6", null ],
-    [ "unique_copy", "d8/dff/class_rotation3_d.html#a16c6d65433236572b6127a00b772f491", null ],
     [ "update_trial_status", "d8/dff/class_rotation3_d.html#a2299cb720a4b2dba972d6f402f5666eb", null ]
 ];

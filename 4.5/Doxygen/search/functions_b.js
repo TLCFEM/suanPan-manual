@@ -21,7 +21,7 @@ var searchData=
   ['locate_5fcpp_5fmodule_18',['locate_cpp_module',['../d7/d04/class_external_module.html#a2c73aba18f2907547d16cd6e8b76de80',1,'ExternalModule']]],
   ['lode_19',['lode',['../d6/d6b/namespacesuanpan_1_1tensor_1_1stress.html#a7785edf6583049132909643970ecdb18',1,'suanpan::tensor::stress::lode()'],['../d5/d62/namespacesuanpan_1_1tensor_1_1strain.html#ab98f170666e248dc4f60db79c33de083',1,'suanpan::tensor::strain::lode()']]],
   ['lode_5fder_20',['lode_der',['../d6/d6b/namespacesuanpan_1_1tensor_1_1stress.html#a5ba930ce135115b829f456bd2e9fb693',1,'suanpan::tensor::stress']]],
-  ['logicconverger_21',['LogicConverger',['../de/d65/class_logic_converger.html#a612c4e4df2e958a0e0bafb9fa46951ce',1,'LogicConverger::LogicConverger()'],['../d0/d8b/class_logic_converger_a_n_d.html#a612c4e4df2e958a0e0bafb9fa46951ce',1,'LogicConvergerAND::LogicConverger()'],['../d6/d59/class_logic_converger_o_r.html#a612c4e4df2e958a0e0bafb9fa46951ce',1,'LogicConvergerOR::LogicConverger()'],['../d0/d94/class_logic_converger_x_o_r.html#a612c4e4df2e958a0e0bafb9fa46951ce',1,'LogicConvergerXOR::LogicConverger()']]],
-  ['logiccriterion_22',['LogicCriterion',['../d4/ddd/class_logic_criterion.html#ad1e69f233fe9a47662a1bf3655c7406e',1,'LogicCriterion::LogicCriterion()'],['../db/d20/class_logic_criterion_all.html#ad1e69f233fe9a47662a1bf3655c7406e',1,'LogicCriterionAll::LogicCriterion()'],['../d3/d3e/class_logic_criterion_any.html#ad1e69f233fe9a47662a1bf3655c7406e',1,'LogicCriterionAny::LogicCriterion()']]],
+  ['logicconverger_21',['LogicConverger',['../de/d65/class_logic_converger.html#a612c4e4df2e958a0e0bafb9fa46951ce',1,'LogicConverger']]],
+  ['logiccriterion_22',['LogicCriterion',['../d4/ddd/class_logic_criterion.html#ad1e69f233fe9a47662a1bf3655c7406e',1,'LogicCriterion']]],
   ['lower_23',['lower',['../de/d8b/group___meta_mat.html#ga5f3a67dae3b8aecf3454719fd02ab340',1,'triplet_form']]]
 ];

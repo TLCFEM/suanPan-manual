@@ -7,6 +7,5 @@ var class_rebar2_d =
     [ "print", "da/dba/class_rebar2_d.html#a1de0f0f9733d8c19d21acc7ad9c3cca3", null ],
     [ "record", "da/dba/class_rebar2_d.html#a1c0c9206ebe58c810d1c856e4fa8e6bf", null ],
     [ "reset_status", "da/dba/class_rebar2_d.html#a728bddaeef305bccced9a3e59ec1e638", null ],
-    [ "unique_copy", "da/dba/class_rebar2_d.html#ab738b5f2a379acf2dd86ffdc3c5a5cd7", null ],
     [ "update_trial_status", "da/dba/class_rebar2_d.html#a8fd075016149e9be8abf87de40887646", null ]
 ];

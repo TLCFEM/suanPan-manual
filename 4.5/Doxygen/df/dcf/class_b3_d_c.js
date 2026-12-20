@@ -1,5 +1,6 @@
 var class_b3_d_c =
 [
+    [ "Clone", "df/dcf/class_b3_d_c.html#ad6f63ac8b43d87d92de869f95c310989", null ],
     [ "clear_status", "df/dcf/class_b3_d_c.html#a8652c2e3e0afef513b9c9220e3351f08", null ],
     [ "commit_status", "df/dcf/class_b3_d_c.html#ab87a131e016bccdf4e74af5e7b1ff0a6", null ],
     [ "compute_a", "df/dcf/class_b3_d_c.html#a70269be75db0c72d6d26bf9427214cf5", null ],
@@ -19,7 +20,6 @@ var class_b3_d_c =
     [ "to_global_stiffness_mat", "df/dcf/class_b3_d_c.html#ae971017172b028be7ac9e4ebfae92a86", null ],
     [ "to_global_vec", "df/dcf/class_b3_d_c.html#afd57ddf870c74b9572fd8b16370f58c7", null ],
     [ "to_local_vec", "df/dcf/class_b3_d_c.html#ae6cf415aaa74076fb41f5e70e0d9e319", null ],
-    [ "unique_copy", "df/dcf/class_b3_d_c.html#a810779f19c834414ea474e2cc5eca145", null ],
     [ "update_direct_cosine", "df/dcf/class_b3_d_c.html#a3fca039a18c08b905762bc999c73442f", null ],
     [ "update_e", "df/dcf/class_b3_d_c.html#a1f3f1d6809d120c7f7f521c38b0431c1", null ],
     [ "update_theta", "df/dcf/class_b3_d_c.html#a34e47e6f23778aace46c8c8dc9a57f36", null ],

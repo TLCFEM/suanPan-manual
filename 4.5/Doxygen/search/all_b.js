@@ -31,7 +31,7 @@ var searchData=
   ['highlight_28',['highlight',['../d6/d9c/namespacesuanpan.html#afb757168e3d2e95bfc9c8397adf4a921',1,'suanpan']]],
   ['hill_5fprojection_29',['hill_projection',['../da/dfd/namespacesuanpan_1_1transform.html#a579ac60469e031e2ab9b5af8ba77a19b',1,'suanpan::transform']]],
   ['hist_30',['HIST',['../d2/d70/group___recorder.html#gga4e0517338e6c4a31a2addafc06d4f3a3a883f629b9ddb1c7038c82064f3aefd82',1,'OutputType.h']]],
-  ['historycriterion_31',['HistoryCriterion',['../d8/d78/class_history_criterion.html',1,'HistoryCriterion'],['../d8/d78/class_history_criterion.html#aacb72d922beb5e4d9af61ca77e048988',1,'HistoryCriterion::HistoryCriterion()'],['../dc/d95/class_max_history.html#aacb72d922beb5e4d9af61ca77e048988',1,'MaxHistory::HistoryCriterion()'],['../db/d48/class_min_history.html#aacb72d922beb5e4d9af61ca77e048988',1,'MinHistory::HistoryCriterion()']]],
+  ['historycriterion_31',['HistoryCriterion',['../d8/d78/class_history_criterion.html',1,'HistoryCriterion'],['../d8/d78/class_history_criterion.html#aacb72d922beb5e4d9af61ca77e048988',1,'HistoryCriterion::HistoryCriterion()']]],
   ['hoffman_32',['Hoffman',['../d1/d6e/class_nonlinear_orthotropic.html#a65e402431b52b3095926cd806cb17cd7a94f1a3d7eb280338964fadb4f7a8c49d',1,'NonlinearOrthotropic']]],
   ['hoffman_5fprojection_33',['hoffman_projection',['../da/dfd/namespacesuanpan_1_1transform.html#a7b0974f0eba74ca0cb1102f57c9dcb3c',1,'suanpan::transform']]],
   ['homogeneous_34',['Homogeneous',['../d8/dba/class_homogeneous.html',1,'Homogeneous'],['../d8/dba/class_homogeneous.html#a154a52902bf2296e1fe0422813a0b943',1,'Homogeneous::Homogeneous()']]],

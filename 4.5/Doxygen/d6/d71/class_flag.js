@@ -7,6 +7,5 @@ var class_flag =
     [ "initialize", "d6/d71/class_flag.html#a5169ba60317a9bd19c367715ff593838", null ],
     [ "print", "d6/d71/class_flag.html#a77e2bf263e27491f3178ac0e81424b93", null ],
     [ "reset_status", "d6/d71/class_flag.html#a6362588e4da5c9f150dbf3022933dd96", null ],
-    [ "unique_copy", "d6/d71/class_flag.html#a644fece1ce4f253792430c127c553476", null ],
     [ "update_trial_status", "d6/d71/class_flag.html#a4a4556cfe0e27a82605e0aea31d93d95", null ]
 ];

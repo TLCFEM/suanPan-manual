@@ -1,6 +1,7 @@
 var class_section3_d =
 [
     [ "IntegrationPoint", "d7/d8f/struct_section3_d_1_1_integration_point.html", "d7/d8f/struct_section3_d_1_1_integration_point" ],
+    [ "Clone", "df/df3/class_section3_d.html#a3544b9ac5b4e877bf2cc374fb2fdc128", null ],
     [ "Section3D", "df/df3/class_section3_d.html#ac84845cdffbd8dfcb8544a71b5c847f9", null ],
     [ "clear_status", "df/df3/class_section3_d.html#ad4d8afd74a3b976130a43e2f3d6487d6", null ],
     [ "commit_status", "df/df3/class_section3_d.html#aebe148fac1bc88cfec292c70d802c9a9", null ],

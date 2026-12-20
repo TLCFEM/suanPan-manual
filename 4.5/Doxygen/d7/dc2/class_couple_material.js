@@ -1,5 +1,7 @@
 var class_couple_material =
 [
+    [ "Cloneable", "db/d09/class_couple_material_1_1_cloneable.html", "db/d09/class_couple_material_1_1_cloneable" ],
+    [ "Clone", "d7/dc2/class_couple_material.html#aaf3f7bdfbcd0f4cbaee384f3fce45ed1", null ],
     [ "CoupleMaterial", "d7/dc2/class_couple_material.html#a8a848a8567a33d812d936aaba90fe21f", null ],
     [ "~CoupleMaterial", "d7/dc2/class_couple_material.html#a46e83d33c91173d168032b73abcd8e04", null ],
     [ "clear_status", "d7/dc2/class_couple_material.html#a658fb3d7b6138afaa54ddf0f75630b71", null ],

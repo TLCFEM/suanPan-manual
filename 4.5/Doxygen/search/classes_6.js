@@ -23,9 +23,10 @@ var searchData=
   ['grouppenaltybc_20',['GroupPenaltyBC',['../d1/d4a/class_group_penalty_b_c.html',1,'']]],
   ['groupreferenceforce_21',['GroupReferenceForce',['../dc/d51/class_group_reference_force.html',1,'']]],
   ['groupsumrecorder_22',['GroupSumRecorder',['../d8/d73/class_group_sum_recorder.html',1,'']]],
-  ['gsse_23',['GSSE',['../d8/d14/class_g_s_s_e.html',1,'']]],
-  ['gssss_24',['GSSSS',['../d8/da3/class_g_s_s_s_s.html',1,'']]],
-  ['gssssoptimal_25',['GSSSSOptimal',['../d7/d02/class_g_s_s_s_s_optimal.html',1,'']]],
-  ['gssssu0_26',['GSSSSU0',['../df/dfe/class_g_s_s_s_s_u0.html',1,'']]],
-  ['gssssv0_27',['GSSSSV0',['../dd/d20/class_g_s_s_s_s_v0.html',1,'']]]
+  ['groupuniformdisplacement_23',['GroupUniformDisplacement',['../dc/d4f/class_group_uniform_displacement.html',1,'']]],
+  ['gsse_24',['GSSE',['../d8/d14/class_g_s_s_e.html',1,'']]],
+  ['gssss_25',['GSSSS',['../d8/da3/class_g_s_s_s_s.html',1,'']]],
+  ['gssssoptimal_26',['GSSSSOptimal',['../d7/d02/class_g_s_s_s_s_optimal.html',1,'']]],
+  ['gssssu0_27',['GSSSSU0',['../df/dfe/class_g_s_s_s_s_u0.html',1,'']]],
+  ['gssssv0_28',['GSSSSV0',['../dd/d20/class_g_s_s_s_s_v0.html',1,'']]]
 ];

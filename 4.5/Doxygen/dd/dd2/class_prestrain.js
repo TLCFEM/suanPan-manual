@@ -7,7 +7,6 @@ var class_prestrain =
     [ "print", "dd/dd2/class_prestrain.html#a9647ef12685038dd61f6fc7cc089889c", null ],
     [ "record", "dd/dd2/class_prestrain.html#a801cb60ab3677fb8239a6b98e9661ba7", null ],
     [ "reset_status", "dd/dd2/class_prestrain.html#a1ff47b4dc35ea275594444924143b795", null ],
-    [ "unique_copy", "dd/dd2/class_prestrain.html#a6f4757e4bf0cfca48c6d6229ba75899b", null ],
     [ "update_trial_status", "dd/dd2/class_prestrain.html#ac3e266d61da3d26a62e50904eddd11d9", null ],
     [ "update_trial_status", "dd/dd2/class_prestrain.html#ad2343144df89eea44cc0fd9cd0845b35", null ]
 ];

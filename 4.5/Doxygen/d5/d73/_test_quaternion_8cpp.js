@@ -8,5 +8,6 @@ var _test_quaternion_8cpp =
     [ "TEST_CASE", "d5/d73/_test_quaternion_8cpp.html#a0b8bb3cf32d01857a007925294d6dfbc", null ],
     [ "TEST_CASE", "d5/d73/_test_quaternion_8cpp.html#a67f94c9580c969307338d815401f3288", null ],
     [ "TEST_CASE", "d5/d73/_test_quaternion_8cpp.html#ae0b1215c0a34f444b5209e91ecf2116b", null ],
-    [ "TEST_CASE", "d5/d73/_test_quaternion_8cpp.html#a7b688975418b1eadb9f1220716b4fb59", null ]
+    [ "TEST_CASE", "d5/d73/_test_quaternion_8cpp.html#a7b688975418b1eadb9f1220716b4fb59", null ],
+    [ "TEST_CASE", "d5/d73/_test_quaternion_8cpp.html#a9e418e33e033ea0892338a253c4888e8", null ]
 ];

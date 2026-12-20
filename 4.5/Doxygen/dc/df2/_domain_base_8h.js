@@ -21,12 +21,13 @@ var _domain_base_8h =
     [ "SolverQueue", "d9/df2/group___domain.html#ga8d60b20201498affc0f3b88f49177c38", null ],
     [ "StepQueue", "d9/df2/group___domain.html#gad726b33d26bfb7ca8d9c2fd744c0257e", null ],
     [ "Statistics", "d9/df2/group___domain.html#gaddb70032c90829f31a41a6157a06efe9", [
+      [ "Preprocessing", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ad397d6750cedf9d79f3600af61a1641e", null ],
       [ "Initialization", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a61bcd96a2c1f8026527cbf2019d6e9a4", null ],
       [ "UpdateStatus", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a588d21810a086ab1ae436ef98380d099", null ],
-      [ "AssembleVector", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a38728cf6efbe2d9df9a6acf65abbcbf8", null ],
-      [ "AssembleMatrix", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9adce99288a618cb030ced432cfde8e906", null ],
-      [ "AssembleEffectiveMatrix", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ae7106c6f42ba3fb55699ed771065128e", null ],
+      [ "Assembly", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ad75c45e11c8aeb13494dba59a388a164", null ],
       [ "ProcessConstraint", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a2c015e40d4fc7fc5e43ff7a3f237da7d", null ],
-      [ "SolveSystem", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a579d66ca6654f2f1b3193317a11d6bac", null ]
+      [ "SolveSystem", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a579d66ca6654f2f1b3193317a11d6bac", null ],
+      [ "Postprocessing", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a894a5ae7e2b49309537f20cf0c198716", null ],
+      [ "Count", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ae93f994f01c537c4e2f7d8528c3eb5e9", null ]
     ] ]
 ];

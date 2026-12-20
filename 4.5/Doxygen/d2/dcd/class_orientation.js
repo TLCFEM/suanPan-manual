@@ -1,5 +1,7 @@
 var class_orientation =
 [
+    [ "Cloneable", "de/d63/class_orientation_1_1_cloneable.html", "de/d63/class_orientation_1_1_cloneable" ],
+    [ "Clone", "d2/dcd/class_orientation.html#a3e0515ea8099d42c5692b55c71876838", null ],
     [ "Type", "d2/dcd/class_orientation.html#afb5ce0d7d32be3a6d7b8eb7d51993bcc", [
       [ "T2D", "d2/dcd/class_orientation.html#afb5ce0d7d32be3a6d7b8eb7d51993bccad7c40bf0799e58abf2ed44c0a43edbf1", null ],
       [ "T3D", "d2/dcd/class_orientation.html#afb5ce0d7d32be3a6d7b8eb7d51993bccadd269d28997844def80248d4d7263f46", null ],

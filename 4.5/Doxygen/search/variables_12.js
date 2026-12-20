@@ -59,7 +59,6 @@ var searchData=
   ['sub_5fsystem_5fsolver_56',['sub_system_solver',['../d1/dc3/class_step.html#a50e131e66dc0fe9e4adda5f9ddeb1230',1,'Step']]],
   ['symbol_5ftable_57',['symbol_table',['../df/d03/class_expression.html#aab4693070bc5009a635a0de1970a34be',1,'Expression']]],
   ['symm_5fmat_58',['symm_mat',['../d1/dc3/class_step.html#aaf9dcb4b7d1c16f7e9083b1555c88edc',1,'Step']]],
-  ['symmpackmat_3c_20t_20_3e_3a_3abin_59',['bin',['../de/d8b/group___meta_mat.html#ga8851bb943fe93ee020189c1820980d7a',1,'SymmPackMat.hpp']]],
-  ['system_5fsetting_60',['system_setting',['../d1/dc3/class_step.html#a9f8c2f6e58b9562283429b0d24594347',1,'Step']]],
-  ['system_5fsolver_61',['system_solver',['../d1/dc3/class_step.html#aa83b217118bcb59c3b7242d7a5851930',1,'Step']]]
+  ['system_5fsetting_59',['system_setting',['../d1/dc3/class_step.html#a9f8c2f6e58b9562283429b0d24594347',1,'Step']]],
+  ['system_5fsolver_60',['system_solver',['../d1/dc3/class_step.html#aa83b217118bcb59c3b7242d7a5851930',1,'Step']]]
 ];

@@ -6,6 +6,5 @@ var class_duncan_selig =
     [ "initialize", "de/d0b/class_duncan_selig.html#ac680a5db7794ffea52039fc00641dc96", null ],
     [ "print", "de/d0b/class_duncan_selig.html#a8779738f83901980bd612241878ad5fc", null ],
     [ "reset_status", "de/d0b/class_duncan_selig.html#ae638d42f04687bff08e41e0390fff5f6", null ],
-    [ "unique_copy", "de/d0b/class_duncan_selig.html#ab145a47077295e096eb965391497c085", null ],
     [ "update_trial_status", "de/d0b/class_duncan_selig.html#a5f1619b1331cbb7af1a04c28a2a0b36b", null ]
 ];

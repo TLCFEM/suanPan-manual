@@ -6,6 +6,5 @@ var class_section_example =
     [ "initialize", "d7/d6f/class_section_example.html#af97c0874ba2598faef1b8f0321eea664", null ],
     [ "print", "d7/d6f/class_section_example.html#a75129a4443663634eeb2c37b02f2663c", null ],
     [ "reset_status", "d7/d6f/class_section_example.html#acefefc8da16e32d090393769f0c2695b", null ],
-    [ "unique_copy", "d7/d6f/class_section_example.html#ae8a7b6ef277a1885912fa31f03ccbd31", null ],
     [ "update_trial_status", "d7/d6f/class_section_example.html#a850defb12a39b7ec67c120ba561cfd3f", null ]
 ];

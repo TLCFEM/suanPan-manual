@@ -104,6 +104,7 @@ $(function(){initNavTree('db/d04/_test_tree_8cpp.html','../../',''); });
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../d1/d62/_catch_header_8h_source.html">CatchHeader.h</a>&quot;</code><br />
 <code>#include &lt;<a class="el" href="../../d9/ddd/quadtree_8hpp_source.html">Toolbox/tree/quadtree.hpp</a>&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;random&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for TestTree.cpp:</div>
@@ -113,11 +114,41 @@ Include dependency graph for TestTree.cpp:</div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a955402f28f3e25bf3436752a5e3cc4a4" id="r_a955402f28f3e25bf3436752a5e3cc4a4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a955402f28f3e25bf3436752a5e3cc4a4">TEST_CASE</a> (&quot;BoundingBox Overlap&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:a2f11794de8683f107d5221212e863a41" id="r_a2f11794de8683f107d5221212e863a41"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f11794de8683f107d5221212e863a41">TEST_CASE</a> (&quot;Quadtree Empty State&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:ab35e10e908a519f647ce23c5bb7a81d2" id="r_ab35e10e908a519f647ce23c5bb7a81d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab35e10e908a519f647ce23c5bb7a81d2">TEST_CASE</a> (&quot;Quadtree Inserts Single Leaf Node&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:a6cd9d58ed50acd996a9046009f84f445" id="r_a6cd9d58ed50acd996a9046009f84f445"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cd9d58ed50acd996a9046009f84f445">TEST_CASE</a> (&quot;Quadtree Splits Into Quadrants&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:a8e527aced591a8f87c6695491d420412" id="r_a8e527aced591a8f87c6695491d420412"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e527aced591a8f87c6695491d420412">TEST_CASE</a> (&quot;Quadtree Queries Touching Leaf Boundaries&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:aba8798a8a166de11539762022d80cf37" id="r_aba8798a8a166de11539762022d80cf37"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba8798a8a166de11539762022d80cf37">TEST_CASE</a> (&quot;Quadtree Handles Coincident Nodes&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:a226961570b2c7bc49d16a75601f4867d" id="r_a226961570b2c7bc49d16a75601f4867d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a226961570b2c7bc49d16a75601f4867d">TEST_CASE</a> (&quot;Quadtree Supports Incremental Insertion&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:ade3b0fff677b41bbbad4c098deb7e4db" id="r_ade3b0fff677b41bbbad4c098deb7e4db"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade3b0fff677b41bbbad4c098deb7e4db">TEST_CASE</a> (&quot;Quadtree Queries Many Deterministic Nodes&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
+<tr class="memitem:a6fdcda15e070724adcaa879865a72542" id="r_a6fdcda15e070724adcaa879865a72542"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fdcda15e070724adcaa879865a72542">TEST_CASE</a> (&quot;Quadtree Default Template Arguments&quot;, &quot;[Utility][Utility.Tree]&quot;)</td></tr>
 <tr class="memitem:aa166cc4fb48f143f17bc07c96370050c" id="r_aa166cc4fb48f143f17bc07c96370050c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa166cc4fb48f143f17bc07c96370050c">TEST_CASE</a> (&quot;Quadtree Benchmark&quot;, &quot;[.benchmark][Utility][Utility.Tree]&quot;)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a955402f28f3e25bf3436752a5e3cc4a4" name="a955402f28f3e25bf3436752a5e3cc4a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a955402f28f3e25bf3436752a5e3cc4a4">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[1/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;BoundingBox Overlap&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa166cc4fb48f143f17bc07c96370050c" name="aa166cc4fb48f143f17bc07c96370050c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa166cc4fb48f143f17bc07c96370050c">&#9670;&#160;</a></span>TEST_CASE()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa166cc4fb48f143f17bc07c96370050c">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[2/10]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -134,11 +165,179 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6fdcda15e070724adcaa879865a72542" name="a6fdcda15e070724adcaa879865a72542"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fdcda15e070724adcaa879865a72542">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[3/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Default Template Arguments&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d04/_test_tree_8cpp_aa166cc4fb48f143f17bc07c96370050c_cgraph.svg" width="442" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d04/_test_tree_8cpp_a6fdcda15e070724adcaa879865a72542_cgraph.svg" width="336" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
+
+</div>
+</div>
+<a id="a2f11794de8683f107d5221212e863a41" name="a2f11794de8683f107d5221212e863a41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f11794de8683f107d5221212e863a41">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[4/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Empty State&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aba8798a8a166de11539762022d80cf37" name="aba8798a8a166de11539762022d80cf37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba8798a8a166de11539762022d80cf37">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[5/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Handles Coincident Nodes&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab35e10e908a519f647ce23c5bb7a81d2" name="ab35e10e908a519f647ce23c5bb7a81d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab35e10e908a519f647ce23c5bb7a81d2">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[6/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Inserts Single Leaf Node&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ade3b0fff677b41bbbad4c098deb7e4db" name="ade3b0fff677b41bbbad4c098deb7e4db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade3b0fff677b41bbbad4c098deb7e4db">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[7/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Queries Many Deterministic Nodes&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8e527aced591a8f87c6695491d420412" name="a8e527aced591a8f87c6695491d420412"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e527aced591a8f87c6695491d420412">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[8/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Queries Touching Leaf Boundaries&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6cd9d58ed50acd996a9046009f84f445" name="a6cd9d58ed50acd996a9046009f84f445"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cd9d58ed50acd996a9046009f84f445">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[9/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Splits Into Quadrants&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a226961570b2c7bc49d16a75601f4867d" name="a226961570b2c7bc49d16a75601f4867d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a226961570b2c7bc49d16a75601f4867d">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[10/10]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Quadtree Supports Incremental Insertion&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Tree]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

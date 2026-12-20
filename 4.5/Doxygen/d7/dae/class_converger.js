@@ -1,5 +1,7 @@
 var class_converger =
 [
+    [ "Cloneable", "da/d92/class_converger_1_1_cloneable.html", "da/d92/class_converger_1_1_cloneable" ],
+    [ "Clone", "d7/dae/class_converger.html#abe8acd8a7d4bf05abd59c21c198ee27c", null ],
     [ "Converger", "d7/dae/class_converger.html#a87c40224a102ee85d24b8d55cc824573", null ],
     [ "get_conv_flag", "d7/dae/class_converger.html#a35bf6429e4f33c8966c34dea7071b165", null ],
     [ "get_domain", "d7/dae/class_converger.html#a6568a115263779e433113094f0cd0c24", null ],

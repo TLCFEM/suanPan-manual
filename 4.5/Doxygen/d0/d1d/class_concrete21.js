@@ -7,6 +7,5 @@ var class_concrete21 =
     [ "initialize", "d0/d1d/class_concrete21.html#ad5754736e1cf7c3a78e1897cc9923cb9", null ],
     [ "print", "d0/d1d/class_concrete21.html#a84512804e15ac7c133e8912ec6dda004", null ],
     [ "reset_status", "d0/d1d/class_concrete21.html#a8fc8e1d60e03ac8b0d4bf056238f9179", null ],
-    [ "unique_copy", "d0/d1d/class_concrete21.html#a479a6b624e13c6f62e1d198da9ddb6eb", null ],
     [ "update_trial_status", "d0/d1d/class_concrete21.html#a212e30cac7b55543e62cd811c1b019a4", null ]
 ];

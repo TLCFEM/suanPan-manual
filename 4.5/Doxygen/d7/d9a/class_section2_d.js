@@ -1,6 +1,7 @@
 var class_section2_d =
 [
     [ "IntegrationPoint", "d8/d4d/struct_section2_d_1_1_integration_point.html", "d8/d4d/struct_section2_d_1_1_integration_point" ],
+    [ "Clone", "d7/d9a/class_section2_d.html#a385b503e264412829186506150aaa798", null ],
     [ "Section2D", "d7/d9a/class_section2_d.html#a90b1660b9260515129e05eeaedb92a24", null ],
     [ "clear_status", "d7/d9a/class_section2_d.html#a902aeda69fa600eece308b0acb9ad134", null ],
     [ "commit_status", "d7/d9a/class_section2_d.html#acd9ebb583ff25ca4bb24c54030a2eabe", null ],

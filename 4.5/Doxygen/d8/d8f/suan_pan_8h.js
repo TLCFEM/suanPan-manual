@@ -21,6 +21,7 @@ var suan_pan_8h =
     [ "suanpan::append_to", "d6/d9c/namespacesuanpan.html#a967adbfa75884eeed69e1805eecefbe6", null ],
     [ "suanpan::atomic_increment", "d6/d9c/namespacesuanpan.html#a08a7b0af5db4e5ac81db27524975c19e", null ],
     [ "suanpan::atomic_load", "d6/d9c/namespacesuanpan.html#a678012d2a75b30de38d7b48b7acbaa2f", null ],
+    [ "suanpan::atomic_store", "d6/d9c/namespacesuanpan.html#ae19117a1114217de9768d5586a84c597", null ],
     [ "barrier", "da/d46/group___utility.html#gadf7af4310553ab5974c9292a34680ce7", null ],
     [ "bcast_from_root", "da/d46/group___utility.html#gae72d88aec94f2872617c10c3a0c144fe", null ],
     [ "suanpan::debug", "d6/d9c/namespacesuanpan.html#a6669c5d0bfd4ac0e93b6620520482ea9", null ],

@@ -1,5 +1,7 @@
 var class_section_shell =
 [
+    [ "Cloneable", "db/d98/class_section_shell_1_1_cloneable.html", "db/d98/class_section_shell_1_1_cloneable" ],
+    [ "Clone", "d6/d85/class_section_shell.html#a3aff1bd833d114d7511f918f1b9cdf36", null ],
     [ "SectionShell", "d6/d85/class_section_shell.html#a6e5569c1a3125874dff17d75a5f19b3e", null ],
     [ "clear_status", "d6/d85/class_section_shell.html#a3df4517561ebba5edd6a2211636fa7e0", null ],
     [ "commit_status", "d6/d85/class_section_shell.html#a80e63f8306b56ee027734ec4370e0300", null ],

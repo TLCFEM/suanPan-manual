@@ -8,6 +8,7 @@ var group___section =
     [ "suanpan", "d6/d9c/namespacesuanpan.html", null ],
     [ "suanpan::parser", "d5/dcb/namespacesuanpan_1_1parser.html", null ],
     [ "Fibre", "d4/d4c/class_fibre.html", [
+      [ "Clone", "d4/d4c/class_fibre.html#a768d9fee7f14e2094392c53ea794aa2f", null ],
       [ "Fibre", "d4/d4c/class_fibre.html#ac443f22afc7e06adff23da1e2f82fa7e", null ],
       [ "clear_status", "d4/d4c/class_fibre.html#a34dd2483136b161162e0f57c2a9df0e6", null ],
       [ "commit_status", "d4/d4c/class_fibre.html#a5807ed4ac58e67eb115ab9bfb6bdaa95", null ],
@@ -39,6 +40,10 @@ var group___section =
       [ "trial_stiffness", "d0/d02/struct_data_section.html#af38b1edbdd5fdc7807db88e56273833b", null ]
     ] ],
     [ "Section", "df/d29/class_section.html", [
+      [ "Cloneable", "de/d45/class_section_1_1_cloneable.html", [
+        [ "unique_copy", "de/d45/class_section_1_1_cloneable.html#a51c36364e71e33ec33cbddc098912243", null ]
+      ] ],
+      [ "Clone", "df/d29/class_section.html#a679bf7401060a141a581681ab67472a4", null ],
       [ "Section", "df/d29/class_section.html#a37636e9529e9e2a0a0415f8816fad819", null ],
       [ "clear_status", "df/d29/class_section.html#a252986256a78f185d9167fa9a076198b", null ],
       [ "commit_status", "df/d29/class_section.html#aaa8319ae076236262d4c1c54b3f0f5a0", null ],

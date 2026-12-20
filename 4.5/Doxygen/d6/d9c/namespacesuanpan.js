@@ -208,6 +208,7 @@ var namespacesuanpan =
     [ "approx_equal", "d6/d9c/namespacesuanpan.html#a5c9b8b62ec67a7ee99000253887bb703", null ],
     [ "atomic_increment", "d6/d9c/namespacesuanpan.html#a08a7b0af5db4e5ac81db27524975c19e", null ],
     [ "atomic_load", "d6/d9c/namespacesuanpan.html#a678012d2a75b30de38d7b48b7acbaa2f", null ],
+    [ "atomic_store", "d6/d9c/namespacesuanpan.html#ae19117a1114217de9768d5586a84c597", null ],
     [ "binomial", "d6/d9c/namespacesuanpan.html#a8f2820150f9540ea86c23b8c925ddc19", null ],
     [ "clamp", "d6/d9c/namespacesuanpan.html#aaa74dd352fdf32982bd22f75828432ee", null ],
     [ "clamp", "d6/d9c/namespacesuanpan.html#aa850f4abc95a8176c8fe4b4f0d6aada8", null ],

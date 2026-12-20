@@ -8,6 +8,5 @@ var class_axisymmetric =
     [ "print", "db/d80/class_axisymmetric.html#a217a925cc980fe7bb1978a716ce1bcc3", null ],
     [ "record", "db/d80/class_axisymmetric.html#a18f341080f05ed4b8d8aa4d0f06ee233", null ],
     [ "reset_status", "db/d80/class_axisymmetric.html#a14aa12eeaf32c7478d63bf2850576c7d", null ],
-    [ "unique_copy", "db/d80/class_axisymmetric.html#a39d426a9a76f0a32a7d98eacd10aa159", null ],
     [ "update_trial_status", "db/d80/class_axisymmetric.html#a1aa88c9e6dabbbaca059c99427059112", null ]
 ];

@@ -124,8 +124,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad3b0087dbadbb84ed76b29a37727c2fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constructor of material model depends on the specific model to be implemented. But for the base <span class="tt"><a class="el" href="../../dc/dee/class_material.html" title="A Material abstract base class.">Material</a></span> class, it takes only three input arguments:  <br /></td></tr>
 <tr class="memitem:ab473a27d06e45135dcb097198d070b4d" id="r_ab473a27d06e45135dcb097198d070b4d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab473a27d06e45135dcb097198d070b4d">initialize</a> (const shared_ptr&lt; <a class="el" href="../../d4/d83/class_domain_base.html">DomainBase</a> &gt; &amp;) override</td></tr>
 <tr class="memdesc:ab473a27d06e45135dcb097198d070b4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unless the target material model involves other material models to compute responses, in general, it is not necessary to get additional information from other parts of the model.  <br /></td></tr>
-<tr class="memitem:ac039d8f1a0ddd956e3c2b68b98db0eee" id="r_ac039d8f1a0ddd956e3c2b68b98db0eee"><td class="memItemLeft" align="right" valign="top">unique_ptr&lt; <a class="el" href="../../dc/dee/class_material.html">Material</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac039d8f1a0ddd956e3c2b68b98db0eee">unique_copy</a> () override</td></tr>
-<tr class="memdesc:ac039d8f1a0ddd956e3c2b68b98db0eee"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <span class="tt"><a class="el" href="#ac039d8f1a0ddd956e3c2b68b98db0eee" title="The unique_copy() method should always be implemented with std::make_unique. In case the model define...">unique_copy()</a></span> method should always be implemented with <span class="tt">std::make_unique</span>. In case the model defines other memory management, developers may need to further provide a copy ctor to make <span class="tt">std::make_unique</span> work.  <br /></td></tr>
 <tr class="memitem:a98590544e2482cbcf67c2d8ad62372b0" id="r_a98590544e2482cbcf67c2d8ad62372b0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98590544e2482cbcf67c2d8ad62372b0">update_trial_status</a> (const vec &amp;) override</td></tr>
 <tr class="memdesc:a98590544e2482cbcf67c2d8ad62372b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">There are two states we are managing at any time point. The current state is the converged state from the last time substep. Since it is converged, all data shall be valid and accurate. The trial state stores the response computed based on converged state and new trial strain. It may be discarded, committed or overwritten with new trial values.  <br /></td></tr>
 <tr class="memitem:a3ca04d49870cde314ce699b8af4c474d" id="r_a3ca04d49870cde314ce699b8af4c474d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ca04d49870cde314ce699b8af4c474d">clear_status</a> () override</td></tr>
@@ -135,6 +133,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9ce6f210d927dbd30bc25ee46b50a9e5" id="r_a9ce6f210d927dbd30bc25ee46b50a9e5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ce6f210d927dbd30bc25ee46b50a9e5">reset_status</a> () override</td></tr>
 <tr class="memdesc:a9ce6f210d927dbd30bc25ee46b50a9e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Operations are required to achieve the following objective.  <br /></td></tr>
 <tr class="memitem:a68def91e1e3b791d73a74a1b7724d1db" id="r_a68def91e1e3b791d73a74a1b7724d1db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68def91e1e3b791d73a74a1b7724d1db">print</a> () override</td></tr>
+<tr class="inherit_header pub_methods_class_material_1_1_cloneable"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_class_material_1_1_cloneable')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="../../d6/dce/class_material_1_1_cloneable.html">Material::Cloneable&lt; Derived, Material &gt;</a></td></tr>
+<tr class="memitem:ae6d2b721c298f85bb5bb557f8eda7be6 inherit pub_methods_class_material_1_1_cloneable" id="r_ae6d2b721c298f85bb5bb557f8eda7be6"><td class="memItemLeft" align="right" valign="top">unique_ptr&lt; <a class="el" href="../../dc/dee/class_material.html">Material</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/dce/class_material_1_1_cloneable.html#ae6d2b721c298f85bb5bb557f8eda7be6">unique_copy</a> () override</td></tr>
 <tr class="inherit_header pub_methods_class_material"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_class_material')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="../../dc/dee/class_material.html">Material</a></td></tr>
 <tr class="memitem:afcfe486afbd03d7c72b37807ac1cf8e6 inherit pub_methods_class_material" id="r_afcfe486afbd03d7c72b37807ac1cf8e6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dee/class_material.html#afcfe486afbd03d7c72b37807ac1cf8e6">Material</a> (unsigned, <a class="el" href="../../de/db5/group___material.html#gaa21d290305b112c1288671b0139ddd8f">MaterialType</a>, <a class="el" href="../../df/de6/classdouble.html">double</a>)</td></tr>
 <tr class="memitem:aede2f9427250c8560ac6547b16d6110a inherit pub_methods_class_material" id="r_aede2f9427250c8560ac6547b16d6110a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/de6/classdouble.html">double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dee/class_material.html#aede2f9427250c8560ac6547b16d6110a">get_density</a> () const</td></tr>
@@ -220,6 +220,8 @@ Additional Inherited Members</h2></td></tr>
 , <a class="el" href="../../dc/dee/class_material.html#aee528d0231227177295979000659d5efabe237dfc8e43c2429d00e2c2da635d5f">CRACKSTRAIN</a>
 <br />
  }</td></tr>
+<tr class="memitem:a71df46f0d88bc9c7d0f51c06a7a0d2f9 inherit pub_types_class_material" id="r_a71df46f0d88bc9c7d0f51c06a7a0d2f9"><td class="memTemplParams" colspan="2">template&lt;typename Derived&gt; </td></tr>
+<tr class="memitem:a71df46f0d88bc9c7d0f51c06a7a0d2f9 inherit pub_types_class_material template"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dee/class_material.html#a71df46f0d88bc9c7d0f51c06a7a0d2f9">Clone</a> = <a class="el" href="../../d6/dce/class_material_1_1_cloneable.html">Cloneable</a>&lt;Derived, <a class="el" href="../../dc/dee/class_material.html">Material</a>&gt;</td></tr>
 <tr class="inherit_header pro_methods_class_copyable_tag"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_class_copyable_tag')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="../../d7/d1d/class_copyable_tag.html">CopyableTag</a></td></tr>
 <tr class="memitem:a94003714911d6a699b1269fda31296e9 inherit pro_methods_class_copyable_tag" id="r_a94003714911d6a699b1269fda31296e9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d1d/class_copyable_tag.html#a94003714911d6a699b1269fda31296e9">CopyableTag</a> (const <a class="el" href="../../d7/d1d/class_copyable_tag.html">CopyableTag</a> &amp;)=default</td></tr>
 <tr class="memitem:a8af101a244a1e108ea95e973862aebeb inherit pro_methods_class_copyable_tag" id="r_a8af101a244a1e108ea95e973862aebeb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d1d/class_copyable_tag.html#a8af101a244a1e108ea95e973862aebeb">CopyableTag</a> (<a class="el" href="../../d7/d1d/class_copyable_tag.html">CopyableTag</a> &amp;&amp;)=default</td></tr>
@@ -349,7 +351,12 @@ Additional Inherited Members</h2></td></tr>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d50/class_material_example_ad3b0087dbadbb84ed76b29a37727c2fe_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d50/class_material_example_ad3b0087dbadbb84ed76b29a37727c2fe_cgraph.svg" width="100%" height="361"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d50/class_material_example_ad3b0087dbadbb84ed76b29a37727c2fe_icgraph.svg" width="258" height="82"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -514,37 +521,6 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d50/class_material_example_a9ce6f210d927dbd30bc25ee46b50a9e5_icgraph.svg" width="498" height="58"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-
-</div>
-</div>
-<a id="ac039d8f1a0ddd956e3c2b68b98db0eee" name="ac039d8f1a0ddd956e3c2b68b98db0eee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac039d8f1a0ddd956e3c2b68b98db0eee">&#9670;&#160;</a></span>unique_copy()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">unique_ptr&lt; <a class="el" href="../../dc/dee/class_material.html">Material</a> &gt; MaterialExample::unique_copy </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>The <span class="tt"><a class="el" href="#ac039d8f1a0ddd956e3c2b68b98db0eee" title="The unique_copy() method should always be implemented with std::make_unique. In case the model define...">unique_copy()</a></span> method should always be implemented with <span class="tt">std::make_unique</span>. In case the model defines other memory management, developers may need to further provide a copy ctor to make <span class="tt">std::make_unique</span> work. </p>
-<p><b>!!!NEVER DO A MANUAL COPY OF DATA IN THIS METHOD!!!</b></p>
-<dl class="section return"><dt>Returns</dt><dd>a copy of material model </dd></dl>
-
-<p>Implements <a class="el" href="../../dc/dee/class_material.html#a82c8142bd8f56474a33c8639d270f779">Material</a>.</p>
 
 </div>
 </div>

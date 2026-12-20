@@ -8,6 +8,5 @@ var class_elastic2_d =
     [ "print", "d3/d70/class_elastic2_d.html#a85b622b21409c1efc732f699424914d9", null ],
     [ "record", "d3/d70/class_elastic2_d.html#a8f20926ed3e9b27e63ae7c1e2b672cd3", null ],
     [ "reset_status", "d3/d70/class_elastic2_d.html#a3aa1980789d98cbf762f8342167e4a4e", null ],
-    [ "unique_copy", "d3/d70/class_elastic2_d.html#a316e7c924cea11c3e5cd0dd843794793", null ],
     [ "update_trial_status", "d3/d70/class_elastic2_d.html#a700d1dcd3483f042699c6f69d7da4fe2", null ]
 ];

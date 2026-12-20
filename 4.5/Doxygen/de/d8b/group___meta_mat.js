@@ -589,11 +589,5 @@ var group___meta_mat =
     [ "triplet_form::triplet_form", "de/d8b/group___meta_mat.html#gaf0d5d7932eaafe29b82f72d10132ad8c", null ],
     [ "SparseMatSuperLU::unique_copy", "de/d8b/group___meta_mat.html#gaa565320940a7bcd25a64b938bef9680d", null ],
     [ "triplet_form::upper", "de/d8b/group___meta_mat.html#ga32db72fefde64a4def0eaf66818e6a6c", null ],
-    [ "SparseMatSuperLU::~SparseMatSuperLU", "de/d8b/group___meta_mat.html#ga10975472d977dae833bbabaaeb295e5e", null ],
-    [ "bin", "de/d8b/group___meta_mat.html#ga92aac7d7159a88fd5bb71cdf700338ff", null ],
-    [ "bin", "de/d8b/group___meta_mat.html#gaceb153c3c049ec7c46c721721d129b5e", null ],
-    [ "bin", "de/d8b/group___meta_mat.html#gaac6d9e4e5f4c669a6c6bef0bd1308522", null ],
-    [ "bin", "de/d8b/group___meta_mat.html#gaeb8f937c17ae41d6ad0bf189f8b50ffc", null ],
-    [ "bin", "de/d8b/group___meta_mat.html#gaac258055cab81dbe6fb45f1b416d2911", null ],
-    [ "bin", "de/d8b/group___meta_mat.html#ga8851bb943fe93ee020189c1820980d7a", null ]
+    [ "SparseMatSuperLU::~SparseMatSuperLU", "de/d8b/group___meta_mat.html#ga10975472d977dae833bbabaaeb295e5e", null ]
 ];

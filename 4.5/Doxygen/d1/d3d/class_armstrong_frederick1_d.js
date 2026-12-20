@@ -4,6 +4,5 @@ var class_armstrong_frederick1_d =
     [ "get", "d1/d3d/class_armstrong_frederick1_d.html#af1427307c6c2d9abfe02c11d481def74", null ],
     [ "initialize", "d1/d3d/class_armstrong_frederick1_d.html#a50164ab4dce849a251e52ac8f491e58b", null ],
     [ "print", "d1/d3d/class_armstrong_frederick1_d.html#a6132eb4e013e5d89ef3b59897ce670e1", null ],
-    [ "unique_copy", "d1/d3d/class_armstrong_frederick1_d.html#acb08ddae66a78e6cff87024a688976e8", null ],
     [ "update_trial_status", "d1/d3d/class_armstrong_frederick1_d.html#a8ec75060eddb4f45ec8b0f000ec0d8c8", null ]
 ];

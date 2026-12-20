@@ -315,9 +315,10 @@ var searchData=
   ['groupnodalforce_312',['GroupNodalForce',['../d2/d3a/class_group_nodal_force.html#a1328fbb8857dcd8476bf42841d402cd9',1,'GroupNodalForce']]],
   ['grouppenaltybc_313',['GroupPenaltyBC',['../d1/d4a/class_group_penalty_b_c.html#a6240cf8180091b3392593e84d20b00c7',1,'GroupPenaltyBC::GroupPenaltyBC()'],['../db/dfd/class_group_multiplier_b_c.html#a6240cf8180091b3392593e84d20b00c7',1,'GroupMultiplierBC::GroupPenaltyBC()']]],
   ['groupreferenceforce_314',['GroupReferenceForce',['../dc/d51/class_group_reference_force.html#adc1ee6a7a2c17e526dbfbbc84c252896',1,'GroupReferenceForce']]],
-  ['gsse_315',['GSSE',['../d8/d14/class_g_s_s_e.html#a6fb8605cd29a6c8d3eb79b1902e7336c',1,'GSSE::GSSE(unsigned, double, double)'],['../d8/d14/class_g_s_s_e.html#ae9ac07bb700932c084b816c16c019712',1,'GSSE::GSSE(unsigned, double)']]],
-  ['gssssoptimal_316',['GSSSSOptimal',['../d7/d02/class_g_s_s_s_s_optimal.html#a8f78ad1b6c2012c0eb37a06d7f4f3c8f',1,'GSSSSOptimal']]],
-  ['gssssu0_317',['GSSSSU0',['../df/dfe/class_g_s_s_s_s_u0.html#a82c14203ae3a6de9dcdb1eb3ea97d6c2',1,'GSSSSU0']]],
-  ['gssssv0_318',['GSSSSV0',['../dd/d20/class_g_s_s_s_s_v0.html#a34679a75346aabbd112bc298d5eb0fdd',1,'GSSSSV0']]],
-  ['guard_319',['guard',['../d0/d57/class_tag.html#adecc2bbded55d6b809b00741c5a9d0c3',1,'Tag']]]
+  ['groupuniformdisplacement_315',['GroupUniformDisplacement',['../dc/d4f/class_group_uniform_displacement.html#a80e6609e2a334c7e90eb17f0ce027846',1,'GroupUniformDisplacement']]],
+  ['gsse_316',['GSSE',['../d8/d14/class_g_s_s_e.html#a6fb8605cd29a6c8d3eb79b1902e7336c',1,'GSSE::GSSE(unsigned, double, double)'],['../d8/d14/class_g_s_s_e.html#ae9ac07bb700932c084b816c16c019712',1,'GSSE::GSSE(unsigned, double)']]],
+  ['gssssoptimal_317',['GSSSSOptimal',['../d7/d02/class_g_s_s_s_s_optimal.html#a8f78ad1b6c2012c0eb37a06d7f4f3c8f',1,'GSSSSOptimal']]],
+  ['gssssu0_318',['GSSSSU0',['../df/dfe/class_g_s_s_s_s_u0.html#a82c14203ae3a6de9dcdb1eb3ea97d6c2',1,'GSSSSU0']]],
+  ['gssssv0_319',['GSSSSV0',['../dd/d20/class_g_s_s_s_s_v0.html#a34679a75346aabbd112bc298d5eb0fdd',1,'GSSSSV0']]],
+  ['guard_320',['guard',['../d0/d57/class_tag.html#adecc2bbded55d6b809b00741c5a9d0c3',1,'Tag']]]
 ];

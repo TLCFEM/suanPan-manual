@@ -1,6 +1,7 @@
 var class_section_o_s3_d =
 [
     [ "IntegrationPoint", "d6/dc4/struct_section_o_s3_d_1_1_integration_point.html", "d6/dc4/struct_section_o_s3_d_1_1_integration_point" ],
+    [ "Clone", "da/d8e/class_section_o_s3_d.html#ab4ea3acbae9b35fb8f99bdfd7d5e1b62", null ],
     [ "SectionOS3D", "da/d8e/class_section_o_s3_d.html#aab535dcd14e18eb53c09c182d788accb", null ],
     [ "clear_status", "da/d8e/class_section_o_s3_d.html#ab46ca1ab54600267401996b19b390b13", null ],
     [ "commit_status", "da/d8e/class_section_o_s3_d.html#a29f4c0df9144c81248a0edb61a134cf0", null ],

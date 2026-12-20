@@ -1,5 +1,6 @@
 var class_fibre =
 [
+    [ "Clone", "d4/d4c/class_fibre.html#a768d9fee7f14e2094392c53ea794aa2f", null ],
     [ "Fibre", "d4/d4c/class_fibre.html#ac443f22afc7e06adff23da1e2f82fa7e", null ],
     [ "clear_status", "d4/d4c/class_fibre.html#a34dd2483136b161162e0f57c2a9df0e6", null ],
     [ "commit_status", "d4/d4c/class_fibre.html#a5807ed4ac58e67eb115ab9bfb6bdaa95", null ],

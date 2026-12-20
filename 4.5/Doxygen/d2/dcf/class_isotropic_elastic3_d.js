@@ -7,6 +7,5 @@ var class_isotropic_elastic3_d =
     [ "initialize", "d2/dcf/class_isotropic_elastic3_d.html#adc879ead02a7f7005f8d177979c528b5", null ],
     [ "print", "d2/dcf/class_isotropic_elastic3_d.html#a9753bdcaa5c2e1ac5260a31e44e1e807", null ],
     [ "reset_status", "d2/dcf/class_isotropic_elastic3_d.html#ad4af01e0fc055e801c39e0a36d69b512", null ],
-    [ "unique_copy", "d2/dcf/class_isotropic_elastic3_d.html#ad21c1a775ad41d0c67377ad73dbd187a", null ],
     [ "update_trial_status", "d2/dcf/class_isotropic_elastic3_d.html#a958400eef1728aa04fc32594974f0e76", null ]
 ];

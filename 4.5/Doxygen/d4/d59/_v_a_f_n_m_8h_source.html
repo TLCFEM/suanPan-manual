@@ -129,37 +129,41 @@ $(function(){initNavTree('d4/d59/_v_a_f_n_m_8h_source.html','../../',''); });
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    [[nodiscard]] vec <a class="code hl_function" href="../../d7/dc8/class_v_a_f_n_m.html#ac0c1db452b943c97baf22ed466db52a9">compute_dh</a>(<span class="keywordtype">double</span>) <span class="keyword">const override</span>;</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_function" href="../../d7/dc8/class_v_a_f_n_m.html#adab6a13f0e291ead301c3d9f63216164">VAFNM</a>(</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordtype">unsigned</span>, <span class="comment">// tag</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordtype">double</span>,   <span class="comment">// axial rigidity</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">double</span>,   <span class="comment">// flexural rigidity</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic modulus</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic saturation</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic decay</span></div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        vec&amp;&amp;,    <span class="comment">// kinematic modulus</span></div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        vec&amp;&amp;,    <span class="comment">// kinematic base</span></div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordtype">double</span>,   <span class="comment">// linear density</span></div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        vec&amp;&amp;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    );</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_function" href="../../d7/dc8/class_v_a_f_n_m.html#adab6a13f0e291ead301c3d9f63216164">VAFNM</a>(</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordtype">unsigned</span>, <span class="comment">// tag</span></div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordtype">double</span>,   <span class="comment">// axial rigidity</span></div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">double</span>,   <span class="comment">// flexural rigidity</span></div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordtype">double</span>,   <span class="comment">// flexural rigidity</span></div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic modulus</span></div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic saturation</span></div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic decay</span></div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        vec&amp;&amp;,    <span class="comment">// kinematic modulus</span></div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        vec&amp;&amp;,    <span class="comment">// kinematic base</span></div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keywordtype">double</span>,   <span class="comment">// linear density</span></div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        vec&amp;&amp;</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    );</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="../../d7/dc8/class_v_a_f_n_m.html#a6f814b055f6d05e5aa51218a19c4999e">   45</a></span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span> Derived&gt; <span class="keyword">using </span><a class="code hl_typedef" href="../../d7/dc8/class_v_a_f_n_m.html#a6f814b055f6d05e5aa51218a19c4999e">Clone</a> = <a class="code hl_class" href="../../de/d45/class_section_1_1_cloneable.html">Cloneable&lt;Derived, VAFNM&gt;</a>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_function" href="../../d7/dc8/class_v_a_f_n_m.html#adab6a13f0e291ead301c3d9f63216164">VAFNM</a>(</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">unsigned</span>, <span class="comment">// tag</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">double</span>,   <span class="comment">// axial rigidity</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keywordtype">double</span>,   <span class="comment">// flexural rigidity</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic modulus</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic saturation</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic decay</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        vec&amp;&amp;,    <span class="comment">// kinematic modulus</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        vec&amp;&amp;,    <span class="comment">// kinematic base</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordtype">double</span>,   <span class="comment">// linear density</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        vec&amp;&amp;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    );</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_function" href="../../d7/dc8/class_v_a_f_n_m.html#adab6a13f0e291ead301c3d9f63216164">VAFNM</a>(</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordtype">unsigned</span>, <span class="comment">// tag</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordtype">double</span>,   <span class="comment">// axial rigidity</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordtype">double</span>,   <span class="comment">// flexural rigidity</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordtype">double</span>,   <span class="comment">// flexural rigidity</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic modulus</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic saturation</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordtype">double</span>,   <span class="comment">// isotropic decay</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        vec&amp;&amp;,    <span class="comment">// kinematic modulus</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        vec&amp;&amp;,    <span class="comment">// kinematic base</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordtype">double</span>,   <span class="comment">// linear density</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        vec&amp;&amp;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    );</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>};</div>
 </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
 <div class="ttc" id="a_nonlinear_n_m_8h_html"><div class="ttname"><a href="../../d8/dc2/_nonlinear_n_m_8h.html">NonlinearNM.h</a></div></div>
 <div class="ttc" id="aclass_nonlinear_n_m_html_aa66a58b0185659c7a7a643d2e9f22058"><div class="ttname"><a href="../../d8/dc8/class_nonlinear_n_m.html#aa66a58b0185659c7a7a643d2e9f22058">NonlinearNM::NonlinearNM</a></div><div class="ttdeci">NonlinearNM(unsigned, double, double, bool, double, vec &amp;&amp;)</div><div class="ttdef"><b>Definition</b> NonlinearNM.cpp:23</div></div>
+<div class="ttc" id="aclass_section_1_1_cloneable_html"><div class="ttname"><a href="../../de/d45/class_section_1_1_cloneable.html">Section::Cloneable</a></div><div class="ttdef"><b>Definition</b> Section.h:81</div></div>
 <div class="ttc" id="aclass_v_a_f_n_m_html_a0a0427753a38ed79080249166abe93ca"><div class="ttname"><a href="../../d7/dc8/class_v_a_f_n_m.html#a0a0427753a38ed79080249166abe93ca">VAFNM::compute_h</a></div><div class="ttdeci">vec compute_h(double) const override</div><div class="ttdef"><b>Definition</b> VAFNM.cpp:151</div></div>
+<div class="ttc" id="aclass_v_a_f_n_m_html_a6f814b055f6d05e5aa51218a19c4999e"><div class="ttname"><a href="../../d7/dc8/class_v_a_f_n_m.html#a6f814b055f6d05e5aa51218a19c4999e">VAFNM::Clone</a></div><div class="ttdeci">Cloneable&lt; Derived, VAFNM &gt; Clone</div><div class="ttdef"><b>Definition</b> VAFNM.h:45</div></div>
 <div class="ttc" id="aclass_v_a_f_n_m_html_ac0c1db452b943c97baf22ed466db52a9"><div class="ttname"><a href="../../d7/dc8/class_v_a_f_n_m.html#ac0c1db452b943c97baf22ed466db52a9">VAFNM::compute_dh</a></div><div class="ttdeci">vec compute_dh(double) const override</div><div class="ttdef"><b>Definition</b> VAFNM.cpp:153</div></div>
 <div class="ttc" id="aclass_v_a_f_n_m_html_adab6a13f0e291ead301c3d9f63216164"><div class="ttname"><a href="../../d7/dc8/class_v_a_f_n_m.html#adab6a13f0e291ead301c3d9f63216164">VAFNM::VAFNM</a></div><div class="ttdeci">VAFNM(unsigned, double, double, double, double, double, vec &amp;&amp;, vec &amp;&amp;, double, vec &amp;&amp;)</div><div class="ttdef"><b>Definition</b> VAFNM.cpp:157</div></div>
 </div><!-- fragment --></div><!-- contents -->

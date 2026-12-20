@@ -10,6 +10,5 @@ var class_nonlocal_isotropic_elastic3_d =
     [ "initialize", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a4953407f6897283819d58152b5fd809a", null ],
     [ "nonlocal_size", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a2197e2aa478e6af1332761c887c435e0", null ],
     [ "print", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a1f339a121b33c3c88cbc80a29ba1ad95", null ],
-    [ "unique_copy", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a0e03558dd19b9b862b3a35c0c2bc0994", null ],
     [ "update_trial_status", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a032da7ec20f9a56bf09b89857dca1f6c", null ]
 ];

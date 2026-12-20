@@ -200,7 +200,7 @@ $(function(){initNavTree('d6/d39/md__constraint_2_c_o_n_s_t_r_a_i_n_t___d_e_v_e_
 <div class="ttc" id="agroup___recorder_html_gga4e0517338e6c4a31a2addafc06d4f3a3aa5f3c6a11b03839d46af9fb43c97c188"><div class="ttname"><a href="../../d2/d70/group___recorder.html#gga4e0517338e6c4a31a2addafc06d4f3a3aa5f3c6a11b03839d46af9fb43c97c188">OutputType::K</a></div><div class="ttdeci">@ K</div><div class="ttdef"><b>Definition</b> OutputType.h:225</div></div>
 <div class="ttc" id="agroup___utility_html_ga26a3e29b7bc46ead85075f4ee54f7068"><div class="ttname"><a href="../../da/d46/group___utility.html#ga26a3e29b7bc46ead85075f4ee54f7068">SUANPAN_SUCCESS</a></div><div class="ttdeci">constexpr auto SUANPAN_SUCCESS</div><div class="ttdef"><b>Definition</b> suanPan.h:175</div></div>
 <div class="ttc" id="agroup___utility_html_gab02c888aafb2a5bf3b95d3b301c86a8b"><div class="ttname"><a href="../../da/d46/group___utility.html#gab02c888aafb2a5bf3b95d3b301c86a8b">SUANPAN_FAIL</a></div><div class="ttdeci">constexpr auto SUANPAN_FAIL</div><div class="ttdef"><b>Definition</b> suanPan.h:176</div></div>
-<div class="ttc" id="anamespacesuanpan_html"><div class="ttname"><a href="../../d6/d9c/namespacesuanpan.html">suanpan</a></div><div class="ttdef"><b>Definition</b> ConstraintParser.cpp:463</div></div>
+<div class="ttc" id="anamespacesuanpan_html"><div class="ttname"><a href="../../d6/d9c/namespacesuanpan.html">suanpan</a></div><div class="ttdef"><b>Definition</b> ConstraintParser.cpp:465</div></div>
 </div><!-- fragment --><h3>Penalty</h3>
 <ul>
 <li>Set <span class="tt">target_dof</span> in <span class="tt">initialize()</span> (usually <span class="tt">collect_node_dof(D)</span>), or fill it manually when the constraint works on all nodes.</li>
@@ -327,7 +327,7 @@ $(function(){initNavTree('d6/d39/md__constraint_2_c_o_n_s_t_r_a_i_n_t___d_e_v_e_
 </ol>
 <h2>Tests</h2>
 <ul>
-<li>Add a Catch2 test under <span class="tt">UnitTest/</span> (for example <span class="tt">TestConstraint.cpp</span>) and list it explicitly in <span class="tt">UnitTest/CMakeLists.txt</span>.</li>
+<li>Add a Catch2 test under <span class="tt">UnitTest/</span> (for example <span class="tt"><a class="el" href="../../da/d22/_test_constraint_8cpp.html">TestConstraint.cpp</a></span>) and list it explicitly in <span class="tt">UnitTest/CMakeLists.txt</span>.</li>
 <li>Cover more than parsing: stiffness/resistance values, multiplier residuals, status lifecycle and the explicit <span class="tt">process_resistance</span> path.</li>
 <li>If you flag connectivity, add a test that would fail if the flag were wrong. A useful pattern is to build the model, reorder it and compare the resulting bandwidth against the expected component-local ordering.</li>
 <li>Run the focused tests with <span class="tt">./build-mt/suanPan -ct "[<a class="el" href="../../d8/d71/class_constraint.html" title="A Constraint class.">Constraint</a>]"</span>, then the full suite with <span class="tt">./build-mt/suanPan -ct</span>.</li>

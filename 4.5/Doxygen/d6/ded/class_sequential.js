@@ -7,6 +7,5 @@ var class_sequential =
     [ "print", "d6/ded/class_sequential.html#a80f3c3c2e2fa2332601d33a7e1aafde9", null ],
     [ "record", "d6/ded/class_sequential.html#aa33e03054cb22283fe63a85ff09683e5", null ],
     [ "reset_status", "d6/ded/class_sequential.html#ae09cb532afff4150651398fd636e50e7", null ],
-    [ "unique_copy", "d6/ded/class_sequential.html#a5c1e2032ea6a55243e17a1cefb55d29f", null ],
     [ "update_trial_status", "d6/ded/class_sequential.html#ac260ef34660418b203a0bb48ca81d062", null ]
 ];

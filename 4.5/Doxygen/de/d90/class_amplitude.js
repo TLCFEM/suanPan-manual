@@ -1,5 +1,7 @@
 var class_amplitude =
 [
+    [ "Cloneable", "dd/d3a/class_amplitude_1_1_cloneable.html", "dd/d3a/class_amplitude_1_1_cloneable" ],
+    [ "Clone", "de/d90/class_amplitude.html#af9f7cb127ba34baba0f2a95583ee1cb3", null ],
     [ "CopyableTag", "de/d90/class_amplitude.html#a94003714911d6a699b1269fda31296e9", null ],
     [ "CopyableTag", "de/d90/class_amplitude.html#a8af101a244a1e108ea95e973862aebeb", null ],
     [ "get_amplitude", "de/d90/class_amplitude.html#af97539a4d3936abb309bcd48e2ccac78", null ],

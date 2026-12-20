@@ -6,6 +6,5 @@ var class_material_example =
     [ "initialize", "d3/d50/class_material_example.html#ab473a27d06e45135dcb097198d070b4d", null ],
     [ "print", "d3/d50/class_material_example.html#a68def91e1e3b791d73a74a1b7724d1db", null ],
     [ "reset_status", "d3/d50/class_material_example.html#a9ce6f210d927dbd30bc25ee46b50a9e5", null ],
-    [ "unique_copy", "d3/d50/class_material_example.html#ac039d8f1a0ddd956e3c2b68b98db0eee", null ],
     [ "update_trial_status", "d3/d50/class_material_example.html#a98590544e2482cbcf67c2d8ad62372b0", null ]
 ];

@@ -1,7 +1,7 @@
 var dir_56ec9b91ec9e8fa43d6c3965b5e1e8b5 =
 [
     [ "Amplitude.cpp", "d0/dc9/_amplitude_8cpp.html", null ],
-    [ "Amplitude.h", "d1/ded/_amplitude_8h.html", null ],
+    [ "Amplitude.h", "d1/ded/_amplitude_8h.html", "d1/ded/_amplitude_8h" ],
     [ "Combine.cpp", "da/d13/_combine_8cpp.html", null ],
     [ "Combine.h", "d2/d6e/_combine_8h.html", null ],
     [ "Constant.cpp", "dd/da7/_constant_8cpp.html", null ],

@@ -6,6 +6,5 @@ var class_fluid =
     [ "get", "d8/db3/class_fluid.html#a587c1f97caebfaebf7668c4ee56bb273", null ],
     [ "initialize", "d8/db3/class_fluid.html#a120e8b559180ea1144782fe3904f7c0f", null ],
     [ "reset_status", "d8/db3/class_fluid.html#aff7996e6f498a77b9e6cb85d127d9bef", null ],
-    [ "unique_copy", "d8/db3/class_fluid.html#a3e85c7834ced700197fc9cf2e2d4f6bb", null ],
     [ "update_trial_status", "d8/db3/class_fluid.html#aa491355c3ffb9d9f3ae7e421e2047851", null ]
 ];

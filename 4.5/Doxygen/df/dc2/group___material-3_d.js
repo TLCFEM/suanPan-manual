@@ -6,14 +6,12 @@ var group___material_3_d =
     ] ],
     [ "BilinearCC", "d1/d90/class_bilinear_c_c.html", [
       [ "BilinearCC", "d1/d90/class_bilinear_c_c.html#a7fb2a7154737a2e33d60e801ac63c69d", null ],
-      [ "print", "d1/d90/class_bilinear_c_c.html#abbbeb066d1847706de786365c4b9cc71", null ],
-      [ "unique_copy", "d1/d90/class_bilinear_c_c.html#abdc348574ecc24af57eaa4f06c8415fc", null ]
+      [ "print", "d1/d90/class_bilinear_c_c.html#abbbeb066d1847706de786365c4b9cc71", null ]
     ] ],
     [ "CustomCC", "d6/d0d/class_custom_c_c.html", [
       [ "CustomCC", "d6/d0d/class_custom_c_c.html#a93bbb3c0624279c6095f515f9927bcc3", null ],
       [ "initialize", "d6/d0d/class_custom_c_c.html#ab7fdc0cfc53f27b5f90a8fbbcbfd4a54", null ],
-      [ "print", "d6/d0d/class_custom_c_c.html#a1cdef674b16951f0b89496e0a20229b7", null ],
-      [ "unique_copy", "d6/d0d/class_custom_c_c.html#a5e5f79e1df490443a6e2d3ad9aadc449", null ]
+      [ "print", "d6/d0d/class_custom_c_c.html#a1cdef674b16951f0b89496e0a20229b7", null ]
     ] ],
     [ "DataExpCC", "d9/d43/struct_data_exp_c_c.html", [
       [ "a0", "d9/d43/struct_data_exp_c_c.html#a53f22ec677b4c1ef39e06c070286ce65", null ],
@@ -24,8 +22,7 @@ var group___material_3_d =
     ] ],
     [ "ExpCC", "d8/d3d/class_exp_c_c.html", [
       [ "ExpCC", "d8/d3d/class_exp_c_c.html#ab9fe72ac092fcfda08d3a5dc8ee69058", null ],
-      [ "print", "d8/d3d/class_exp_c_c.html#ab10e1529ae80001cf182d6a5818df69c", null ],
-      [ "unique_copy", "d8/d3d/class_exp_c_c.html#a76e025ddcb83758a0ca6bab4335d1af7", null ]
+      [ "print", "d8/d3d/class_exp_c_c.html#ab10e1529ae80001cf182d6a5818df69c", null ]
     ] ],
     [ "DataNonlinearCamClay", "d7/d5e/struct_data_nonlinear_cam_clay.html", [
       [ "elastic_modulus", "d7/d5e/struct_data_nonlinear_cam_clay.html#ac30eea27b87deba6c8c7e61c855aa465", null ],
@@ -35,6 +32,7 @@ var group___material_3_d =
       [ "square_beta", "d7/d5e/struct_data_nonlinear_cam_clay.html#ade34c87317c2dd5484a7bd728f34a1be", null ]
     ] ],
     [ "NonlinearCamClay", "d7/df3/class_nonlinear_cam_clay.html", [
+      [ "Clone", "d7/df3/class_nonlinear_cam_clay.html#ab32e12e9b4cf633680df0928bae610dd", null ],
       [ "NonlinearCamClay", "d7/df3/class_nonlinear_cam_clay.html#a4528d3fc204712bb668ef6293c6b8bcd", null ],
       [ "get", "d7/df3/class_nonlinear_cam_clay.html#a119b85cb6762c260c061eb7d2c3338a1", null ],
       [ "initialize", "d7/df3/class_nonlinear_cam_clay.html#aaad561c45be5ccc060cf9255e99b2a5b", null ],
@@ -47,12 +45,10 @@ var group___material_3_d =
     ] ],
     [ "ParabolicCC", "dd/d42/class_parabolic_c_c.html", [
       [ "ParabolicCC", "dd/d42/class_parabolic_c_c.html#a1996d6c1ede8e13ac4d6a06737069c0a", null ],
-      [ "print", "dd/d42/class_parabolic_c_c.html#a1e7c49c934d75e089387a48186fe2451", null ],
-      [ "unique_copy", "dd/d42/class_parabolic_c_c.html#acf648195e7b9742f3b00a76669f96bd1", null ]
+      [ "print", "dd/d42/class_parabolic_c_c.html#a1e7c49c934d75e089387a48186fe2451", null ]
     ] ],
     [ "CDP", "d9/d11/class_c_d_p.html", [
-      [ "CDP", "d9/d11/class_c_d_p.html#a84319be2887c3881b69c0a7ee4f7326b", null ],
-      [ "unique_copy", "d9/d11/class_c_d_p.html#a5a440ed6cd3e24f1c67f2e555391743d", null ]
+      [ "CDP", "d9/d11/class_c_d_p.html#a84319be2887c3881b69c0a7ee4f7326b", null ]
     ] ],
     [ "DataCDPM2", "d9/d0f/struct_data_c_d_p_m2.html", [
       [ "ah", "d9/d0f/struct_data_c_d_p_m2.html#a850f89ffd7502eb1c3c73b32b4d95b16", null ],
@@ -92,13 +88,11 @@ var group___material_3_d =
       [ "initialize", "dc/dfb/class_c_d_p_m2.html#a0e9e8ea0201fc25b4bd7a67419275824", null ],
       [ "print", "dc/dfb/class_c_d_p_m2.html#a86ca94e3ddfb962ec64bdf18d5a2484e", null ],
       [ "record", "dc/dfb/class_c_d_p_m2.html#a8d2e1d89f8abc22f80687b87a2e2d9a9", null ],
-      [ "unique_copy", "dc/dfb/class_c_d_p_m2.html#adc8f5cbd713551de5f594734d93bde15", null ],
       [ "update_trial_status", "dc/dfb/class_c_d_p_m2.html#a1f77ec22f18b90dd568fe6964f8ce91a", null ]
     ] ],
     [ "CustomCDP", "d4/d09/class_custom_c_d_p.html", [
       [ "CustomCDP", "d4/d09/class_custom_c_d_p.html#a585be173825921c735a3b074fff98165", null ],
-      [ "initialize", "d4/d09/class_custom_c_d_p.html#a67ff03a0d308595733331738044409b6", null ],
-      [ "unique_copy", "d4/d09/class_custom_c_d_p.html#a237ce6226893b5dca698f1cc3d4990d5", null ]
+      [ "initialize", "d4/d09/class_custom_c_d_p.html#a67ff03a0d308595733331738044409b6", null ]
     ] ],
     [ "DataNonlinearCDP", "db/d66/struct_data_nonlinear_c_d_p.html", [
       [ "alpha", "db/d66/struct_data_nonlinear_c_d_p.html#a12737805abb52a6da3c796dbee3bb3a8", null ],
@@ -111,6 +105,7 @@ var group___material_3_d =
       [ "zeta", "db/d66/struct_data_nonlinear_c_d_p.html#a240e23392053f5a773ea9ccf404bdf0f", null ]
     ] ],
     [ "NonlinearCDP", "de/d9e/class_nonlinear_c_d_p.html", [
+      [ "Clone", "de/d9e/class_nonlinear_c_d_p.html#a3d936b7eb3bfacb94c3ca787b8bfd2bd", null ],
       [ "NonlinearCDP", "de/d9e/class_nonlinear_c_d_p.html#a62ba208b2a14b002dc79aad69488ce46", null ],
       [ "get", "de/d9e/class_nonlinear_c_d_p.html#aabb6c18206207ce3b0b66bf2248efb89", null ],
       [ "initialize", "de/d9e/class_nonlinear_c_d_p.html#a18692bfa73ecde973b2d3c67bc6d679d", null ],
@@ -125,14 +120,13 @@ var group___material_3_d =
       [ "initialize", "d5/dbd/class_rebar3_d.html#ac276adf32bc606b6d16c41c36b8a07f1", null ],
       [ "record", "d5/dbd/class_rebar3_d.html#a5bf25757ca170459571e629e555dd8b4", null ],
       [ "reset_status", "d5/dbd/class_rebar3_d.html#a8255bc2362de97d74cda1d4fe0cefe01", null ],
-      [ "unique_copy", "d5/dbd/class_rebar3_d.html#a108ad5fa55369118feaa60d7df00f709", null ],
       [ "update_trial_status", "d5/dbd/class_rebar3_d.html#a038b29c259de1b8303c0c0ef41748692", null ]
     ] ],
     [ "TableCDP", "d6/d61/class_table_c_d_p.html", [
-      [ "TableCDP", "d6/d61/class_table_c_d_p.html#acdc79b15a0009defc364394021b4fd68", null ],
-      [ "unique_copy", "d6/d61/class_table_c_d_p.html#ae3ad6a733c84939303fe1b3a47a40578", null ]
+      [ "TableCDP", "d6/d61/class_table_c_d_p.html#acdc79b15a0009defc364394021b4fd68", null ]
     ] ],
     [ "IsotropicDamage", "de/d68/class_isotropic_damage.html", [
+      [ "Clone", "de/d68/class_isotropic_damage.html#af3347ee32369649dde3486b7a7dc97f2", null ],
       [ "IsotropicDamage", "de/d68/class_isotropic_damage.html#aa5a7cf97a7c7b487e984fd62907fe4d6", null ],
       [ "clear_status", "de/d68/class_isotropic_damage.html#a094cadd6a90d3113a77b8f0995da0ad7", null ],
       [ "commit_status", "de/d68/class_isotropic_damage.html#ad790838bcc7fc6ab2431d136f17da686", null ],
@@ -145,8 +139,7 @@ var group___material_3_d =
     [ "LinearDamage", "d6/dc4/class_linear_damage.html", [
       [ "LinearDamage", "d6/dc4/class_linear_damage.html#a1afbcc13203f8029ac49535806e251fc", null ],
       [ "compute_damage", "d6/dc4/class_linear_damage.html#a52c7744ec6610325a58639d34de3782a", null ],
-      [ "initialize", "d6/dc4/class_linear_damage.html#aa0f10a1d58b6b82bbf019bd70e186053", null ],
-      [ "unique_copy", "d6/dc4/class_linear_damage.html#a5efa936c47ba31bf95b1fc5d851a64a4", null ]
+      [ "initialize", "d6/dc4/class_linear_damage.html#aa0f10a1d58b6b82bbf019bd70e186053", null ]
     ] ],
     [ "DataBilinearDP", "d5/d7c/struct_data_bilinear_d_p.html", [
       [ "cohesion", "d5/d7c/struct_data_bilinear_d_p.html#a2e67eeef89537af388324dd001db2d9b", null ],
@@ -155,14 +148,12 @@ var group___material_3_d =
     ] ],
     [ "BilinearDP", "d4/d42/class_bilinear_d_p.html", [
       [ "BilinearDP", "d4/d42/class_bilinear_d_p.html#aa67ddc495b23ecf469c549f15b3b8cb0", null ],
-      [ "print", "d4/d42/class_bilinear_d_p.html#a1d27c353b1d36d0b2745ca93956e9ed1", null ],
-      [ "unique_copy", "d4/d42/class_bilinear_d_p.html#a2cc5b80100867ce2474f520d7b839cfb", null ]
+      [ "print", "d4/d42/class_bilinear_d_p.html#a1d27c353b1d36d0b2745ca93956e9ed1", null ]
     ] ],
     [ "CustomDP", "d1/d95/class_custom_d_p.html", [
       [ "CustomDP", "d1/d95/class_custom_d_p.html#a0a76f4d5354e7b07918fa6f5ec63b396", null ],
       [ "initialize", "d1/d95/class_custom_d_p.html#a2b9127259ac05cfe7b2d8586d369278a", null ],
-      [ "print", "d1/d95/class_custom_d_p.html#a92dc09214f659829cee9c5bf2d8783bb", null ],
-      [ "unique_copy", "d1/d95/class_custom_d_p.html#a5a560e0b280351a8ff9e61dca787f957", null ]
+      [ "print", "d1/d95/class_custom_d_p.html#a92dc09214f659829cee9c5bf2d8783bb", null ]
     ] ],
     [ "DataExpDP", "d4/d4d/struct_data_exp_d_p.html", [
       [ "a", "d4/d4d/struct_data_exp_d_p.html#a43e6a0288cb1ec66568ebcb914dc9a42", null ],
@@ -171,8 +162,7 @@ var group___material_3_d =
     ] ],
     [ "ExpDP", "d0/d64/class_exp_d_p.html", [
       [ "ExpDP", "d0/d64/class_exp_d_p.html#a6320c81c4d92c0481b851de058a40910", null ],
-      [ "print", "d0/d64/class_exp_d_p.html#a267b06eae3e0536c145c803c4ffdd4fd", null ],
-      [ "unique_copy", "d0/d64/class_exp_d_p.html#a98e043ed205410038f577e40d75b24cb", null ]
+      [ "print", "d0/d64/class_exp_d_p.html#a267b06eae3e0536c145c803c4ffdd4fd", null ]
     ] ],
     [ "DataNonlinearDruckerPrager", "d4/d61/struct_data_nonlinear_drucker_prager.html", [
       [ "elastic_modulus", "d4/d61/struct_data_nonlinear_drucker_prager.html#a52209257428fc05cb90595c4d93979cd", null ],
@@ -182,6 +172,7 @@ var group___material_3_d =
       [ "xi", "d4/d61/struct_data_nonlinear_drucker_prager.html#a9ba9772f43e0f6d4d8cc578c55359960", null ]
     ] ],
     [ "NonlinearDruckerPrager", "d2/dbe/class_nonlinear_drucker_prager.html", [
+      [ "Clone", "d2/dbe/class_nonlinear_drucker_prager.html#afcd296804e37312d2e05de59396221b7", null ],
       [ "NonlinearDruckerPrager", "d2/dbe/class_nonlinear_drucker_prager.html#aca158d79d09225f34c80f5396a1b1761", null ],
       [ "get", "d2/dbe/class_nonlinear_drucker_prager.html#a389a46bed3deaab0ced65c55a0c85395", null ],
       [ "initialize", "d2/dbe/class_nonlinear_drucker_prager.html#aa529a8a73830fdae9ecc501f30f258e4", null ],
@@ -199,7 +190,6 @@ var group___material_3_d =
       [ "get", "d0/dad/class_blatz_ko.html#a7496f4280fb5a00e901d798d676ec71d", null ],
       [ "initialize", "d0/dad/class_blatz_ko.html#ae697deef745454a1dbb14a57173b527f", null ],
       [ "print", "d0/dad/class_blatz_ko.html#ab21c5c8d0b85ac0d04edaf76d49d3155", null ],
-      [ "unique_copy", "d0/dad/class_blatz_ko.html#a1d984442d1d22a81024207d174379ae4", null ],
       [ "update_trial_status", "d0/dad/class_blatz_ko.html#ab0358470a997a472af8ad602604195a0", null ]
     ] ],
     [ "DataIsotropicElastic3D", "d3/d0e/struct_data_isotropic_elastic3_d.html", [
@@ -214,10 +204,10 @@ var group___material_3_d =
       [ "initialize", "d2/dcf/class_isotropic_elastic3_d.html#adc879ead02a7f7005f8d177979c528b5", null ],
       [ "print", "d2/dcf/class_isotropic_elastic3_d.html#a9753bdcaa5c2e1ac5260a31e44e1e807", null ],
       [ "reset_status", "d2/dcf/class_isotropic_elastic3_d.html#ad4af01e0fc055e801c39e0a36d69b512", null ],
-      [ "unique_copy", "d2/dcf/class_isotropic_elastic3_d.html#ad21c1a775ad41d0c67377ad73dbd187a", null ],
       [ "update_trial_status", "d2/dcf/class_isotropic_elastic3_d.html#a958400eef1728aa04fc32594974f0e76", null ]
     ] ],
     [ "IsotropicNonlinearElastic3D", "d8/d75/class_isotropic_nonlinear_elastic3_d.html", [
+      [ "Clone", "d8/d75/class_isotropic_nonlinear_elastic3_d.html#acbe52e88f3d1b6d5181f9c06733bfaa3", null ],
       [ "IsotropicNonlinearElastic3D", "d8/d75/class_isotropic_nonlinear_elastic3_d.html#a2b4c69f0cd5b9075599bfcf5dd7cf933", null ],
       [ "initialize", "d8/d75/class_isotropic_nonlinear_elastic3_d.html#a7e82da8bbc7d697eff6c1cebabb09578", null ],
       [ "print", "d8/d75/class_isotropic_nonlinear_elastic3_d.html#ae2ea7aadada769985ca28b3a49458254", null ],
@@ -232,7 +222,6 @@ var group___material_3_d =
       [ "MooneyRivlin", "de/da3/class_mooney_rivlin.html#aa467f4b168e98ba9d4d18c9f21077020", null ],
       [ "initialize", "de/da3/class_mooney_rivlin.html#a1b06e496fbc32879fe17f8006839d3d4", null ],
       [ "print", "de/da3/class_mooney_rivlin.html#ad5a1b5c6cee248ce0c5c3c209f2ffd4e", null ],
-      [ "unique_copy", "de/da3/class_mooney_rivlin.html#a99168e1fa385d2c2c8544cb633a2f749", null ],
       [ "update_trial_status", "de/da3/class_mooney_rivlin.html#a6c9b06557f71d8b8f74387fa6e53ed0a", null ]
     ] ],
     [ "DataNLE3D01", "d4/dca/struct_data_n_l_e3_d01.html", [
@@ -242,8 +231,7 @@ var group___material_3_d =
       [ "ref_stress", "d4/dca/struct_data_n_l_e3_d01.html#a1808b18bccebbab5231bcbb6a225c304", null ]
     ] ],
     [ "NLE3D01", "dd/dac/class_n_l_e3_d01.html", [
-      [ "NLE3D01", "dd/dac/class_n_l_e3_d01.html#adbd9157da1a7e18f7f2307de67ee3118", null ],
-      [ "unique_copy", "dd/dac/class_n_l_e3_d01.html#a9c001ca819f56d23bccc4958c1d8f890", null ]
+      [ "NLE3D01", "dd/dac/class_n_l_e3_d01.html#adbd9157da1a7e18f7f2307de67ee3118", null ]
     ] ],
     [ "OrthotropicElastic3D", "da/d73/class_orthotropic_elastic3_d.html", [
       [ "OrthotropicElastic3D", "da/d73/class_orthotropic_elastic3_d.html#abec763535848c10dee41cacead914cf9", null ],
@@ -252,7 +240,6 @@ var group___material_3_d =
       [ "initialize", "da/d73/class_orthotropic_elastic3_d.html#a53ebce472e1f9424541e03e471c4e6a6", null ],
       [ "print", "da/d73/class_orthotropic_elastic3_d.html#aa693c5c8c263b9f88fcec71170439def", null ],
       [ "reset_status", "da/d73/class_orthotropic_elastic3_d.html#a1e05aa90666ec81c96cb3984d5ffe773", null ],
-      [ "unique_copy", "da/d73/class_orthotropic_elastic3_d.html#aae46ff401c2673cac0f189c75ff94178", null ],
       [ "update_trial_status", "da/d73/class_orthotropic_elastic3_d.html#aa4b4896fb831cd3cb634be9f0e930469", null ]
     ] ],
     [ "DataYeoh", "d7/dd2/struct_data_yeoh.html", [
@@ -263,10 +250,10 @@ var group___material_3_d =
       [ "Yeoh", "d1/db3/class_yeoh.html#a539778590c96ee712e72569b2b337cce", null ],
       [ "initialize", "d1/db3/class_yeoh.html#aec2eed31105b2ae6af40a90d8c299fd1", null ],
       [ "print", "d1/db3/class_yeoh.html#a617e8ca768084c0e8a21177002828622", null ],
-      [ "unique_copy", "d1/db3/class_yeoh.html#a9724cc3124aef6d8297e063579aa15c2", null ],
       [ "update_trial_status", "d1/db3/class_yeoh.html#a616625bcba3385ebe25557a1557c5291", null ]
     ] ],
     [ "Material3D", "d7/d42/class_material3_d.html", [
+      [ "Clone", "d7/d42/class_material3_d.html#abf060becb125d3c9be9642e3f3cd8366", null ],
       [ "Material3D", "d7/d42/class_material3_d.html#a28c774a901d8aa7b71fccc6f6a431602", null ],
       [ "clear_status", "d7/d42/class_material3_d.html#a9d1ebb1ce961972970e832e745443fdd", null ],
       [ "commit_status", "d7/d42/class_material3_d.html#aa170bbfdba4975048da0138fd3e31df4", null ],
@@ -274,6 +261,7 @@ var group___material_3_d =
       [ "reset_status", "d7/d42/class_material3_d.html#a3a580226862694b58af3b7cd181f70f1", null ]
     ] ],
     [ "NonlocalMaterial3D", "d2/da2/class_nonlocal_material3_d.html", [
+      [ "Clone", "d2/da2/class_nonlocal_material3_d.html#a0c2cc8fbd0057af96d06cb0e9a335a58", null ],
       [ "NonlocalMaterial3D", "d2/da2/class_nonlocal_material3_d.html#ab1761bbdce57b6716833aa162d6cc2e0", null ],
       [ "clear_status", "d2/da2/class_nonlocal_material3_d.html#a735db7d6f0780090253b606c27750a95", null ],
       [ "commit_status", "d2/da2/class_nonlocal_material3_d.html#a2f7350bca1055e6055f2b9a8accfb51f", null ],
@@ -297,7 +285,6 @@ var group___material_3_d =
       [ "initialize", "d8/d1b/class_nonlocal_bilinear_j2.html#aa6ed4b2a24454f1f0735468b65a58293", null ],
       [ "nonlocal_size", "d8/d1b/class_nonlocal_bilinear_j2.html#a72c8dc7ad96446d54eb8ecf1713f4d6d", null ],
       [ "print", "d8/d1b/class_nonlocal_bilinear_j2.html#a8379ff6519c364e5ef13d779982bef24", null ],
-      [ "unique_copy", "d8/d1b/class_nonlocal_bilinear_j2.html#ab7f235ca8510acbda29d38af8d53f5ea", null ],
       [ "update_trial_status", "d8/d1b/class_nonlocal_bilinear_j2.html#ad5aa632eb1dcfea572bb801dc45184b2", null ]
     ] ],
     [ "DataNonlocalIsotropicElastic3D", "d4/df7/struct_data_nonlocal_isotropic_elastic3_d.html", [
@@ -319,50 +306,47 @@ var group___material_3_d =
       [ "initialize", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a4953407f6897283819d58152b5fd809a", null ],
       [ "nonlocal_size", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a2197e2aa478e6af1332761c887c435e0", null ],
       [ "print", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a1f339a121b33c3c88cbc80a29ba1ad95", null ],
-      [ "unique_copy", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a0e03558dd19b9b862b3a35c0c2bc0994", null ],
       [ "update_trial_status", "d7/d21/class_nonlocal_isotropic_elastic3_d.html#a032da7ec20f9a56bf09b89857dca1f6c", null ]
     ] ],
     [ "DataBilinearOrthotropic", "dd/d09/struct_data_bilinear_orthotropic.html", [
       [ "hardening_modulus", "dd/d09/struct_data_bilinear_orthotropic.html#a09197998fd825cad0ffc6f664ac35a59", null ]
     ] ],
     [ "BilinearOrthotropic", "d4/dbb/class_bilinear_orthotropic.html", [
+      [ "Clone", "d4/dbb/class_bilinear_orthotropic.html#a0f6ac0403ce2dceadbb2fdccc38fe753", null ],
       [ "BilinearOrthotropic", "d4/dbb/class_bilinear_orthotropic.html#a032f4f382e7c4f79b8ad10bc6d30ac77", null ]
     ] ],
     [ "BilinearHoffman", "d1/d5f/class_bilinear_hoffman.html", [
-      [ "BilinearHoffman", "d1/d5f/class_bilinear_hoffman.html#a892ec5a04811423652780c168871ae05", null ],
-      [ "unique_copy", "d1/d5f/class_bilinear_hoffman.html#ae167e16b6dfdf699f02429c0ac6defea", null ]
+      [ "Clone", "d1/d5f/class_bilinear_hoffman.html#aee8473c7118faebadd43588c5a7a0431", null ],
+      [ "BilinearHoffman", "d1/d5f/class_bilinear_hoffman.html#a892ec5a04811423652780c168871ae05", null ]
     ] ],
     [ "BilinearTsaiWu", "d4/d4e/class_bilinear_tsai_wu.html", [
-      [ "BilinearTsaiWu", "d4/d4e/class_bilinear_tsai_wu.html#a5a7b8c386cb8ccf7b6756d701f705d5c", null ],
-      [ "unique_copy", "d4/d4e/class_bilinear_tsai_wu.html#a44f6bb79acd611193e81f6f577e085dd", null ]
+      [ "BilinearTsaiWu", "d4/d4e/class_bilinear_tsai_wu.html#a5a7b8c386cb8ccf7b6756d701f705d5c", null ]
     ] ],
     [ "CustomOrthotropic", "d8/dd0/class_custom_orthotropic.html", [
+      [ "Clone", "d8/dd0/class_custom_orthotropic.html#abc1a4c77dafbc801f597d3c9583b684a", null ],
       [ "CustomOrthotropic", "d8/dd0/class_custom_orthotropic.html#ac14ae2c642a962e7554f26be71fe480e", null ],
       [ "initialize", "d8/dd0/class_custom_orthotropic.html#ac158a02396b348952b80c94eac397cf8", null ],
       [ "print", "d8/dd0/class_custom_orthotropic.html#a40a80bcc673dfeebab52fba47fecb2ce", null ]
     ] ],
     [ "CustomHoffman", "d9/d84/class_custom_hoffman.html", [
-      [ "CustomHoffman", "d9/d84/class_custom_hoffman.html#a672e9ea7c8fb0726a75d827e3e181c9d", null ],
-      [ "unique_copy", "d9/d84/class_custom_hoffman.html#a550e6ca678a2bb00e480e4064cb02fc2", null ]
+      [ "CustomHoffman", "d9/d84/class_custom_hoffman.html#a672e9ea7c8fb0726a75d827e3e181c9d", null ]
     ] ],
     [ "CustomTsaiWu", "df/d63/class_custom_tsai_wu.html", [
-      [ "CustomTsaiWu", "df/d63/class_custom_tsai_wu.html#a390169023955eab780ea56f6c5fcb0fe", null ],
-      [ "unique_copy", "df/d63/class_custom_tsai_wu.html#acf9d11d14ffcb20570d47c78c0123b35", null ]
+      [ "CustomTsaiWu", "df/d63/class_custom_tsai_wu.html#a390169023955eab780ea56f6c5fcb0fe", null ]
     ] ],
     [ "DataExpOrthotropic", "d9/de0/struct_data_exp_orthotropic.html", [
       [ "a", "d9/de0/struct_data_exp_orthotropic.html#a982176c7293242980d9252b047392aad", null ],
       [ "b", "d9/de0/struct_data_exp_orthotropic.html#ac8f1ce602ba29ee3708956cc66befacb", null ]
     ] ],
     [ "ExpOrthotropic", "da/d82/class_exp_orthotropic.html", [
+      [ "Clone", "da/d82/class_exp_orthotropic.html#afcdf7266dc1a6a5c3ea671bf18270b83", null ],
       [ "ExpOrthotropic", "da/d82/class_exp_orthotropic.html#a543a89905ac99b604fa545f06b3a6c53", null ]
     ] ],
     [ "ExpHoffman", "db/d1b/class_exp_hoffman.html", [
-      [ "ExpHoffman", "db/d1b/class_exp_hoffman.html#a28512aa6e9e5fedb7afa34b90332a365", null ],
-      [ "unique_copy", "db/d1b/class_exp_hoffman.html#a64fc542477990d5998a15edebb9f6c67", null ]
+      [ "ExpHoffman", "db/d1b/class_exp_hoffman.html#a28512aa6e9e5fedb7afa34b90332a365", null ]
     ] ],
     [ "ExpTsaiWu", "dd/d02/class_exp_tsai_wu.html", [
-      [ "ExpTsaiWu", "dd/d02/class_exp_tsai_wu.html#aab42725fd7290ca476613cbee4434888", null ],
-      [ "unique_copy", "dd/d02/class_exp_tsai_wu.html#a9ac8849e78810b01802b17a48248853d", null ]
+      [ "ExpTsaiWu", "dd/d02/class_exp_tsai_wu.html#aab42725fd7290ca476613cbee4434888", null ]
     ] ],
     [ "DataNonlinearOrthotropic", "dd/ddd/struct_data_nonlinear_orthotropic.html", [
       [ "modulus", "dd/ddd/struct_data_nonlinear_orthotropic.html#afc2e7f0cff8e35afdc94f51e4611e144", null ],
@@ -395,7 +379,6 @@ var group___material_3_d =
       [ "initialize", "dd/d13/class_timber_p_d.html#a109defa1b9e03cb4c4519f3e17b94c5f", null ],
       [ "print", "dd/d13/class_timber_p_d.html#abe416b5b4403cc6a69ca46c5ce21b615", null ],
       [ "record", "dd/d13/class_timber_p_d.html#a362388a92ad99dbe1111489094e03355", null ],
-      [ "unique_copy", "dd/d13/class_timber_p_d.html#a7b8718f9af603bfd0dc951948bdd94e4", null ],
       [ "update_trial_status", "dd/d13/class_timber_p_d.html#afabfd0200bc96cb582c7a9336bb4f32a", null ]
     ] ],
     [ "DataYLD0418P", "d2/d8e/struct_data_y_l_d0418_p.html", [
@@ -416,7 +399,6 @@ var group___material_3_d =
       [ "YLD0418P", "d2/d69/class_y_l_d0418_p.html#af777dba18ebabd4007c6ea07b4501db4", null ],
       [ "initialize", "d2/d69/class_y_l_d0418_p.html#a02fc8bc5acd1ec5dea5a25341c1c2af3", null ],
       [ "print", "d2/d69/class_y_l_d0418_p.html#a2cb6a17815ce85c5bc5497c30905edf2", null ],
-      [ "unique_copy", "d2/d69/class_y_l_d0418_p.html#ab18c724f08c4fab803e1b2ad07b1085c", null ],
       [ "update_trial_status", "d2/d69/class_y_l_d0418_p.html#aa6db9eec17341b07891e4286decafd75", null ]
     ] ],
     [ "DataDafaliasManzari", "de/d38/struct_data_dafalias_manzari.html", [
@@ -443,7 +425,6 @@ var group___material_3_d =
       [ "get", "d6/de0/class_dafalias_manzari.html#a1de17b8bde634552117fa80a510b5f1c", null ],
       [ "initialize", "d6/de0/class_dafalias_manzari.html#af9247c5d4bce957a5a417dfe286c1866", null ],
       [ "print", "d6/de0/class_dafalias_manzari.html#a1a686449be13e056093e5ba33a81836a", null ],
-      [ "unique_copy", "d6/de0/class_dafalias_manzari.html#a466ceaf3eb3c5ba651149e00b7354986", null ],
       [ "update_trial_status", "d6/de0/class_dafalias_manzari.html#a77a82b737eafab2859941e22cad015a7", null ]
     ] ],
     [ "DataSimpleSand", "d9/d3f/struct_data_simple_sand.html", [
@@ -465,7 +446,6 @@ var group___material_3_d =
       [ "get", "de/d26/class_simple_sand.html#af255e0e431e86f04860fa7fb52077977", null ],
       [ "initialize", "de/d26/class_simple_sand.html#a9d1743cf5d13131793521e3fa2524327", null ],
       [ "print", "de/d26/class_simple_sand.html#a017e5c022fb37c4f80904c208c55dfab", null ],
-      [ "unique_copy", "de/d26/class_simple_sand.html#a97ec1d4a835704a5bebfaed32fd51a10", null ],
       [ "update_trial_status", "de/d26/class_simple_sand.html#a8157e10cf03876250514d822ff8afe12", null ]
     ] ],
     [ "DataArmstrongFrederick", "d9/deb/struct_data_armstrong_frederick.html", [
@@ -483,7 +463,6 @@ var group___material_3_d =
       [ "get", "d5/d60/class_armstrong_frederick.html#a9d2cba265e319553768a1fd9ab29afec", null ],
       [ "initialize", "d5/d60/class_armstrong_frederick.html#a5ba4eb48c084b7ebf7857c85aeaf30bb", null ],
       [ "print", "d5/d60/class_armstrong_frederick.html#a70186f92ec7126327e1d5c9a98df0eb9", null ],
-      [ "unique_copy", "d5/d60/class_armstrong_frederick.html#a41b8678bcdfba16e895efd1843799ff0", null ],
       [ "update_trial_status", "d5/d60/class_armstrong_frederick.html#aeff41b136117c1f01d41ff427e102e65", null ]
     ] ],
     [ "DataBalloon", "d2/df5/struct_data_balloon.html", [
@@ -506,7 +485,6 @@ var group___material_3_d =
       [ "Balloon", "d2/d24/class_balloon.html#a594f5a314f9188369daeb1d59ac29a67", null ],
       [ "initialize", "d2/d24/class_balloon.html#ad8f231e2f86268936ea9145083fa9bf9", null ],
       [ "print", "d2/d24/class_balloon.html#a70d183b6f386f03e353241d1781a43a7", null ],
-      [ "unique_copy", "d2/d24/class_balloon.html#a095b9dce3b797e9b011d891fd4c4c2ba", null ],
       [ "update_trial_status", "d2/d24/class_balloon.html#a69486045a4ff514e5150933d7b6c7103", null ]
     ] ],
     [ "BalloonBuffer", "df/d02/class_balloon_buffer.html", [
@@ -542,7 +520,6 @@ var group___material_3_d =
       [ "get", "d3/d0e/class_bilinear_j2.html#abf4dbbecde4d1de3373780484355ca7d", null ],
       [ "initialize", "d3/d0e/class_bilinear_j2.html#a7916b9fa904719b25d549f8c79a66a65", null ],
       [ "print", "d3/d0e/class_bilinear_j2.html#a6537ea7375c60b1fb901ed5f5c12ae79", null ],
-      [ "unique_copy", "d3/d0e/class_bilinear_j2.html#a569c5a2643eff843ff6b1f9dd64d8408", null ],
       [ "update_trial_status", "d3/d0e/class_bilinear_j2.html#a26c8f7298bf8cd7ae0acc7e712264c0d", null ]
     ] ],
     [ "DataBilinearPeric", "d1/d49/struct_data_bilinear_peric.html", [
@@ -550,20 +527,17 @@ var group___material_3_d =
       [ "yield_stress", "d1/d49/struct_data_bilinear_peric.html#a0377021f35e8ef2d3b00605ce3967a5b", null ]
     ] ],
     [ "BilinearPeric", "d7/dc8/class_bilinear_peric.html", [
-      [ "BilinearPeric", "d7/dc8/class_bilinear_peric.html#a48115e92a11af53bb63927f21abda5ec", null ],
-      [ "unique_copy", "d7/dc8/class_bilinear_peric.html#ae7d29af4115d507de04ccd1ea96ff107", null ]
+      [ "BilinearPeric", "d7/dc8/class_bilinear_peric.html#a48115e92a11af53bb63927f21abda5ec", null ]
     ] ],
     [ "CustomGurson", "de/d4b/class_custom_gurson.html", [
       [ "CustomGurson", "de/d4b/class_custom_gurson.html#a920c25899bd62292d3a24ec71a6ac5d3", null ],
       [ "initialize", "de/d4b/class_custom_gurson.html#a9b4569f74f0f7f647df391164c952cbe", null ],
-      [ "print", "de/d4b/class_custom_gurson.html#ad5fe65e38992baf8ce1921f8bc41fe8b", null ],
-      [ "unique_copy", "de/d4b/class_custom_gurson.html#ab6acf212273cf4c307517f3ab4f4d2f5", null ]
+      [ "print", "de/d4b/class_custom_gurson.html#ad5fe65e38992baf8ce1921f8bc41fe8b", null ]
     ] ],
     [ "CustomJ2", "dc/dcb/class_custom_j2.html", [
       [ "CustomJ2", "dc/dcb/class_custom_j2.html#ad1ba3a2b1e25c37b709a71097e96e4f3", null ],
       [ "initialize", "dc/dcb/class_custom_j2.html#af331cdda9a652cfaa5ce9b3092e5b7f7", null ],
-      [ "print", "dc/dcb/class_custom_j2.html#a0c1de1c28c9ebb834759321a8337d9d3", null ],
-      [ "unique_copy", "dc/dcb/class_custom_j2.html#a96c83e683769415c5c099a20c79467ff", null ]
+      [ "print", "dc/dcb/class_custom_j2.html#a0c1de1c28c9ebb834759321a8337d9d3", null ]
     ] ],
     [ "DataExpGurson", "d3/d8f/struct_data_exp_gurson.html", [
       [ "n", "d3/d8f/struct_data_exp_gurson.html#ad303923459f3cb7b2773ae182de94700", null ],
@@ -571,8 +545,7 @@ var group___material_3_d =
     ] ],
     [ "ExpGurson", "dd/d26/class_exp_gurson.html", [
       [ "ExpGurson", "dd/d26/class_exp_gurson.html#a8fe8855af2610fecc06f7658e9139c25", null ],
-      [ "print", "dd/d26/class_exp_gurson.html#a1b3b42ccceb1d2f5fb42962c4a90dd08", null ],
-      [ "unique_copy", "dd/d26/class_exp_gurson.html#a11e34b1ab93bd8d5680a5893303b090d", null ]
+      [ "print", "dd/d26/class_exp_gurson.html#a1b3b42ccceb1d2f5fb42962c4a90dd08", null ]
     ] ],
     [ "DataExpJ2", "dd/dba/struct_data_exp_j2.html", [
       [ "a", "dd/dba/struct_data_exp_j2.html#a7356938b507b24d9f361277486c8349b", null ],
@@ -581,13 +554,11 @@ var group___material_3_d =
     ] ],
     [ "ExpJ2", "d8/df1/class_exp_j2.html", [
       [ "ExpJ2", "d8/df1/class_exp_j2.html#ad41c0a5db8d6ec9a9c7f8922bb1af9b5", null ],
-      [ "print", "d8/df1/class_exp_j2.html#a47509ae11bf1e66b9ffb84498c9ca03e", null ],
-      [ "unique_copy", "d8/df1/class_exp_j2.html#abe8f3ae6cdbda8ddd61afe61f891330a", null ]
+      [ "print", "d8/df1/class_exp_j2.html#a47509ae11bf1e66b9ffb84498c9ca03e", null ]
     ] ],
     [ "MultilinearJ2", "df/d66/class_multilinear_j2.html", [
       [ "MultilinearJ2", "df/d66/class_multilinear_j2.html#ab011c3bd7afad23664f8068141d6c606", null ],
-      [ "print", "df/d66/class_multilinear_j2.html#af613495220a332c2ee2e0354a099b157", null ],
-      [ "unique_copy", "df/d66/class_multilinear_j2.html#a147c6adf862ca8e21c59fc7d3f569451", null ]
+      [ "print", "df/d66/class_multilinear_j2.html#af613495220a332c2ee2e0354a099b157", null ]
     ] ],
     [ "DataNonlinearGurson", "d1/df4/struct_data_nonlinear_gurson.html", [
       [ "elastic_modulus", "d1/df4/struct_data_nonlinear_gurson.html#afd5d847e220748b9ae42326813e8c21b", null ],
@@ -599,6 +570,7 @@ var group___material_3_d =
       [ "sn", "d1/df4/struct_data_nonlinear_gurson.html#aea07f96285c2a3bd74c5c6f90c8d8c15", null ]
     ] ],
     [ "NonlinearGurson", "d1/dd0/class_nonlinear_gurson.html", [
+      [ "Clone", "d1/dd0/class_nonlinear_gurson.html#a4509f2f4c7f492c66e04fde5c6aa93f8", null ],
       [ "NonlinearGurson", "d1/dd0/class_nonlinear_gurson.html#a7d41be101a1d0effeaa85a7d05f9ffaf", null ],
       [ "get", "d1/dd0/class_nonlinear_gurson.html#a4c1a75ec027edf0ad56e4f39b1218c79", null ],
       [ "initialize", "d1/dd0/class_nonlinear_gurson.html#acdd9b51bc5902bf6045affc48abd4251", null ],
@@ -611,6 +583,7 @@ var group___material_3_d =
       [ "poissons_ratio", "d3/ddc/struct_data_nonlinear_j2.html#aabb028437c86f879910d1c7e109a8f84", null ]
     ] ],
     [ "NonlinearJ2", "de/d54/class_nonlinear_j2.html", [
+      [ "Clone", "de/d54/class_nonlinear_j2.html#a0fecaa939824e07eced3aaa6f646c97e", null ],
       [ "NonlinearJ2", "de/d54/class_nonlinear_j2.html#ad96b38fa600cb823cc16189516695a7f", null ],
       [ "get", "de/d54/class_nonlinear_j2.html#a1c37ab17829edfd6e7f3a3213071fdcc", null ],
       [ "initialize", "de/d54/class_nonlinear_j2.html#ab3bd52be8a4c60f5906aa76b1efaa4bf", null ],
@@ -624,6 +597,7 @@ var group___material_3_d =
       [ "poissons_ratio", "de/dd1/struct_data_nonlinear_peric.html#a0f1588b745323bf36c16208c3d2e932f", null ]
     ] ],
     [ "NonlinearPeric", "d0/d51/class_nonlinear_peric.html", [
+      [ "Clone", "d0/d51/class_nonlinear_peric.html#ac17c23ba5b170fbaea63c87c644d2b0a", null ],
       [ "NonlinearPeric", "d0/d51/class_nonlinear_peric.html#a6c1df71b6381d0e735b477f0fb740095", null ],
       [ "get", "d0/d51/class_nonlinear_peric.html#a136099286ab4321b1d0811d7787ac1e0", null ],
       [ "initialize", "d0/d51/class_nonlinear_peric.html#a3a16129fe74862e60b6481e4d8f30b91", null ],
@@ -635,8 +609,7 @@ var group___material_3_d =
     ] ],
     [ "PolyJ2", "dd/d53/class_poly_j2.html", [
       [ "PolyJ2", "dd/d53/class_poly_j2.html#a0d6f14d93b8149e06669fa2b37f34cfd", null ],
-      [ "print", "dd/d53/class_poly_j2.html#afcd61409cc9314d007d7ec7291f772cd", null ],
-      [ "unique_copy", "dd/d53/class_poly_j2.html#a161117344c8118a1e20f80267f010d4c", null ]
+      [ "print", "dd/d53/class_poly_j2.html#afcd61409cc9314d007d7ec7291f772cd", null ]
     ] ],
     [ "DataSubloading", "d5/d0e/struct_data_subloading.html", [
       [ "b", "d5/d0e/struct_data_subloading.html#a8fc1cfaf22d37f7edd942d667b6b1412", null ],
@@ -651,7 +624,6 @@ var group___material_3_d =
       [ "Subloading", "d2/d04/class_subloading.html#a4c9c1d138a24d0a374096e47ea290f74", null ],
       [ "initialize", "d2/d04/class_subloading.html#a21095d0e8853ca33f3b1d6459e361d4b", null ],
       [ "print", "d2/d04/class_subloading.html#a642a4ac7ca78cca4b59c4465fa8dd9af", null ],
-      [ "unique_copy", "d2/d04/class_subloading.html#a31f87734f25ebd0f43ce66a6ca4d363b", null ],
       [ "update_trial_status", "d2/d04/class_subloading.html#acc8fb0991147717c69e8ba0e6b9cbdb5", null ]
     ] ],
     [ "SubloadingBound", "d6/dc0/struct_subloading_bound.html", [
@@ -669,8 +641,7 @@ var group___material_3_d =
     ] ],
     [ "SubloadingBase", "d7/d3d/class_subloading_base.html", null ],
     [ "TableGurson", "d9/db0/class_table_gurson.html", [
-      [ "TableGurson", "d9/db0/class_table_gurson.html#a98cb84471a72d3100882855fbd3ee907", null ],
-      [ "unique_copy", "d9/db0/class_table_gurson.html#a576f9b54b3c2f4dd49fb0442e84cdd98", null ]
+      [ "TableGurson", "d9/db0/class_table_gurson.html#a98cb84471a72d3100882855fbd3ee907", null ]
     ] ],
     [ "DataVAFCRP", "df/d27/struct_data_v_a_f_c_r_p.html", [
       [ "a", "df/d27/struct_data_v_a_f_c_r_p.html#af95f5d4c5108ec707ce7fbc82d54385a", null ],
@@ -689,7 +660,6 @@ var group___material_3_d =
       [ "get", "d9/d6d/class_v_a_f_c_r_p.html#a38521ff2dbf6f69b4162eb9de21b66a6", null ],
       [ "initialize", "d9/d6d/class_v_a_f_c_r_p.html#aa593292147af72228afe2e0b78694773", null ],
       [ "print", "d9/d6d/class_v_a_f_c_r_p.html#a0cd185b3036dafbca4ff481bee451504", null ],
-      [ "unique_copy", "d9/d6d/class_v_a_f_c_r_p.html#a349a7f5f9909f538a7fbf4908869ba1d", null ],
       [ "update_trial_status", "d9/d6d/class_v_a_f_c_r_p.html#a3af6d79e775a611c8a9dc3cb2ad8084f", null ]
     ] ],
     [ "Rotation3D", "d8/dff/class_rotation3_d.html", [
@@ -701,7 +671,6 @@ var group___material_3_d =
       [ "initialize", "d8/dff/class_rotation3_d.html#abde6ad818c194a4f169ec0f84773d6c2", null ],
       [ "record", "d8/dff/class_rotation3_d.html#a227ce330a8f8c0acef929d1b738018c8", null ],
       [ "reset_status", "d8/dff/class_rotation3_d.html#a3bc5e70566f9266917a0fe2b69a818d6", null ],
-      [ "unique_copy", "d8/dff/class_rotation3_d.html#a16c6d65433236572b6127a00b772f491", null ],
       [ "update_trial_status", "d8/dff/class_rotation3_d.html#a2299cb720a4b2dba972d6f402f5666eb", null ]
     ] ],
     [ "Stacked", "d7/de9/class_stacked.html", [
@@ -712,10 +681,10 @@ var group___material_3_d =
       [ "print", "d7/de9/class_stacked.html#ae200fdcfe011184055ea8dec195f7b10", null ],
       [ "record", "d7/de9/class_stacked.html#a5b7978c580e4d16be43ae9eb6c00d1e3", null ],
       [ "reset_status", "d7/de9/class_stacked.html#ac12258d9b93549de496d8b85d458a0ae", null ],
-      [ "unique_copy", "d7/de9/class_stacked.html#a1518eb26ac01144c8fa65f28ccd67084", null ],
       [ "update_trial_status", "d7/de9/class_stacked.html#af15410f5c001dbb2fc39fa68de687c42", null ]
     ] ],
     [ "StressWrapper", "d7/da6/class_stress_wrapper.html", [
+      [ "Clone", "d7/da6/class_stress_wrapper.html#ac255839d6efcea522d395dc8a3dacdc9", null ],
       [ "StressWrapper", "d7/da6/class_stress_wrapper.html#a79fea8f0a398f7940db2cee336e12357", null ],
       [ "clear_status", "d7/da6/class_stress_wrapper.html#ad6b64e29256bea75f847a7e88d7c2ec9", null ],
       [ "commit_status", "d7/da6/class_stress_wrapper.html#a4f18f53630aafb3fa2485359800b41af", null ],
@@ -753,7 +722,6 @@ var group___material_3_d =
       [ "record", "d2/dda/class_substepping.html#a72c9d1f6b72e3840834f08242a5e80f8", null ],
       [ "reset_status", "d2/dda/class_substepping.html#a92e54bfb8debd82eeb679520919ec8bc", null ],
       [ "set_initial_history", "d2/dda/class_substepping.html#ac40512a1b0caffef31cd8f93afd57a65", null ],
-      [ "unique_copy", "d2/dda/class_substepping.html#a8cc80144a57f4e5906f803bdda99045e", null ],
       [ "update_trial_status", "d2/dda/class_substepping.html#a5163d23b8e35f479000c93282e40c88c", null ]
     ] ]
 ];

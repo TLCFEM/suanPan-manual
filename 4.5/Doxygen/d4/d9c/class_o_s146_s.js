@@ -8,6 +8,5 @@ var class_o_s146_s =
     [ "print", "d4/d9c/class_o_s146_s.html#a4fce311db039c80a4160bb1c3204bb4c", null ],
     [ "record", "d4/d9c/class_o_s146_s.html#abad2780b66e70811530e0a240564d8b4", null ],
     [ "reset_status", "d4/d9c/class_o_s146_s.html#a4868f76e1b62873ff0bd2de0b664df2e", null ],
-    [ "unique_copy", "d4/d9c/class_o_s146_s.html#aba3a329d17446855d04823bc9d6eb896", null ],
     [ "update_trial_status", "d4/d9c/class_o_s146_s.html#abb39abcb884df588c8c1afd7f44d22b5", null ]
 ];

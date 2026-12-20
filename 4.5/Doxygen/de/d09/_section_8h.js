@@ -1,5 +1,6 @@
 var _section_8h =
 [
+    [ "Section::Cloneable&lt; Derived, Base &gt;", "de/d45/class_section_1_1_cloneable.html", "de/d45/class_section_1_1_cloneable" ],
     [ "SectionType", "d3/dfd/group___section.html#ga348b2bebe2e04254356fa46d6ed23817", [
       [ "D0", "d3/dfd/group___section.html#gga348b2bebe2e04254356fa46d6ed23817a0e3e06c992d1ead056a6861bb46b28a8", null ],
       [ "D1", "d3/dfd/group___section.html#gga348b2bebe2e04254356fa46d6ed23817a4a4079e06eb2f7ba7a12821c7c58a3f6", null ],

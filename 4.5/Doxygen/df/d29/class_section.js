@@ -1,5 +1,7 @@
 var class_section =
 [
+    [ "Cloneable", "de/d45/class_section_1_1_cloneable.html", "de/d45/class_section_1_1_cloneable" ],
+    [ "Clone", "df/d29/class_section.html#a679bf7401060a141a581681ab67472a4", null ],
     [ "Section", "df/d29/class_section.html#a37636e9529e9e2a0a0415f8816fad819", null ],
     [ "clear_status", "df/d29/class_section.html#a252986256a78f185d9167fa9a076198b", null ],
     [ "commit_status", "df/d29/class_section.html#aaa8319ae076236262d4c1c54b3f0f5a0", null ],

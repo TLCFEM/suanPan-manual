@@ -42,22 +42,21 @@ var group___utility =
     [ "B2DC", "d9/d16/class_b2_d_c.html", [
       [ "is_nlgeom", "d9/d16/class_b2_d_c.html#a97f269a738f7a563e15dd84e69a6301c", null ],
       [ "to_global_geometry_mat", "d9/d16/class_b2_d_c.html#a212c242266a6cc0417e22b4210f4c750", null ],
-      [ "to_local_vec", "d9/d16/class_b2_d_c.html#ab2954397994ea7babb9332404e6ba3d4", null ],
-      [ "unique_copy", "d9/d16/class_b2_d_c.html#ae51218337cba6f93b59190e06193d8e9", null ]
+      [ "to_local_vec", "d9/d16/class_b2_d_c.html#ab2954397994ea7babb9332404e6ba3d4", null ]
     ] ],
     [ "B2DL", "d6/d93/class_b2_d_l.html", [
+      [ "Clone", "d6/d93/class_b2_d_l.html#a1d5611736b684c2433590381cc72a67b", null ],
       [ "form_trans_mat", "d6/d93/class_b2_d_l.html#aa13a4dc6a5bd6f4ba2038781e173a14b", null ],
-      [ "Orientation", "d6/d93/class_b2_d_l.html#acdea9b091a8d2a62a54935fd231598e7", null ],
       [ "to_global_mass_mat", "d6/d93/class_b2_d_l.html#a6396df6955322868618b27f86ebb7e0c", null ],
       [ "to_global_stiffness_mat", "d6/d93/class_b2_d_l.html#aaf0f1f1b7e068bb9694203ccf61190f0", null ],
       [ "to_global_vec", "d6/d93/class_b2_d_l.html#ae1d16fca66ba6c4f99f702231fbee897", null ],
       [ "to_local_vec", "d6/d93/class_b2_d_l.html#a8f46de8c0a393597ccd4eb2ae5bfb4de", null ],
       [ "type", "d6/d93/class_b2_d_l.html#aae4283b45f173b631f83f7abaf09b18b", null ],
-      [ "unique_copy", "d6/d93/class_b2_d_l.html#a79b9541fe50acb9bf18999b6a9a0d166", null ],
       [ "update_transformation", "d6/d93/class_b2_d_l.html#a4bea03206ddfa417951ff19744d71cae", null ],
       [ "trans_mat", "d6/d93/class_b2_d_l.html#ab846bf4044dcb6ec350d109e63603f87", null ]
     ] ],
     [ "B3DC", "df/dcf/class_b3_d_c.html", [
+      [ "Clone", "df/dcf/class_b3_d_c.html#ad6f63ac8b43d87d92de869f95c310989", null ],
       [ "clear_status", "df/dcf/class_b3_d_c.html#a8652c2e3e0afef513b9c9220e3351f08", null ],
       [ "commit_status", "df/dcf/class_b3_d_c.html#ab87a131e016bccdf4e74af5e7b1ff0a6", null ],
       [ "compute_a", "df/dcf/class_b3_d_c.html#a70269be75db0c72d6d26bf9427214cf5", null ],
@@ -77,7 +76,6 @@ var group___utility =
       [ "to_global_stiffness_mat", "df/dcf/class_b3_d_c.html#ae971017172b028be7ac9e4ebfae92a86", null ],
       [ "to_global_vec", "df/dcf/class_b3_d_c.html#afd57ddf870c74b9572fd8b16370f58c7", null ],
       [ "to_local_vec", "df/dcf/class_b3_d_c.html#ae6cf415aaa74076fb41f5e70e0d9e319", null ],
-      [ "unique_copy", "df/dcf/class_b3_d_c.html#a810779f19c834414ea474e2cc5eca145", null ],
       [ "update_direct_cosine", "df/dcf/class_b3_d_c.html#a3fca039a18c08b905762bc999c73442f", null ],
       [ "update_e", "df/dcf/class_b3_d_c.html#a1f3f1d6809d120c7f7f521c38b0431c1", null ],
       [ "update_theta", "df/dcf/class_b3_d_c.html#a34e47e6f23778aace46c8c8dc9a57f36", null ],
@@ -100,13 +98,12 @@ var group___utility =
       [ "trial_rotation", "df/dcf/class_b3_d_c.html#a2257800337788aa74e993dd1899a7b4a", null ]
     ] ],
     [ "B3DL", "d7/da8/class_b3_d_l.html", [
-      [ "Orientation", "d7/da8/class_b3_d_l.html#acdea9b091a8d2a62a54935fd231598e7", null ],
+      [ "Clone", "d7/da8/class_b3_d_l.html#ae1a9d3c132f8e6c050c76d3c862c3933", null ],
       [ "to_global_mass_mat", "d7/da8/class_b3_d_l.html#a2150b29ff407c68dd20210798d589d67", null ],
       [ "to_global_stiffness_mat", "d7/da8/class_b3_d_l.html#a3004e3ae4552e9dd1eb9164ad343a860", null ],
       [ "to_global_vec", "d7/da8/class_b3_d_l.html#a21c2d3195533cbadcba008e2190f6e59", null ],
       [ "to_local_vec", "d7/da8/class_b3_d_l.html#aa35c45fcdd60ac486e3fddbfff8912e2", null ],
       [ "type", "d7/da8/class_b3_d_l.html#abef40417590315de98381a2960225f4a", null ],
-      [ "unique_copy", "d7/da8/class_b3_d_l.html#ab0ae30c05ee75b5eef5175baf652d176", null ],
       [ "update_transformation", "d7/da8/class_b3_d_l.html#ad90388a50785eb29338ddb72e80a7d24", null ]
     ] ],
     [ "B3DOSC", "da/dd7/class_b3_d_o_s_c.html", [
@@ -115,7 +112,6 @@ var group___utility =
       [ "to_global_geometry_mat", "da/dd7/class_b3_d_o_s_c.html#a4ff3917eb5b5e66be9453b2d07708949", null ],
       [ "to_local_vec", "da/dd7/class_b3_d_o_s_c.html#aa04f0e8085d126043d65bffb3d82a285", null ],
       [ "type", "da/dd7/class_b3_d_o_s_c.html#a7b30ac51b9e4677b3d21e119e2bf2ef4", null ],
-      [ "unique_copy", "da/dd7/class_b3_d_o_s_c.html#a8c93156ef28f6c278c7e024fb9510d1d", null ],
       [ "update_transformation", "da/dd7/class_b3_d_o_s_c.html#ac11e8a63b245fab0ca66cae5d59e72af", null ]
     ] ],
     [ "B3DOSL", "dd/dba/class_b3_d_o_s_l.html", [
@@ -123,8 +119,7 @@ var group___utility =
       [ "to_global_stiffness_mat", "dd/dba/class_b3_d_o_s_l.html#a78ca873b9dc8bec1092317318f6eb854", null ],
       [ "to_global_vec", "dd/dba/class_b3_d_o_s_l.html#a1e96063b606ed5fb3275c0926d379a73", null ],
       [ "to_local_vec", "dd/dba/class_b3_d_o_s_l.html#a69139fd15a226342d76666caee03a44e", null ],
-      [ "type", "dd/dba/class_b3_d_o_s_l.html#adfa575ae5d47d1c7aac1db4dfcca3d2b", null ],
-      [ "unique_copy", "dd/dba/class_b3_d_o_s_l.html#aad8516126dd16fbb2a52b0ab8f2a981e", null ]
+      [ "type", "dd/dba/class_b3_d_o_s_l.html#adfa575ae5d47d1c7aac1db4dfcca3d2b", null ]
     ] ],
     [ "IGA", "df/d93/struct_i_g_a.html", null ],
     [ "BSpline", "dd/dd9/class_b_spline.html", [
@@ -297,6 +292,10 @@ var group___utility =
       [ "NURBSVolume4D", "da/d4a/class_n_u_r_b_s_volume4_d.html#a4a4e4739fdff22f8ca7b56d36f794814", null ]
     ] ],
     [ "Orientation", "d2/dcd/class_orientation.html", [
+      [ "Cloneable", "de/d63/class_orientation_1_1_cloneable.html", [
+        [ "unique_copy", "de/d63/class_orientation_1_1_cloneable.html#a2ff95735cec08af2e05ceebf050d81bf", null ]
+      ] ],
+      [ "Clone", "d2/dcd/class_orientation.html#a3e0515ea8099d42c5692b55c71876838", null ],
       [ "Type", "d2/dcd/class_orientation.html#afb5ce0d7d32be3a6d7b8eb7d51993bcc", [
         [ "T2D", "d2/dcd/class_orientation.html#afb5ce0d7d32be3a6d7b8eb7d51993bccad7c40bf0799e58abf2ed44c0a43edbf1", null ],
         [ "T3D", "d2/dcd/class_orientation.html#afb5ce0d7d32be3a6d7b8eb7d51993bccadd269d28997844def80248d4d7263f46", null ],
@@ -343,33 +342,29 @@ var group___utility =
     [ "T2DC", "d7/d39/class_t2_d_c.html", [
       [ "is_nlgeom", "d7/d39/class_t2_d_c.html#ad9a40f5f0ce1a69a15f2aa419f1fbccc", null ],
       [ "to_global_geometry_mat", "d7/d39/class_t2_d_c.html#a0509351ad73cd6dd5662a8baff90ecc5", null ],
-      [ "unique_copy", "d7/d39/class_t2_d_c.html#a638e3797f45a33a1c10f828f7043e4e8", null ],
       [ "update_transformation", "d7/d39/class_t2_d_c.html#a1daa2e0bbd7df90ab209d52e713a7544", null ]
     ] ],
     [ "T2DL", "d9/d8e/class_t2_d_l.html", [
-      [ "Orientation", "d9/d8e/class_t2_d_l.html#acdea9b091a8d2a62a54935fd231598e7", null ],
+      [ "Clone", "d9/d8e/class_t2_d_l.html#aba2c9196b1424fc448b7a4d37ceed0c7", null ],
       [ "to_global_mass_mat", "d9/d8e/class_t2_d_l.html#a8674044a4e16f2d1326a909a55f1b647", null ],
       [ "to_global_stiffness_mat", "d9/d8e/class_t2_d_l.html#add3af4494da144e059c8d4e5e79abcba", null ],
       [ "to_global_vec", "d9/d8e/class_t2_d_l.html#a0e1d32f251db699b7fa7ed3aa0eb44e1", null ],
       [ "to_local_vec", "d9/d8e/class_t2_d_l.html#a119b8574f706f2ddfb86befae31ba464", null ],
       [ "type", "d9/d8e/class_t2_d_l.html#ae1ade87066742e718c86bbb1396b50e4", null ],
-      [ "unique_copy", "d9/d8e/class_t2_d_l.html#a04aa1a4aecdb3922d334417a33c450e4", null ],
       [ "update_transformation", "d9/d8e/class_t2_d_l.html#aca9c3f3ed421469632b5c4875937bff7", null ]
     ] ],
     [ "T3DC", "d9/d8e/class_t3_d_c.html", [
       [ "is_nlgeom", "d9/d8e/class_t3_d_c.html#af754ef21215b7a4df65c1d30bcdb79e2", null ],
       [ "to_global_geometry_mat", "d9/d8e/class_t3_d_c.html#a34a9c59ad78ac166f43f3e72d2e5d367", null ],
-      [ "unique_copy", "d9/d8e/class_t3_d_c.html#a9af1ba98d799067f5a82b91cf1a0df47", null ],
       [ "update_transformation", "d9/d8e/class_t3_d_c.html#a673c3156c69a55b2ea1bca320779ef69", null ]
     ] ],
     [ "T3DL", "d9/dc2/class_t3_d_l.html", [
-      [ "Orientation", "d9/dc2/class_t3_d_l.html#acdea9b091a8d2a62a54935fd231598e7", null ],
+      [ "Clone", "d9/dc2/class_t3_d_l.html#a8bed3e5565b9965b0c404025cda06447", null ],
       [ "to_global_mass_mat", "d9/dc2/class_t3_d_l.html#a36f8851a14346c7db6baa42f8133a300", null ],
       [ "to_global_stiffness_mat", "d9/dc2/class_t3_d_l.html#a981a4bb699d6419b77c76ee8d9fdd60e", null ],
       [ "to_global_vec", "d9/dc2/class_t3_d_l.html#a547429b6a84056691cddcd54e7cd5579", null ],
       [ "to_local_vec", "d9/dc2/class_t3_d_l.html#a77c69e7f68b70509360d32cfeff9d8eb", null ],
       [ "type", "d9/dc2/class_t3_d_l.html#a25e8ecae3ee41e33af052fe2b1b00482", null ],
-      [ "unique_copy", "d9/dc2/class_t3_d_l.html#aa54069daf1560c20817d591de66b39b5", null ],
       [ "update_transformation", "d9/dc2/class_t3_d_l.html#a5dddee8b05803dddd03ff5fc566ce972", null ]
     ] ],
     [ "Expression", "df/d03/class_expression.html", [

@@ -24,6 +24,5 @@ var class_substepping =
     [ "record", "d2/dda/class_substepping.html#a72c9d1f6b72e3840834f08242a5e80f8", null ],
     [ "reset_status", "d2/dda/class_substepping.html#a92e54bfb8debd82eeb679520919ec8bc", null ],
     [ "set_initial_history", "d2/dda/class_substepping.html#ac40512a1b0caffef31cd8f93afd57a65", null ],
-    [ "unique_copy", "d2/dda/class_substepping.html#a8cc80144a57f4e5906f803bdda99045e", null ],
     [ "update_trial_status", "d2/dda/class_substepping.html#a5163d23b8e35f479000c93282e40c88c", null ]
 ];

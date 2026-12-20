@@ -117,7 +117,7 @@ $(function(){initNavTree('da/dfb/_box3_d_8h_source.html','../../',''); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;<a class="code" href="../../d8/d03/_section3_d_8h.html">Section/Section3D/Section3D.h</a>&gt;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../dd/de8/class_box3_d.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../dd/de8/class_box3_d.html#a992a406792e41243d5beaf37846cd56d">Box3D</a> final : <span class="keyword">public</span> <a class="code hl_function" href="../../df/df3/class_section3_d.html#ac84845cdffbd8dfcb8544a71b5c847f9">Section3D</a> {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../dd/de8/class_box3_d.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../dd/de8/class_box3_d.html#a992a406792e41243d5beaf37846cd56d">Box3D</a> final : <span class="keyword">public</span> <a class="code hl_typedef" href="../../df/df3/class_section3_d.html#a3544b9ac5b4e877bf2cc374fb2fdc128">Section3D::Clone</a>&lt;Box3D&gt; {</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> width, height, thickness;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> int_pt_num;</div>
@@ -143,18 +143,15 @@ $(function(){initNavTree('da/dfb/_box3_d_8h_source.html','../../',''); });
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="../../dd/de8/class_box3_d.html#a7880158990cc5bf7107b1751ab208715">initialize</a>(<span class="keyword">const</span> shared_ptr&lt;DomainBase&gt;&amp;) <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    unique_ptr&lt;Section&gt; <a class="code hl_function" href="../../dd/de8/class_box3_d.html#abbf68a04c37bbbfd652a95b812d6ad2f">unique_copy</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="../../dd/de8/class_box3_d.html#a118957026e449e93f3e852481bd9d172">print</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>};</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="../../dd/de8/class_box3_d.html#a118957026e449e93f3e852481bd9d172">print</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>};</div>
 </div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
 <div class="ttc" id="a_section3_d_8h_html"><div class="ttname"><a href="../../d8/d03/_section3_d_8h.html">Section3D.h</a></div></div>
-<div class="ttc" id="aclass_box3_d_html_a118957026e449e93f3e852481bd9d172"><div class="ttname"><a href="../../dd/de8/class_box3_d.html#a118957026e449e93f3e852481bd9d172">Box3D::print</a></div><div class="ttdeci">void print() override</div><div class="ttdef"><b>Definition</b> Box3D.cpp:68</div></div>
+<div class="ttc" id="aclass_box3_d_html_a118957026e449e93f3e852481bd9d172"><div class="ttname"><a href="../../dd/de8/class_box3_d.html#a118957026e449e93f3e852481bd9d172">Box3D::print</a></div><div class="ttdeci">void print() override</div><div class="ttdef"><b>Definition</b> Box3D.cpp:66</div></div>
 <div class="ttc" id="aclass_box3_d_html_a7880158990cc5bf7107b1751ab208715"><div class="ttname"><a href="../../dd/de8/class_box3_d.html#a7880158990cc5bf7107b1751ab208715">Box3D::initialize</a></div><div class="ttdeci">int initialize(const shared_ptr&lt; DomainBase &gt; &amp;) override</div><div class="ttdef"><b>Definition</b> Box3D.cpp:38</div></div>
 <div class="ttc" id="aclass_box3_d_html_a992a406792e41243d5beaf37846cd56d"><div class="ttname"><a href="../../dd/de8/class_box3_d.html#a992a406792e41243d5beaf37846cd56d">Box3D::Box3D</a></div><div class="ttdeci">Box3D(unsigned, double, double, double, unsigned, unsigned=6, double=0., double=0.)</div><div class="ttdef"><b>Definition</b> Box3D.cpp:24</div></div>
-<div class="ttc" id="aclass_box3_d_html_abbf68a04c37bbbfd652a95b812d6ad2f"><div class="ttname"><a href="../../dd/de8/class_box3_d.html#abbf68a04c37bbbfd652a95b812d6ad2f">Box3D::unique_copy</a></div><div class="ttdeci">unique_ptr&lt; Section &gt; unique_copy() override</div><div class="ttdef"><b>Definition</b> Box3D.cpp:66</div></div>
-<div class="ttc" id="aclass_section3_d_html_ac84845cdffbd8dfcb8544a71b5c847f9"><div class="ttname"><a href="../../df/df3/class_section3_d.html#ac84845cdffbd8dfcb8544a71b5c847f9">Section3D::Section3D</a></div><div class="ttdeci">Section3D(unsigned, unsigned, double=0., vec &amp;&amp;={0., 0.})</div><div class="ttdef"><b>Definition</b> Section3D.cpp:46</div></div>
+<div class="ttc" id="aclass_section3_d_html_a3544b9ac5b4e877bf2cc374fb2fdc128"><div class="ttname"><a href="../../df/df3/class_section3_d.html#a3544b9ac5b4e877bf2cc374fb2fdc128">Section3D::Clone</a></div><div class="ttdeci">Cloneable&lt; Derived, Section3D &gt; Clone</div><div class="ttdef"><b>Definition</b> Section3D.h:48</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

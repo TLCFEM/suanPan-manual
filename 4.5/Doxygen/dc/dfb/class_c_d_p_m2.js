@@ -10,6 +10,5 @@ var class_c_d_p_m2 =
     [ "initialize", "dc/dfb/class_c_d_p_m2.html#a0e9e8ea0201fc25b4bd7a67419275824", null ],
     [ "print", "dc/dfb/class_c_d_p_m2.html#a86ca94e3ddfb962ec64bdf18d5a2484e", null ],
     [ "record", "dc/dfb/class_c_d_p_m2.html#a8d2e1d89f8abc22f80687b87a2e2d9a9", null ],
-    [ "unique_copy", "dc/dfb/class_c_d_p_m2.html#adc8f5cbd713551de5f594734d93bde15", null ],
     [ "update_trial_status", "dc/dfb/class_c_d_p_m2.html#a1f77ec22f18b90dd568fe6964f8ce91a", null ]
 ];

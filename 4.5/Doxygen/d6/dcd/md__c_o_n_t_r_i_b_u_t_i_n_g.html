@@ -317,8 +317,8 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <p>Open a pull request from <span class="tt">dev</span> to <span class="tt">master</span> and merge it after CI passes. Merging to <span class="tt">master</span> triggers the <span class="tt">Build: Stable</span> CI/CD workflow.</p>
 <h3>3. Promote the CI release</h3>
 <ol type="1">
-<li>Open the Actions tab and wait for the <span class="tt">Build: Stable</span> workflow for the release merge commit to finish. It creates a prerelease tagged <span class="tt">daily-YYMMDD</span> and uploads the platform archives.</li>
-<li>Open the repository's Releases page and edit the <span class="tt">daily-YYMMDD</span> release.</li>
+<li>Open the Actions tab and wait for the <span class="tt">Build: Stable</span> workflow for the release merge commit to finish. It creates a prerelease tagged <span class="tt">continuous</span> and uploads the platform archives.</li>
+<li>Open the repository's Releases page and edit the <span class="tt">continuous</span> release.</li>
 <li>Rename the tag to <span class="tt">suanPan-vX.Y.Z</span>.</li>
 <li>Set the release title to <span class="tt"><a class="el" href="../../d3/d9f/namespacesuan_pan.html">suanPan</a> vX.Y.Z</span>.</li>
 <li>Uncheck "Set as a pre-release" and check "Set as the latest release".</li>
@@ -379,7 +379,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li class="unchecked"><span class="tt">Build: Stable</span> workflow completed successfully</li>
 </ul>
 <ul class="check">
-<li class="unchecked"><span class="tt">daily-YYMMDD</span> release renamed to <span class="tt">suanPan-vX.Y.Z</span> with release notes</li>
+<li class="unchecked"><span class="tt">continuous</span> release renamed to <span class="tt">suanPan-vX.Y.Z</span> with release notes</li>
 </ul>
 <ul class="check">
 <li class="unchecked">Fedora rpkg/COPR build triggered and green</li>

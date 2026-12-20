@@ -1,5 +1,6 @@
 var class_nonlinear_viscosity =
 [
+    [ "Clone", "df/db0/class_nonlinear_viscosity.html#acc438c583e51233b36d95d2afb044ef4", null ],
     [ "NonlinearViscosity", "df/db0/class_nonlinear_viscosity.html#a8eeaa71be98540c951b10ac1869f3166", null ],
     [ "clear_status", "df/db0/class_nonlinear_viscosity.html#aa19909d79b492af9c71c56efabb296d0", null ],
     [ "commit_status", "df/db0/class_nonlinear_viscosity.html#a0dc589c082f60ce39ecad4ff9877403e", null ],

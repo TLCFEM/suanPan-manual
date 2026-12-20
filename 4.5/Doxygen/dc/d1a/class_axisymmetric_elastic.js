@@ -8,6 +8,5 @@ var class_axisymmetric_elastic =
     [ "print", "dc/d1a/class_axisymmetric_elastic.html#ac1acf46ad2b3568d30dc5f780497b105", null ],
     [ "record", "dc/d1a/class_axisymmetric_elastic.html#a34ab194a7e99f33f4c539a6c0225bd99", null ],
     [ "reset_status", "dc/d1a/class_axisymmetric_elastic.html#afd847167d54bc016a76cc1c47825a748", null ],
-    [ "unique_copy", "dc/d1a/class_axisymmetric_elastic.html#a81c1ba9ca8215043277db510007e9789", null ],
     [ "update_trial_status", "dc/d1a/class_axisymmetric_elastic.html#a2c6b038774c0bd9de44b239c3828ca78", null ]
 ];

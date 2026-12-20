@@ -117,7 +117,7 @@ $(function(){initNavTree('d0/d22/_t_section3_d_8h_source.html','../../',''); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;<a class="code" href="../../dd/d29/_i_section3_d_8h.html">Section/Section3D/ISection3D.h</a>&gt;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../d0/d7b/class_t_section3_d.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../d0/d7b/class_t_section3_d.html#a8312fb567211550c235c91cc661526a0">TSection3D</a> final : <span class="keyword">public</span> <a class="code hl_function" href="../../dd/d7f/class_i_section3_d.html#a8bce4e0a5099b9951ca2cc92ec1297ef">ISection3D</a> {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../d0/d7b/class_t_section3_d.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../d0/d7b/class_t_section3_d.html#a8312fb567211550c235c91cc661526a0">TSection3D</a> final : <span class="keyword">public</span> <a class="code hl_typedef" href="../../dd/d7f/class_i_section3_d.html#a8c4b51b15f753b084fe4597f2ca4b460">ISection3D::Clone</a>&lt;TSection3D&gt; {</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <a class="code hl_function" href="../../d0/d7b/class_t_section3_d.html#a8312fb567211550c235c91cc661526a0">TSection3D</a>(</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordtype">unsigned</span>,        <span class="comment">// tag</span></div>
@@ -136,14 +136,11 @@ $(function(){initNavTree('d0/d22/_t_section3_d_8h_source.html','../../',''); });
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">unsigned</span> = 6,    <span class="comment">// number of integration points</span></div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        vec&amp;&amp; = {0., 0.} <span class="comment">// eccentricity</span></div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    );</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    unique_ptr&lt;Section&gt; <a class="code hl_function" href="../../d0/d7b/class_t_section3_d.html#a0b1b4ac3782c03419fdc14cbf47d32c7">unique_copy</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
 </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
 <div class="ttc" id="a_i_section3_d_8h_html"><div class="ttname"><a href="../../dd/d29/_i_section3_d_8h.html">ISection3D.h</a></div></div>
-<div class="ttc" id="aclass_i_section3_d_html_a8bce4e0a5099b9951ca2cc92ec1297ef"><div class="ttname"><a href="../../dd/d7f/class_i_section3_d.html#a8bce4e0a5099b9951ca2cc92ec1297ef">ISection3D::ISection3D</a></div><div class="ttdeci">ISection3D(unsigned, double, double, double, double, double, double, unsigned, unsigned=6, vec &amp;&amp;={0., 0.})</div><div class="ttdef"><b>Definition</b> ISection3D.cpp:24</div></div>
-<div class="ttc" id="aclass_t_section3_d_html_a0b1b4ac3782c03419fdc14cbf47d32c7"><div class="ttname"><a href="../../d0/d7b/class_t_section3_d.html#a0b1b4ac3782c03419fdc14cbf47d32c7">TSection3D::unique_copy</a></div><div class="ttdeci">unique_ptr&lt; Section &gt; unique_copy() override</div><div class="ttdef"><b>Definition</b> TSection3D.cpp:26</div></div>
+<div class="ttc" id="aclass_i_section3_d_html_a8c4b51b15f753b084fe4597f2ca4b460"><div class="ttname"><a href="../../dd/d7f/class_i_section3_d.html#a8c4b51b15f753b084fe4597f2ca4b460">ISection3D::Clone</a></div><div class="ttdeci">Cloneable&lt; Derived, ISection3D &gt; Clone</div><div class="ttdef"><b>Definition</b> ISection3D.h:41</div></div>
 <div class="ttc" id="aclass_t_section3_d_html_a8312fb567211550c235c91cc661526a0"><div class="ttname"><a href="../../d0/d7b/class_t_section3_d.html#a8312fb567211550c235c91cc661526a0">TSection3D::TSection3D</a></div><div class="ttdeci">TSection3D(unsigned, double, double, double, double, unsigned, unsigned=6, vec &amp;&amp;={0., 0.})</div><div class="ttdef"><b>Definition</b> TSection3D.cpp:20</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

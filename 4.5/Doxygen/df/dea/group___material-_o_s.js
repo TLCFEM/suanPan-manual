@@ -12,19 +12,19 @@ var group___material__o_s =
       [ "initialize", "df/d38/class_elastic_o_s.html#af7de3ac09793620659dfb6aa94fc8fef", null ],
       [ "print", "df/d38/class_elastic_o_s.html#afbaa7f48926d9254f5c0443907a60c6e", null ],
       [ "reset_status", "df/d38/class_elastic_o_s.html#a83e91b2c9e63df7d11c32880e1b4f04d", null ],
-      [ "unique_copy", "df/d38/class_elastic_o_s.html#a153d6de7c2afe39aac154e4542ecc3b7", null ],
       [ "update_trial_status", "df/d38/class_elastic_o_s.html#a97220490d23bd80a3b7d9c3addbaa651", null ]
     ] ],
     [ "MaterialOS", "d2/d95/class_material_o_s.html", [
+      [ "Clone", "d2/d95/class_material_o_s.html#ac673f659f18a0ddcbacaa627b0af2e4d", null ],
       [ "MaterialOS", "d2/d95/class_material_o_s.html#ab1a814db2e5b2975678f482df7412a61", null ]
     ] ],
     [ "UniversalOS", "da/d4f/class_universal_o_s.html", [
+      [ "Clone", "da/d4f/class_universal_o_s.html#aa99208ea02ee8a5d2a8e20332ae50520", null ],
       [ "UniversalOS", "da/d4f/class_universal_o_s.html#a9f1f24538ac514827fd0c07a2ba5bf39", null ],
       [ "print", "da/d4f/class_universal_o_s.html#a71594c13dd17b3f0087f9f2ea8d0fccd", null ]
     ] ],
     [ "OS146", "d5/da7/class_o_s146.html", [
-      [ "OS146", "d5/da7/class_o_s146.html#aa1c1ef4ae3ce48a9ede56b25d7db2be5", null ],
-      [ "unique_copy", "d5/da7/class_o_s146.html#a29b560247e8abcc5e9c810ce64cda278", null ]
+      [ "OS146", "d5/da7/class_o_s146.html#aa1c1ef4ae3ce48a9ede56b25d7db2be5", null ]
     ] ],
     [ "OS146S", "d4/d9c/class_o_s146_s.html", [
       [ "OS146S", "d4/d9c/class_o_s146_s.html#a8520e8039f7e9580f4047f185a4d88b9", null ],
@@ -35,7 +35,6 @@ var group___material__o_s =
       [ "print", "d4/d9c/class_o_s146_s.html#a4fce311db039c80a4160bb1c3204bb4c", null ],
       [ "record", "d4/d9c/class_o_s146_s.html#abad2780b66e70811530e0a240564d8b4", null ],
       [ "reset_status", "d4/d9c/class_o_s146_s.html#a4868f76e1b62873ff0bd2de0b664df2e", null ],
-      [ "unique_copy", "d4/d9c/class_o_s146_s.html#aba3a329d17446855d04823bc9d6eb896", null ],
       [ "update_trial_status", "d4/d9c/class_o_s146_s.html#abb39abcb884df588c8c1afd7f44d22b5", null ]
     ] ]
 ];

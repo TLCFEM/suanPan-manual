@@ -117,7 +117,7 @@ $(function(){initNavTree('d3/dfc/_circle2_d_8h_source.html','../../',''); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;<a class="code" href="../../d4/d90/_section2_d_8h.html">Section/Section2D/Section2D.h</a>&gt;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../de/d65/class_circle2_d.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../de/d65/class_circle2_d.html#ac8366f16ae8bab9867883e50b9777b57">Circle2D</a> final : <span class="keyword">public</span> <a class="code hl_function" href="../../d7/d9a/class_section2_d.html#a90b1660b9260515129e05eeaedb92a24">Section2D</a> {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../de/d65/class_circle2_d.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../de/d65/class_circle2_d.html#ac8366f16ae8bab9867883e50b9777b57">Circle2D</a> final : <span class="keyword">public</span> <a class="code hl_typedef" href="../../d7/d9a/class_section2_d.html#a385b503e264412829186506150aaa798">Section2D::Clone</a>&lt;Circle2D&gt; {</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> radius;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> int_pt_num;</div>
@@ -133,18 +133,15 @@ $(function(){initNavTree('d3/dfc/_circle2_d_8h_source.html','../../',''); });
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="../../de/d65/class_circle2_d.html#a907d5d250fb36854c70a8f68df0ada74">initialize</a>(<span class="keyword">const</span> shared_ptr&lt;DomainBase&gt;&amp;) <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    unique_ptr&lt;Section&gt; <a class="code hl_function" href="../../de/d65/class_circle2_d.html#aa08e18bbb13de206dfb0666f063459db">unique_copy</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="../../de/d65/class_circle2_d.html#a39c128842399b2cd6c34de26486af405">print</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="../../de/d65/class_circle2_d.html#a39c128842399b2cd6c34de26486af405">print</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>};</div>
 </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
 <div class="ttc" id="a_section2_d_8h_html"><div class="ttname"><a href="../../d4/d90/_section2_d_8h.html">Section2D.h</a></div></div>
-<div class="ttc" id="aclass_circle2_d_html_a39c128842399b2cd6c34de26486af405"><div class="ttname"><a href="../../de/d65/class_circle2_d.html#a39c128842399b2cd6c34de26486af405">Circle2D::print</a></div><div class="ttdeci">void print() override</div><div class="ttdef"><b>Definition</b> Circle2D.cpp:47</div></div>
+<div class="ttc" id="aclass_circle2_d_html_a39c128842399b2cd6c34de26486af405"><div class="ttname"><a href="../../de/d65/class_circle2_d.html#a39c128842399b2cd6c34de26486af405">Circle2D::print</a></div><div class="ttdeci">void print() override</div><div class="ttdef"><b>Definition</b> Circle2D.cpp:45</div></div>
 <div class="ttc" id="aclass_circle2_d_html_a907d5d250fb36854c70a8f68df0ada74"><div class="ttname"><a href="../../de/d65/class_circle2_d.html#a907d5d250fb36854c70a8f68df0ada74">Circle2D::initialize</a></div><div class="ttdeci">int initialize(const shared_ptr&lt; DomainBase &gt; &amp;) override</div><div class="ttdef"><b>Definition</b> Circle2D.cpp:29</div></div>
-<div class="ttc" id="aclass_circle2_d_html_aa08e18bbb13de206dfb0666f063459db"><div class="ttname"><a href="../../de/d65/class_circle2_d.html#aa08e18bbb13de206dfb0666f063459db">Circle2D::unique_copy</a></div><div class="ttdeci">unique_ptr&lt; Section &gt; unique_copy() override</div><div class="ttdef"><b>Definition</b> Circle2D.cpp:45</div></div>
 <div class="ttc" id="aclass_circle2_d_html_ac8366f16ae8bab9867883e50b9777b57"><div class="ttname"><a href="../../de/d65/class_circle2_d.html#ac8366f16ae8bab9867883e50b9777b57">Circle2D::Circle2D</a></div><div class="ttdeci">Circle2D(unsigned, double, unsigned, unsigned=6, double=0.)</div><div class="ttdef"><b>Definition</b> Circle2D.cpp:24</div></div>
-<div class="ttc" id="aclass_section2_d_html_a90b1660b9260515129e05eeaedb92a24"><div class="ttname"><a href="../../d7/d9a/class_section2_d.html#a90b1660b9260515129e05eeaedb92a24">Section2D::Section2D</a></div><div class="ttdeci">Section2D(unsigned, unsigned, double=0., double=0.)</div><div class="ttdef"><b>Definition</b> Section2D.cpp:39</div></div>
+<div class="ttc" id="aclass_section2_d_html_a385b503e264412829186506150aaa798"><div class="ttname"><a href="../../d7/d9a/class_section2_d.html#a385b503e264412829186506150aaa798">Section2D::Clone</a></div><div class="ttdeci">Cloneable&lt; Derived, Section2D &gt; Clone</div><div class="ttdef"><b>Definition</b> Section2D.h:48</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

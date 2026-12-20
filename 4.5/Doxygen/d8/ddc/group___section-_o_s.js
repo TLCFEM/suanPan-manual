@@ -3,13 +3,11 @@ var group___section__o_s =
     [ "Cell3DOS", "d4/d44/class_cell3_d_o_s.html", [
       [ "Cell3DOS", "d4/d44/class_cell3_d_o_s.html#ac60f4b27dd35d78e05437f32b133f71c", null ],
       [ "initialize", "d4/d44/class_cell3_d_o_s.html#a240de8f7de0ee838563f31eedc9dff2f", null ],
-      [ "print", "d4/d44/class_cell3_d_o_s.html#ae7fb74aa1ca7ede968d14e110e8cd51c", null ],
-      [ "unique_copy", "d4/d44/class_cell3_d_o_s.html#a0753f98f9b7df24c553d0ff0b7346428", null ]
+      [ "print", "d4/d44/class_cell3_d_o_s.html#ae7fb74aa1ca7ede968d14e110e8cd51c", null ]
     ] ],
     [ "Fibre3DOS", "d5/dee/class_fibre3_d_o_s.html", [
       [ "Fibre3DOS", "d5/dee/class_fibre3_d_o_s.html#a0b9d51aee591870b2c91ecd7e3ae2646", null ],
-      [ "record", "d5/dee/class_fibre3_d_o_s.html#afe8cb3099897f27cb474f5324ca239af", null ],
-      [ "unique_copy", "d5/dee/class_fibre3_d_o_s.html#a7e040d6c27d9891024117ebd5d9b609a", null ]
+      [ "record", "d5/dee/class_fibre3_d_o_s.html#afe8cb3099897f27cb474f5324ca239af", null ]
     ] ],
     [ "SectionOS3D", "da/d8e/class_section_o_s3_d.html", [
       [ "IntegrationPoint", "d6/dc4/struct_section_o_s3_d_1_1_integration_point.html", [
@@ -20,6 +18,7 @@ var group___section__o_s =
         [ "s_material", "d6/dc4/struct_section_o_s3_d_1_1_integration_point.html#a0542b55f3895bba7075aaa6270bc858f", null ],
         [ "weight", "d6/dc4/struct_section_o_s3_d_1_1_integration_point.html#a2a558d8d645fba7f472d54f977298f5a", null ]
       ] ],
+      [ "Clone", "da/d8e/class_section_o_s3_d.html#ab4ea3acbae9b35fb8f99bdfd7d5e1b62", null ],
       [ "SectionOS3D", "da/d8e/class_section_o_s3_d.html#aab535dcd14e18eb53c09c182d788accb", null ],
       [ "clear_status", "da/d8e/class_section_o_s3_d.html#ab46ca1ab54600267401996b19b390b13", null ],
       [ "commit_status", "da/d8e/class_section_o_s3_d.html#a29f4c0df9144c81248a0edb61a134cf0", null ],

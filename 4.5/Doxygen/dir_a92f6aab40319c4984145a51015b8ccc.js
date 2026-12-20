@@ -13,7 +13,7 @@ var dir_a92f6aab40319c4984145a51015b8ccc =
     [ "AbsResidual.cpp", "d7/df5/_abs_residual_8cpp.html", null ],
     [ "AbsResidual.h", "d4/d55/_abs_residual_8h.html", null ],
     [ "Converger.cpp", "d9/d24/_converger_8cpp.html", null ],
-    [ "Converger.h", "d8/d9d/_converger_8h.html", null ],
+    [ "Converger.h", "d8/d9d/_converger_8h.html", "d8/d9d/_converger_8h" ],
     [ "ConvergerParser.cpp", "d8/d37/_converger_parser_8cpp.html", "d8/d37/_converger_parser_8cpp" ],
     [ "ConvergerParser.h", "d5/d60/_converger_parser_8h.html", "d5/d60/_converger_parser_8h" ],
     [ "FixedNumber.cpp", "d8/d4d/_fixed_number_8cpp.html", null ],

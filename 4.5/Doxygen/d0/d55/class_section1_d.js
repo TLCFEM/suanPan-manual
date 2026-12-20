@@ -1,5 +1,6 @@
 var class_section1_d =
 [
+    [ "Clone", "d0/d55/class_section1_d.html#ab34781e0bbba92ae47d1e1d3775ab743", null ],
     [ "Section1D", "d0/d55/class_section1_d.html#aa1c52e459461dfbd27f4155b09496454", null ],
     [ "clear_status", "d0/d55/class_section1_d.html#a18a0fa093518b55236a88adf9c2bb32e", null ],
     [ "commit_status", "d0/d55/class_section1_d.html#af56f70938dd3692ce240fc07ea16ff72", null ],

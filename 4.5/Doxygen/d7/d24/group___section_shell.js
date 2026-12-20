@@ -7,7 +7,6 @@ var group___section_shell =
       [ "commit_status", "d8/dba/class_homogeneous.html#ad0e489e152b127809a00ba23e11d6acb", null ],
       [ "initialize", "d8/dba/class_homogeneous.html#af231059b12ed4fab581924247af452e6", null ],
       [ "reset_status", "d8/dba/class_homogeneous.html#a4ee7e950ec1d36f09d8da1e9c403584b", null ],
-      [ "unique_copy", "d8/dba/class_homogeneous.html#a748cc9aa879bb524f3529ae1138251aa", null ],
       [ "update_trial_status", "d8/dba/class_homogeneous.html#a7c6646eec97474e4e7f21eb7124c0cb0", null ]
     ] ],
     [ "SectionShellData", "d6/d2d/struct_section_shell_data.html", [
@@ -33,6 +32,10 @@ var group___section_shell =
       [ "trial_plate_stress", "d6/d2d/struct_section_shell_data.html#a23c7459106c31954d161e4e64fdcc123", null ]
     ] ],
     [ "SectionShell", "d6/d85/class_section_shell.html", [
+      [ "Cloneable", "db/d98/class_section_shell_1_1_cloneable.html", [
+        [ "unique_copy", "db/d98/class_section_shell_1_1_cloneable.html#a2be41d4a91cd698e0bd2c86015fde352", null ]
+      ] ],
+      [ "Clone", "d6/d85/class_section_shell.html#a3aff1bd833d114d7511f918f1b9cdf36", null ],
       [ "SectionShell", "d6/d85/class_section_shell.html#a6e5569c1a3125874dff17d75a5f19b3e", null ],
       [ "clear_status", "d6/d85/class_section_shell.html#a3df4517561ebba5edd6a2211636fa7e0", null ],
       [ "commit_status", "d6/d85/class_section_shell.html#a80e63f8306b56ee027734ec4370e0300", null ],

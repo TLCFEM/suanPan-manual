@@ -117,7 +117,7 @@ $(function(){initNavTree('dc/db5/_uniaxial_8h_source.html','../../',''); });
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#include &lt;<a class="code" href="../../d9/da4/_stress_wrapper_8h.html">Material/Material3D/Wrapper/StressWrapper.h</a>&gt;</span></div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
 <div class="foldopen" id="foldopen00032" data-start="{" data-end="};">
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="../../d7/de2/class_uniaxial.html">   32</a></span><span class="keyword">class </span><a class="code hl_function" href="../../d7/de2/class_uniaxial.html#ad18ee38a4b99c2193367cab76944f047">Uniaxial</a> final : <span class="keyword">public</span> <a class="code hl_function" href="../../d7/da6/class_stress_wrapper.html#a79fea8f0a398f7940db2cee336e12357">StressWrapper</a> {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="../../d7/de2/class_uniaxial.html">   32</a></span><span class="keyword">class </span><a class="code hl_function" href="../../d7/de2/class_uniaxial.html#ad18ee38a4b99c2193367cab76944f047">Uniaxial</a> final : <span class="keyword">public</span> <a class="code hl_typedef" href="../../d7/da6/class_stress_wrapper.html#ac255839d6efcea522d395dc8a3dacdc9">StressWrapper::Clone</a>&lt;Uniaxial&gt; {</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_function" href="../../d7/de2/class_uniaxial.html#ad18ee38a4b99c2193367cab76944f047">Uniaxial</a>(</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">unsigned</span>, <span class="comment">// tag</span></div>
@@ -125,16 +125,13 @@ $(function(){initNavTree('dc/db5/_uniaxial_8h_source.html','../../',''); });
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        <span class="keywordtype">unsigned</span>  <span class="comment">// max iteration</span></div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    );</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    unique_ptr&lt;Material&gt; <a class="code hl_function" href="../../d7/de2/class_uniaxial.html#a106edfcdd200c205240e601e1f06d29d">unique_copy</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="../../d7/de2/class_uniaxial.html#abaa36a997cb84d604c5609154ff471b0">print</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>};</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="../../d7/de2/class_uniaxial.html#abaa36a997cb84d604c5609154ff471b0">print</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>};</div>
 </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
 <div class="ttc" id="a_stress_wrapper_8h_html"><div class="ttname"><a href="../../d9/da4/_stress_wrapper_8h.html">StressWrapper.h</a></div></div>
-<div class="ttc" id="aclass_stress_wrapper_html_a79fea8f0a398f7940db2cee336e12357"><div class="ttname"><a href="../../d7/da6/class_stress_wrapper.html#a79fea8f0a398f7940db2cee336e12357">StressWrapper::StressWrapper</a></div><div class="ttdeci">StressWrapper(unsigned, unsigned, unsigned, uvec &amp;&amp;, MaterialType)</div><div class="ttdef"><b>Definition</b> StressWrapper.cpp:31</div></div>
-<div class="ttc" id="aclass_uniaxial_html_a106edfcdd200c205240e601e1f06d29d"><div class="ttname"><a href="../../d7/de2/class_uniaxial.html#a106edfcdd200c205240e601e1f06d29d">Uniaxial::unique_copy</a></div><div class="ttdeci">unique_ptr&lt; Material &gt; unique_copy() override</div><div class="ttdef"><b>Definition</b> Uniaxial.cpp:23</div></div>
-<div class="ttc" id="aclass_uniaxial_html_abaa36a997cb84d604c5609154ff471b0"><div class="ttname"><a href="../../d7/de2/class_uniaxial.html#abaa36a997cb84d604c5609154ff471b0">Uniaxial::print</a></div><div class="ttdeci">void print() override</div><div class="ttdef"><b>Definition</b> Uniaxial.cpp:25</div></div>
+<div class="ttc" id="aclass_stress_wrapper_html_ac255839d6efcea522d395dc8a3dacdc9"><div class="ttname"><a href="../../d7/da6/class_stress_wrapper.html#ac255839d6efcea522d395dc8a3dacdc9">StressWrapper::Clone</a></div><div class="ttdeci">Cloneable&lt; Derived, StressWrapper &gt; Clone</div><div class="ttdef"><b>Definition</b> StressWrapper.h:51</div></div>
+<div class="ttc" id="aclass_uniaxial_html_abaa36a997cb84d604c5609154ff471b0"><div class="ttname"><a href="../../d7/de2/class_uniaxial.html#abaa36a997cb84d604c5609154ff471b0">Uniaxial::print</a></div><div class="ttdeci">void print() override</div><div class="ttdef"><b>Definition</b> Uniaxial.cpp:23</div></div>
 <div class="ttc" id="aclass_uniaxial_html_ad18ee38a4b99c2193367cab76944f047"><div class="ttname"><a href="../../d7/de2/class_uniaxial.html#ad18ee38a4b99c2193367cab76944f047">Uniaxial::Uniaxial</a></div><div class="ttdeci">Uniaxial(unsigned, unsigned, unsigned)</div><div class="ttdef"><b>Definition</b> Uniaxial.cpp:20</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

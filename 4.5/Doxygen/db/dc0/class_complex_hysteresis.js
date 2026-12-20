@@ -1,5 +1,6 @@
 var class_complex_hysteresis =
 [
+    [ "Clone", "db/dc0/class_complex_hysteresis.html#a935c6bca7329e3866039808860a2942a", null ],
     [ "Status", "db/dc0/class_complex_hysteresis.html#a8f84b41f2d9d5d56cb25f0b889d3ff3c", [
       [ "NONE", "db/dc0/class_complex_hysteresis.html#a8f84b41f2d9d5d56cb25f0b889d3ff3cab50339a10e1de285ac99d4c3990b8693", null ],
       [ "CBACKBONE", "db/dc0/class_complex_hysteresis.html#a8f84b41f2d9d5d56cb25f0b889d3ff3caf2f4a6afec17fa6746dbafc2ac7fe696", null ],

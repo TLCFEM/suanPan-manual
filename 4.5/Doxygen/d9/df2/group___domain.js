@@ -1339,13 +1339,14 @@ var group___domain =
     [ "StepQueue", "d9/df2/group___domain.html#gad726b33d26bfb7ca8d9c2fd744c0257e", null ],
     [ "ThreadQueue", "d9/df2/group___domain.html#ga99801cde6254bf46d42f2e93e06aaeb0", null ],
     [ "Statistics", "d9/df2/group___domain.html#gaddb70032c90829f31a41a6157a06efe9", [
+      [ "Statistics::Preprocessing", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ad397d6750cedf9d79f3600af61a1641e", null ],
       [ "Statistics::Initialization", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a61bcd96a2c1f8026527cbf2019d6e9a4", null ],
       [ "Statistics::UpdateStatus", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a588d21810a086ab1ae436ef98380d099", null ],
-      [ "Statistics::AssembleVector", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a38728cf6efbe2d9df9a6acf65abbcbf8", null ],
-      [ "Statistics::AssembleMatrix", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9adce99288a618cb030ced432cfde8e906", null ],
-      [ "Statistics::AssembleEffectiveMatrix", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ae7106c6f42ba3fb55699ed771065128e", null ],
+      [ "Statistics::Assembly", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ad75c45e11c8aeb13494dba59a388a164", null ],
       [ "Statistics::ProcessConstraint", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a2c015e40d4fc7fc5e43ff7a3f237da7d", null ],
-      [ "Statistics::SolveSystem", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a579d66ca6654f2f1b3193317a11d6bac", null ]
+      [ "Statistics::SolveSystem", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a579d66ca6654f2f1b3193317a11d6bac", null ],
+      [ "Statistics::Postprocessing", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9a894a5ae7e2b49309537f20cf0c198716", null ],
+      [ "Statistics::Count", "d9/df2/group___domain.html#ggaddb70032c90829f31a41a6157a06efe9ae93f994f01c537c4e2f7d8528c3eb5e9", null ]
     ] ],
     [ "Storage::at", "d9/df2/group___domain.html#ga51835b9f2ffd4b3bbf076492b5a1f2c2", null ],
     [ "begin", "d9/df2/group___domain.html#gada24dbb9bbd8bbb5f669e50614db6c79", null ],

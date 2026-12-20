@@ -8,6 +8,16 @@ var hierarchy =
     [ "BalloonBound", "dc/da4/class_balloon_bound.html", null ],
     [ "BalloonBuffer", "df/d02/class_balloon_buffer.html", null ],
     [ "BalloonSaturation", "db/de3/class_balloon_saturation.html", null ],
+    [ "Base", "db/dfc/class_base.html", [
+      [ "Amplitude::Cloneable< Derived, Base >", "dd/d3a/class_amplitude_1_1_cloneable.html", null ],
+      [ "Converger::Cloneable< Derived, Base >", "da/d92/class_converger_1_1_cloneable.html", null ],
+      [ "CoupleMaterial::Cloneable< Derived, Base >", "db/d09/class_couple_material_1_1_cloneable.html", null ],
+      [ "Criterion::Cloneable< Derived, Base >", "df/dc3/class_criterion_1_1_cloneable.html", null ],
+      [ "Material::Cloneable< Derived, Base >", "d6/dce/class_material_1_1_cloneable.html", null ],
+      [ "Orientation::Cloneable< Derived, Base >", "de/d63/class_orientation_1_1_cloneable.html", null ],
+      [ "Section::Cloneable< Derived, Base >", "de/d45/class_section_1_1_cloneable.html", null ],
+      [ "SectionShell::Cloneable< Derived, Base >", "db/d98/class_section_shell_1_1_cloneable.html", null ]
+    ] ],
     [ "suanpan::tensor::base::Base3D", "db/dcd/classsuanpan_1_1tensor_1_1base_1_1_base3_d.html", null ],
     [ "Bead", "d5/d68/class_bead.html", null ],
     [ "BoundingBox&lt; T &gt;", "d2/d0d/struct_bounding_box.html", null ],
@@ -38,6 +48,272 @@ var hierarchy =
         [ "NURBSVolume3D", "d8/d47/class_n_u_r_b_s_volume3_d.html", null ],
         [ "NURBSVolume4D", "da/d4a/class_n_u_r_b_s_volume4_d.html", null ]
       ] ]
+    ] ],
+    [ "B2DL::Clone", null, [
+      [ "B2DC", "d9/d16/class_b2_d_c.html", null ]
+    ] ],
+    [ "B3DC::Clone", null, [
+      [ "B3DOSC", "da/dd7/class_b3_d_o_s_c.html", null ]
+    ] ],
+    [ "B3DL::Clone", null, [
+      [ "B3DC", "df/dcf/class_b3_d_c.html", null ],
+      [ "B3DOSL", "dd/dba/class_b3_d_o_s_l.html", null ]
+    ] ],
+    [ "BilinearHoffman::Clone", null, [
+      [ "TimberPD", "dd/d13/class_timber_p_d.html", null ]
+    ] ],
+    [ "BilinearOrthotropic::Clone", null, [
+      [ "BilinearHoffman", "d1/d5f/class_bilinear_hoffman.html", null ],
+      [ "BilinearTsaiWu", "d4/d4e/class_bilinear_tsai_wu.html", null ]
+    ] ],
+    [ "ComplexHysteresis::Clone", null, [
+      [ "ConcreteCM", "d9/d64/class_concrete_c_m.html", null ]
+    ] ],
+    [ "CustomOrthotropic::Clone", null, [
+      [ "CustomHoffman", "d9/d84/class_custom_hoffman.html", null ],
+      [ "CustomTsaiWu", "df/d63/class_custom_tsai_wu.html", null ]
+    ] ],
+    [ "DisplacementCriterion::Clone", null, [
+      [ "MaxDisplacement", "dc/df3/class_max_displacement.html", null ],
+      [ "MinDisplacement", "df/db4/class_min_displacement.html", null ]
+    ] ],
+    [ "EnergyEvolution::Clone", null, [
+      [ "ComplementaryEnergyEvolution", "de/ddd/class_complementary_energy_evolution.html", null ],
+      [ "StrainEnergyEvolution", "de/d88/class_strain_energy_evolution.html", null ]
+    ] ],
+    [ "ExpOrthotropic::Clone", null, [
+      [ "ExpHoffman", "db/d1b/class_exp_hoffman.html", null ],
+      [ "ExpTsaiWu", "dd/d02/class_exp_tsai_wu.html", null ]
+    ] ],
+    [ "Fibre::Clone", null, [
+      [ "Fibre1D", "d3/daf/class_fibre1_d.html", null ],
+      [ "Fibre2D", "d1/d90/class_fibre2_d.html", null ],
+      [ "Fibre3D", "d8/df2/class_fibre3_d.html", null ],
+      [ "Fibre3DOS", "d5/dee/class_fibre3_d_o_s.html", null ]
+    ] ],
+    [ "HistoryCriterion::Clone", null, [
+      [ "MaxHistory", "dc/d95/class_max_history.html", null ],
+      [ "MinHistory", "db/d48/class_min_history.html", null ]
+    ] ],
+    [ "ISection2D::Clone", null, [
+      [ "Box2D", "d9/df3/class_box2_d.html", null ],
+      [ "TSection2D", "d4/dce/class_t_section2_d.html", null ]
+    ] ],
+    [ "ISection3D::Clone", null, [
+      [ "TSection3D", "d0/d7b/class_t_section3_d.html", null ]
+    ] ],
+    [ "IsotropicDamage::Clone", null, [
+      [ "LinearDamage", "d6/dc4/class_linear_damage.html", null ]
+    ] ],
+    [ "IsotropicNonlinearElastic3D::Clone", null, [
+      [ "NLE3D01", "dd/dac/class_n_l_e3_d01.html", null ]
+    ] ],
+    [ "LinearHardeningNM::Clone", null, [
+      [ "NM2D2", "dd/d7a/class_n_m2_d2.html", null ],
+      [ "NM3D2", "df/d9a/class_n_m3_d2.html", null ]
+    ] ],
+    [ "LogicConverger::Clone", null, [
+      [ "LogicConvergerAND", "d0/d8b/class_logic_converger_a_n_d.html", null ],
+      [ "LogicConvergerOR", "d6/d59/class_logic_converger_o_r.html", null ],
+      [ "LogicConvergerXOR", "d0/d94/class_logic_converger_x_o_r.html", null ]
+    ] ],
+    [ "LogicCriterion::Clone", null, [
+      [ "LogicCriterionAll", "db/d20/class_logic_criterion_all.html", null ],
+      [ "LogicCriterionAny", "d3/d3e/class_logic_criterion_any.html", null ]
+    ] ],
+    [ "Material1D::Clone", null, [
+      [ "AFC", "dd/d46/class_a_f_c.html", null ],
+      [ "ArmstrongFrederick1D", "d1/d3d/class_armstrong_frederick1_d.html", null ],
+      [ "AsymmElastic1D", "d3/d32/class_asymm_elastic1_d.html", null ],
+      [ "BWBN", "db/d5b/class_b_w_b_n.html", null ],
+      [ "Balloon1D", "da/d2a/class_balloon1_d.html", null ],
+      [ "Bilinear1D", "d8/dc4/class_bilinear1_d.html", null ],
+      [ "BilinearElastic1D", "d6/d4e/class_bilinear_elastic1_d.html", null ],
+      [ "BoucWen", "d4/dc2/class_bouc_wen.html", null ],
+      [ "CoulombFriction", "de/d6b/class_coulomb_friction.html", null ],
+      [ "CustomElastic1D", "d1/dae/class_custom_elastic1_d.html", null ],
+      [ "Elastic1D", "d2/d55/class_elastic1_d.html", null ],
+      [ "Flag", "d6/d71/class_flag.html", null ],
+      [ "Gap01", "dd/dd1/class_gap01.html", null ],
+      [ "Kelvin", "d9/d46/class_kelvin.html", null ],
+      [ "MPF", "d9/d1b/class_m_p_f.html", null ],
+      [ "Maxwell", "db/d83/class_maxwell.html", null ],
+      [ "MultilinearElastic1D", "de/d67/class_multilinear_elastic1_d.html", null ],
+      [ "Nonviscous01", "dc/d77/class_nonviscous01.html", null ],
+      [ "Parallel", "d0/df0/class_parallel.html", null ],
+      [ "PolyElastic1D", "d0/d5c/class_poly_elastic1_d.html", null ],
+      [ "Prestrain", "dd/dd2/class_prestrain.html", null ],
+      [ "RambergOsgood", "da/d42/class_ramberg_osgood.html", null ],
+      [ "Sequential", "d6/ded/class_sequential.html", null ],
+      [ "Sinh1D", "dd/d36/class_sinh1_d.html", null ],
+      [ "SlipLock", "dd/deb/class_slip_lock.html", null ],
+      [ "SteelBRB", "d3/d8f/class_steel_b_r_b.html", null ],
+      [ "Subloading1D", "df/d28/class_subloading1_d.html", null ],
+      [ "Tanh1D", "d7/d37/class_tanh1_d.html", null ],
+      [ "Trivial", "d2/d39/class_trivial.html", null ],
+      [ "VAFCRP1D", "d4/d28/class_v_a_f_c_r_p1_d.html", null ]
+    ] ],
+    [ "Material2D::Clone", null, [
+      [ "Axisymmetric", "db/d80/class_axisymmetric.html", null ],
+      [ "AxisymmetricElastic", "dc/d1a/class_axisymmetric_elastic.html", null ],
+      [ "Concrete21", "d0/d1d/class_concrete21.html", null ],
+      [ "Concrete22", "d6/d6e/class_concrete22.html", null ],
+      [ "DuncanSelig", "de/d0b/class_duncan_selig.html", null ],
+      [ "Elastic2D", "d3/d70/class_elastic2_d.html", null ],
+      [ "Laminated", "df/d55/class_laminated.html", null ],
+      [ "PlaneStrain", "d3/d16/class_plane_strain.html", null ],
+      [ "Rebar2D", "da/dba/class_rebar2_d.html", null ],
+      [ "Rotation2D", "df/dee/class_rotation2_d.html", null ]
+    ] ],
+    [ "Material3D::Clone", null, [
+      [ "ArmstrongFrederick", "d5/d60/class_armstrong_frederick.html", null ],
+      [ "Balloon", "d2/d24/class_balloon.html", null ],
+      [ "BilinearJ2", "d3/d0e/class_bilinear_j2.html", null ],
+      [ "BlatzKo", "d0/dad/class_blatz_ko.html", null ],
+      [ "CDPM2", "dc/dfb/class_c_d_p_m2.html", null ],
+      [ "DafaliasManzari", "d6/de0/class_dafalias_manzari.html", null ],
+      [ "IsotropicElastic3D", "d2/dcf/class_isotropic_elastic3_d.html", null ],
+      [ "MooneyRivlin", "de/da3/class_mooney_rivlin.html", null ],
+      [ "OrthotropicElastic3D", "da/d73/class_orthotropic_elastic3_d.html", null ],
+      [ "Rebar3D", "d5/dbd/class_rebar3_d.html", null ],
+      [ "Rotation3D", "d8/dff/class_rotation3_d.html", null ],
+      [ "SimpleSand", "de/d26/class_simple_sand.html", null ],
+      [ "Stacked", "d7/de9/class_stacked.html", null ],
+      [ "Subloading", "d2/d04/class_subloading.html", null ],
+      [ "VAFCRP", "d9/d6d/class_v_a_f_c_r_p.html", null ],
+      [ "YLD0418P", "d2/d69/class_y_l_d0418_p.html", null ],
+      [ "Yeoh", "d1/db3/class_yeoh.html", null ]
+    ] ],
+    [ "MaterialOS::Clone", null, [
+      [ "ElasticOS", "df/d38/class_elastic_o_s.html", null ]
+    ] ],
+    [ "NonlinearCamClay::Clone", null, [
+      [ "BilinearCC", "d1/d90/class_bilinear_c_c.html", null ],
+      [ "CustomCC", "d6/d0d/class_custom_c_c.html", null ],
+      [ "ExpCC", "d8/d3d/class_exp_c_c.html", null ],
+      [ "ParabolicCC", "dd/d42/class_parabolic_c_c.html", null ]
+    ] ],
+    [ "NonlinearCDP::Clone", null, [
+      [ "CDP", "d9/d11/class_c_d_p.html", null ],
+      [ "CustomCDP", "d4/d09/class_custom_c_d_p.html", null ],
+      [ "TableCDP", "d6/d61/class_table_c_d_p.html", null ]
+    ] ],
+    [ "NonlinearDruckerPrager::Clone", null, [
+      [ "BilinearDP", "d4/d42/class_bilinear_d_p.html", null ],
+      [ "CustomDP", "d1/d95/class_custom_d_p.html", null ],
+      [ "ExpDP", "d0/d64/class_exp_d_p.html", null ]
+    ] ],
+    [ "NonlinearGurson1D::Clone", null, [
+      [ "CustomGurson1D", "d5/de0/class_custom_gurson1_d.html", null ],
+      [ "ExpGurson1D", "da/d9a/class_exp_gurson1_d.html", null ]
+    ] ],
+    [ "NonlinearGurson::Clone", null, [
+      [ "CustomGurson", "de/d4b/class_custom_gurson.html", null ],
+      [ "ExpGurson", "dd/d26/class_exp_gurson.html", null ],
+      [ "TableGurson", "d9/db0/class_table_gurson.html", null ]
+    ] ],
+    [ "NonlinearJ2::Clone", null, [
+      [ "CustomJ2", "dc/dcb/class_custom_j2.html", null ],
+      [ "ExpJ2", "d8/df1/class_exp_j2.html", null ],
+      [ "MultilinearJ2", "df/d66/class_multilinear_j2.html", null ],
+      [ "PolyJ2", "dd/d53/class_poly_j2.html", null ]
+    ] ],
+    [ "NonlinearK4::Clone", null, [
+      [ "ConcreteK4", "d7/d14/class_concrete_k4.html", null ]
+    ] ],
+    [ "NonlinearMises1D::Clone", null, [
+      [ "BilinearMises1D", "d8/dfd/class_bilinear_mises1_d.html", null ],
+      [ "CustomMises1D", "dd/dd2/class_custom_mises1_d.html", null ],
+      [ "ExpMises1D", "d0/d1f/class_exp_mises1_d.html", null ],
+      [ "MultilinearMises1D", "d4/dae/class_multilinear_mises1_d.html", null ]
+    ] ],
+    [ "NonlinearPeric::Clone", null, [
+      [ "BilinearPeric", "d7/dc8/class_bilinear_peric.html", null ]
+    ] ],
+    [ "NonlinearViscosity::Clone", null, [
+      [ "BilinearViscosity", "de/d5f/class_bilinear_viscosity.html", null ],
+      [ "CustomViscosity", "df/d12/class_custom_viscosity.html", null ],
+      [ "Viscosity01", "da/d4b/class_viscosity01.html", null ],
+      [ "Viscosity02", "d9/d53/class_viscosity02.html", null ]
+    ] ],
+    [ "NonlocalMaterial3D::Clone", null, [
+      [ "NonlocalBilinearJ2", "d8/d1b/class_nonlocal_bilinear_j2.html", null ],
+      [ "NonlocalIsotropicElastic3D", "d7/d21/class_nonlocal_isotropic_elastic3_d.html", null ]
+    ] ],
+    [ "OriginOriented::Clone", null, [
+      [ "BilinearOO", "d9/d4e/class_bilinear_o_o.html", null ],
+      [ "MultilinearOO", "dd/df6/class_multilinear_o_o.html", null ]
+    ] ],
+    [ "PeakOriented::Clone", null, [
+      [ "BilinearPO", "da/da6/class_bilinear_p_o.html", null ],
+      [ "MultilinearPO", "df/d2d/class_multilinear_p_o.html", null ]
+    ] ],
+    [ "ResistanceCriterion::Clone", null, [
+      [ "MaxResistance", "df/ddd/class_max_resistance.html", null ],
+      [ "MinResistance", "d4/da5/class_min_resistance.html", null ]
+    ] ],
+    [ "Section1D::Clone", null, [
+      [ "Circle1D", "d8/d50/class_circle1_d.html", null ],
+      [ "Rectangle1D", "dd/d36/class_rectangle1_d.html", null ],
+      [ "TrussSection", "d0/d32/class_truss_section.html", null ]
+    ] ],
+    [ "Section2D::Clone", null, [
+      [ "Cell2D", "d8/dd1/class_cell2_d.html", null ],
+      [ "Circle2D", "de/d65/class_circle2_d.html", null ],
+      [ "CircularHollow2D", "dd/dfc/class_circular_hollow2_d.html", null ],
+      [ "HSection2D", "df/d02/class_h_section2_d.html", null ],
+      [ "ISection2D", "d1/d8b/class_i_section2_d.html", null ],
+      [ "Rectangle2D", "d0/d10/class_rectangle2_d.html", null ]
+    ] ],
+    [ "Section3D::Clone", null, [
+      [ "Box3D", "dd/de8/class_box3_d.html", null ],
+      [ "Cell3D", "dc/d96/class_cell3_d.html", null ],
+      [ "Circle3D", "de/d59/class_circle3_d.html", null ],
+      [ "CircularHollow3D", "d5/dae/class_circular_hollow3_d.html", null ],
+      [ "ISection3D", "dd/d7f/class_i_section3_d.html", null ],
+      [ "Rectangle3D", "d2/dd3/class_rectangle3_d.html", null ]
+    ] ],
+    [ "SectionNM2D::Clone", null, [
+      [ "NM2D1", "db/d83/class_n_m2_d1.html", null ]
+    ] ],
+    [ "SectionNM3D::Clone", null, [
+      [ "NM3D1", "df/d3d/class_n_m3_d1.html", null ]
+    ] ],
+    [ "SectionOS3D::Clone", null, [
+      [ "Cell3DOS", "d4/d44/class_cell3_d_o_s.html", null ]
+    ] ],
+    [ "SimpleHysteresis::Clone", null, [
+      [ "ConcreteExp", "d2/d23/class_concrete_exp.html", null ],
+      [ "ConcreteTable", "d8/de3/class_concrete_table.html", null ],
+      [ "ConcreteTsai", "d6/dbf/class_concrete_tsai.html", null ]
+    ] ],
+    [ "StrainDegradation::Clone", null, [
+      [ "CustomStrainDegradation", "da/d82/class_custom_strain_degradation.html", null ],
+      [ "Dhakal", "d7/d01/class_dhakal.html", null ],
+      [ "TrilinearStrainDegradation", "d8/db1/class_trilinear_strain_degradation.html", null ]
+    ] ],
+    [ "StressDegradation::Clone", null, [
+      [ "CustomStressDegradation", "da/d67/class_custom_stress_degradation.html", null ]
+    ] ],
+    [ "StressWrapper::Clone", null, [
+      [ "PlaneStress", "d4/dac/class_plane_stress.html", null ],
+      [ "Uniaxial", "d7/de2/class_uniaxial.html", null ]
+    ] ],
+    [ "T2DL::Clone", null, [
+      [ "T2DC", "d7/d39/class_t2_d_c.html", null ]
+    ] ],
+    [ "T3DL::Clone", null, [
+      [ "T3DC", "d9/d8e/class_t3_d_c.html", null ]
+    ] ],
+    [ "Tabular::Clone", null, [
+      [ "TabularSpline", "dd/d36/class_tabular_spline.html", null ]
+    ] ],
+    [ "UniversalOS::Clone", null, [
+      [ "OS146", "d5/da7/class_o_s146.html", null ]
+    ] ],
+    [ "VAFNM::Clone", null, [
+      [ "NM2D3", "d6/d88/class_n_m2_d3.html", null ],
+      [ "NM3D3", "d8/da2/class_n_m3_d3.html", null ]
     ] ],
     [ "csc_comparator&lt; index_t &gt;", "d3/d1a/classcsc__comparator.html", null ],
     [ "csc_form&lt; data_t, index_t &gt;", "dc/d3c/classcsc__form.html", null ],
@@ -84,12 +360,7 @@ var hierarchy =
       [ "BilinearOO", "d9/d4e/class_bilinear_o_o.html", null ]
     ] ],
     [ "DataBilinearOrthotropic", "dd/d09/struct_data_bilinear_orthotropic.html", [
-      [ "BilinearOrthotropic", "d4/dbb/class_bilinear_orthotropic.html", [
-        [ "BilinearHoffman", "d1/d5f/class_bilinear_hoffman.html", [
-          [ "TimberPD", "dd/d13/class_timber_p_d.html", null ]
-        ] ],
-        [ "BilinearTsaiWu", "d4/d4e/class_bilinear_tsai_wu.html", null ]
-      ] ]
+      [ "BilinearOrthotropic", "d4/dbb/class_bilinear_orthotropic.html", null ]
     ] ],
     [ "DataBilinearPeric", "d1/d49/struct_data_bilinear_peric.html", [
       [ "BilinearPeric", "d7/dc8/class_bilinear_peric.html", null ]
@@ -123,7 +394,9 @@ var hierarchy =
     ] ],
     [ "DataCoupleMaterial", "da/de4/struct_data_couple_material.html", [
       [ "CoupleMaterial", "d7/dc2/class_couple_material.html", [
-        [ "IsotropicCouple", "d3/d6f/class_isotropic_couple.html", null ]
+        [ "CoupleMaterial::Cloneable< Derived, CoupleMaterial >", "db/d09/class_couple_material_1_1_cloneable.html", [
+          [ "IsotropicCouple", "d3/d6f/class_isotropic_couple.html", null ]
+        ] ]
       ] ]
     ] ],
     [ "DataDafaliasManzari", "de/d38/struct_data_dafalias_manzari.html", [
@@ -301,10 +574,7 @@ var hierarchy =
       [ "ExpMises1D", "d0/d1f/class_exp_mises1_d.html", null ]
     ] ],
     [ "DataExpOrthotropic", "d9/de0/struct_data_exp_orthotropic.html", [
-      [ "ExpOrthotropic", "da/d82/class_exp_orthotropic.html", [
-        [ "ExpHoffman", "db/d1b/class_exp_hoffman.html", null ],
-        [ "ExpTsaiWu", "dd/d02/class_exp_tsai_wu.html", null ]
-      ] ]
+      [ "ExpOrthotropic", "da/d82/class_exp_orthotropic.html", null ]
     ] ],
     [ "DataFlag", "d8/dc6/struct_data_flag.html", [
       [ "Flag", "d6/d71/class_flag.html", null ]
@@ -320,179 +590,51 @@ var hierarchy =
     ] ],
     [ "DataMaterial", "de/de9/struct_data_material.html", [
       [ "Material", "dc/dee/class_material.html", [
-        [ "ExternalMaterial", "db/d58/class_external_material.html", null ],
-        [ "Fluid", "d8/db3/class_fluid.html", null ],
+        [ "Material::Cloneable< Derived, Material >", "d6/dce/class_material_1_1_cloneable.html", [
+          [ "ExternalMaterial", "db/d58/class_external_material.html", null ],
+          [ "Fluid", "d8/db3/class_fluid.html", null ],
+          [ "MaterialExample", "d3/d50/class_material_example.html", null ],
+          [ "MaterialTemplate", "d0/df4/class_material_template.html", null ],
+          [ "OS146S", "d4/d9c/class_o_s146_s.html", null ],
+          [ "Substepping", "d2/dda/class_substepping.html", null ]
+        ] ],
         [ "Material1D", "d9/d97/class_material1_d.html", [
-          [ "AFC", "dd/d46/class_a_f_c.html", null ],
-          [ "ArmstrongFrederick1D", "d1/d3d/class_armstrong_frederick1_d.html", null ],
-          [ "AsymmElastic1D", "d3/d32/class_asymm_elastic1_d.html", null ],
-          [ "BWBN", "db/d5b/class_b_w_b_n.html", null ],
-          [ "Balloon1D", "da/d2a/class_balloon1_d.html", null ],
-          [ "Bilinear1D", "d8/dc4/class_bilinear1_d.html", null ],
-          [ "BilinearElastic1D", "d6/d4e/class_bilinear_elastic1_d.html", null ],
-          [ "BoucWen", "d4/dc2/class_bouc_wen.html", null ],
-          [ "ComplexHysteresis", "db/dc0/class_complex_hysteresis.html", [
-            [ "ConcreteCM", "d9/d64/class_concrete_c_m.html", null ]
-          ] ],
-          [ "CoulombFriction", "de/d6b/class_coulomb_friction.html", null ],
-          [ "CustomElastic1D", "d1/dae/class_custom_elastic1_d.html", null ],
+          [ "ComplexHysteresis", "db/dc0/class_complex_hysteresis.html", null ],
           [ "Degradation", "db/d75/class_degradation.html", [
-            [ "StrainDegradation", "d6/d69/class_strain_degradation.html", [
-              [ "CustomStrainDegradation", "da/d82/class_custom_strain_degradation.html", null ],
-              [ "Dhakal", "d7/d01/class_dhakal.html", null ],
-              [ "TrilinearStrainDegradation", "d8/db1/class_trilinear_strain_degradation.html", null ]
-            ] ],
-            [ "StressDegradation", "d3/ddf/class_stress_degradation.html", [
-              [ "CustomStressDegradation", "da/d67/class_custom_stress_degradation.html", null ]
-            ] ]
+            [ "StrainDegradation", "d6/d69/class_strain_degradation.html", null ],
+            [ "StressDegradation", "d3/ddf/class_stress_degradation.html", null ]
           ] ],
-          [ "Elastic1D", "d2/d55/class_elastic1_d.html", null ],
-          [ "Flag", "d6/d71/class_flag.html", null ],
-          [ "Gap01", "dd/dd1/class_gap01.html", null ],
-          [ "Kelvin", "d9/d46/class_kelvin.html", null ],
-          [ "MPF", "d9/d1b/class_m_p_f.html", null ],
-          [ "Maxwell", "db/d83/class_maxwell.html", null ],
-          [ "MultilinearElastic1D", "de/d67/class_multilinear_elastic1_d.html", null ],
-          [ "NonlinearGurson1D", "d7/d44/class_nonlinear_gurson1_d.html", [
-            [ "CustomGurson1D", "d5/de0/class_custom_gurson1_d.html", null ],
-            [ "ExpGurson1D", "da/d9a/class_exp_gurson1_d.html", null ]
-          ] ],
-          [ "NonlinearK4", "dc/d16/class_nonlinear_k4.html", [
-            [ "ConcreteK4", "d7/d14/class_concrete_k4.html", null ]
-          ] ],
-          [ "NonlinearMises1D", "db/d14/class_nonlinear_mises1_d.html", [
-            [ "BilinearMises1D", "d8/dfd/class_bilinear_mises1_d.html", null ],
-            [ "CustomMises1D", "dd/dd2/class_custom_mises1_d.html", null ],
-            [ "ExpMises1D", "d0/d1f/class_exp_mises1_d.html", null ],
-            [ "MultilinearMises1D", "d4/dae/class_multilinear_mises1_d.html", null ]
-          ] ],
-          [ "NonlinearViscosity", "df/db0/class_nonlinear_viscosity.html", [
-            [ "BilinearViscosity", "de/d5f/class_bilinear_viscosity.html", null ],
-            [ "CustomViscosity", "df/d12/class_custom_viscosity.html", null ],
-            [ "Viscosity01", "da/d4b/class_viscosity01.html", null ],
-            [ "Viscosity02", "d9/d53/class_viscosity02.html", null ]
-          ] ],
-          [ "Nonviscous01", "dc/d77/class_nonviscous01.html", null ],
-          [ "Parallel", "d0/df0/class_parallel.html", null ],
-          [ "PolyElastic1D", "d0/d5c/class_poly_elastic1_d.html", null ],
-          [ "Prestrain", "dd/dd2/class_prestrain.html", null ],
-          [ "RambergOsgood", "da/d42/class_ramberg_osgood.html", null ],
-          [ "Sequential", "d6/ded/class_sequential.html", null ],
+          [ "NonlinearGurson1D", "d7/d44/class_nonlinear_gurson1_d.html", null ],
+          [ "NonlinearK4", "dc/d16/class_nonlinear_k4.html", null ],
+          [ "NonlinearMises1D", "db/d14/class_nonlinear_mises1_d.html", null ],
+          [ "NonlinearViscosity", "df/db0/class_nonlinear_viscosity.html", null ],
           [ "SimpleHysteresis", "d8/d70/class_simple_hysteresis.html", [
-            [ "ConcreteExp", "d2/d23/class_concrete_exp.html", null ],
-            [ "ConcreteTable", "d8/de3/class_concrete_table.html", null ],
-            [ "ConcreteTsai", "d6/dbf/class_concrete_tsai.html", null ],
-            [ "OriginOriented", "df/d4f/class_origin_oriented.html", [
-              [ "BilinearOO", "d9/d4e/class_bilinear_o_o.html", null ],
-              [ "MultilinearOO", "dd/df6/class_multilinear_o_o.html", null ]
-            ] ],
-            [ "PeakOriented", "dc/d8b/class_peak_oriented.html", [
-              [ "BilinearPO", "da/da6/class_bilinear_p_o.html", null ],
-              [ "MultilinearPO", "df/d2d/class_multilinear_p_o.html", null ]
-            ] ]
-          ] ],
-          [ "Sinh1D", "dd/d36/class_sinh1_d.html", null ],
-          [ "SlipLock", "dd/deb/class_slip_lock.html", null ],
-          [ "SteelBRB", "d3/d8f/class_steel_b_r_b.html", null ],
-          [ "Subloading1D", "df/d28/class_subloading1_d.html", null ],
-          [ "Tanh1D", "d7/d37/class_tanh1_d.html", null ],
-          [ "Trivial", "d2/d39/class_trivial.html", null ],
-          [ "VAFCRP1D", "d4/d28/class_v_a_f_c_r_p1_d.html", null ]
+            [ "OriginOriented", "df/d4f/class_origin_oriented.html", null ],
+            [ "PeakOriented", "dc/d8b/class_peak_oriented.html", null ]
+          ] ]
         ] ],
-        [ "Material2D", "d1/d0a/class_material2_d.html", [
-          [ "Axisymmetric", "db/d80/class_axisymmetric.html", null ],
-          [ "AxisymmetricElastic", "dc/d1a/class_axisymmetric_elastic.html", null ],
-          [ "Concrete21", "d0/d1d/class_concrete21.html", null ],
-          [ "Concrete22", "d6/d6e/class_concrete22.html", null ],
-          [ "DuncanSelig", "de/d0b/class_duncan_selig.html", null ],
-          [ "Elastic2D", "d3/d70/class_elastic2_d.html", null ],
-          [ "Laminated", "df/d55/class_laminated.html", null ],
-          [ "PlaneStrain", "d3/d16/class_plane_strain.html", null ],
-          [ "Rebar2D", "da/dba/class_rebar2_d.html", null ],
-          [ "Rotation2D", "df/dee/class_rotation2_d.html", null ]
-        ] ],
+        [ "Material2D", "d1/d0a/class_material2_d.html", null ],
         [ "Material3D", "d7/d42/class_material3_d.html", [
-          [ "ArmstrongFrederick", "d5/d60/class_armstrong_frederick.html", null ],
-          [ "Balloon", "d2/d24/class_balloon.html", null ],
-          [ "BilinearJ2", "d3/d0e/class_bilinear_j2.html", null ],
-          [ "BlatzKo", "d0/dad/class_blatz_ko.html", null ],
-          [ "CDPM2", "dc/dfb/class_c_d_p_m2.html", null ],
-          [ "DafaliasManzari", "d6/de0/class_dafalias_manzari.html", null ],
-          [ "IsotropicDamage", "de/d68/class_isotropic_damage.html", [
-            [ "LinearDamage", "d6/dc4/class_linear_damage.html", null ]
-          ] ],
-          [ "IsotropicElastic3D", "d2/dcf/class_isotropic_elastic3_d.html", null ],
-          [ "IsotropicNonlinearElastic3D", "d8/d75/class_isotropic_nonlinear_elastic3_d.html", [
-            [ "NLE3D01", "dd/dac/class_n_l_e3_d01.html", null ]
-          ] ],
-          [ "MooneyRivlin", "de/da3/class_mooney_rivlin.html", null ],
-          [ "NonlinearCDP", "de/d9e/class_nonlinear_c_d_p.html", [
-            [ "CDP", "d9/d11/class_c_d_p.html", null ],
-            [ "CustomCDP", "d4/d09/class_custom_c_d_p.html", null ],
-            [ "TableCDP", "d6/d61/class_table_c_d_p.html", null ]
-          ] ],
-          [ "NonlinearCamClay", "d7/df3/class_nonlinear_cam_clay.html", [
-            [ "BilinearCC", "d1/d90/class_bilinear_c_c.html", null ],
-            [ "CustomCC", "d6/d0d/class_custom_c_c.html", null ],
-            [ "ExpCC", "d8/d3d/class_exp_c_c.html", null ],
-            [ "ParabolicCC", "dd/d42/class_parabolic_c_c.html", null ]
-          ] ],
-          [ "NonlinearDruckerPrager", "d2/dbe/class_nonlinear_drucker_prager.html", [
-            [ "BilinearDP", "d4/d42/class_bilinear_d_p.html", null ],
-            [ "CustomDP", "d1/d95/class_custom_d_p.html", null ],
-            [ "ExpDP", "d0/d64/class_exp_d_p.html", null ]
-          ] ],
-          [ "NonlinearGurson", "d1/dd0/class_nonlinear_gurson.html", [
-            [ "CustomGurson", "de/d4b/class_custom_gurson.html", null ],
-            [ "ExpGurson", "dd/d26/class_exp_gurson.html", null ],
-            [ "TableGurson", "d9/db0/class_table_gurson.html", null ]
-          ] ],
-          [ "NonlinearJ2", "de/d54/class_nonlinear_j2.html", [
-            [ "CustomJ2", "dc/dcb/class_custom_j2.html", null ],
-            [ "ExpJ2", "d8/df1/class_exp_j2.html", null ],
-            [ "MultilinearJ2", "df/d66/class_multilinear_j2.html", null ],
-            [ "PolyJ2", "dd/d53/class_poly_j2.html", null ]
-          ] ],
+          [ "IsotropicDamage", "de/d68/class_isotropic_damage.html", null ],
+          [ "IsotropicNonlinearElastic3D", "d8/d75/class_isotropic_nonlinear_elastic3_d.html", null ],
+          [ "NonlinearCDP", "de/d9e/class_nonlinear_c_d_p.html", null ],
+          [ "NonlinearCamClay", "d7/df3/class_nonlinear_cam_clay.html", null ],
+          [ "NonlinearDruckerPrager", "d2/dbe/class_nonlinear_drucker_prager.html", null ],
+          [ "NonlinearGurson", "d1/dd0/class_nonlinear_gurson.html", null ],
+          [ "NonlinearJ2", "de/d54/class_nonlinear_j2.html", null ],
           [ "NonlinearOrthotropic", "d1/d6e/class_nonlinear_orthotropic.html", [
             [ "BilinearOrthotropic", "d4/dbb/class_bilinear_orthotropic.html", null ],
-            [ "CustomOrthotropic", "d8/dd0/class_custom_orthotropic.html", [
-              [ "CustomHoffman", "d9/d84/class_custom_hoffman.html", null ],
-              [ "CustomTsaiWu", "df/d63/class_custom_tsai_wu.html", null ]
-            ] ],
+            [ "CustomOrthotropic", "d8/dd0/class_custom_orthotropic.html", null ],
             [ "ExpOrthotropic", "da/d82/class_exp_orthotropic.html", null ],
             [ "NonlinearHill", "d8/d67/class_nonlinear_hill.html", null ]
           ] ],
-          [ "NonlinearPeric", "d0/d51/class_nonlinear_peric.html", [
-            [ "BilinearPeric", "d7/dc8/class_bilinear_peric.html", null ]
-          ] ],
-          [ "OrthotropicElastic3D", "da/d73/class_orthotropic_elastic3_d.html", null ],
-          [ "Rebar3D", "d5/dbd/class_rebar3_d.html", null ],
-          [ "Rotation3D", "d8/dff/class_rotation3_d.html", null ],
-          [ "SimpleSand", "de/d26/class_simple_sand.html", null ],
-          [ "Stacked", "d7/de9/class_stacked.html", null ],
-          [ "Subloading", "d2/d04/class_subloading.html", null ],
-          [ "VAFCRP", "d9/d6d/class_v_a_f_c_r_p.html", null ],
-          [ "YLD0418P", "d2/d69/class_y_l_d0418_p.html", null ],
-          [ "Yeoh", "d1/db3/class_yeoh.html", null ]
+          [ "NonlinearPeric", "d0/d51/class_nonlinear_peric.html", null ]
         ] ],
-        [ "MaterialExample", "d3/d50/class_material_example.html", null ],
-        [ "MaterialOS", "d2/d95/class_material_o_s.html", [
-          [ "ElasticOS", "df/d38/class_elastic_o_s.html", null ]
-        ] ],
-        [ "MaterialTemplate", "d0/df4/class_material_template.html", null ],
-        [ "NonlocalMaterial3D", "d2/da2/class_nonlocal_material3_d.html", [
-          [ "NonlocalBilinearJ2", "d8/d1b/class_nonlocal_bilinear_j2.html", null ],
-          [ "NonlocalIsotropicElastic3D", "d7/d21/class_nonlocal_isotropic_elastic3_d.html", null ]
-        ] ],
-        [ "OS146S", "d4/d9c/class_o_s146_s.html", null ],
+        [ "MaterialOS", "d2/d95/class_material_o_s.html", null ],
+        [ "NonlocalMaterial3D", "d2/da2/class_nonlocal_material3_d.html", null ],
         [ "StressWrapper", "d7/da6/class_stress_wrapper.html", [
-          [ "PlaneStress", "d4/dac/class_plane_stress.html", null ],
-          [ "Uniaxial", "d7/de2/class_uniaxial.html", null ],
-          [ "UniversalOS", "da/d4f/class_universal_o_s.html", [
-            [ "OS146", "d5/da7/class_o_s146.html", null ]
-          ] ]
-        ] ],
-        [ "Substepping", "d2/dda/class_substepping.html", null ]
+          [ "UniversalOS", "da/d4f/class_universal_o_s.html", null ]
+        ] ]
       ] ]
     ] ],
     [ "DataMises1D", "d0/de1/struct_data_mises1_d.html", [
@@ -542,14 +684,8 @@ var hierarchy =
     ] ],
     [ "DataNonlinearNM", "d3/db3/struct_data_nonlinear_n_m.html", [
       [ "NonlinearNM", "d8/dc8/class_nonlinear_n_m.html", [
-        [ "LinearHardeningNM", "da/d43/class_linear_hardening_n_m.html", [
-          [ "NM2D2", "dd/d7a/class_n_m2_d2.html", null ],
-          [ "NM3D2", "df/d9a/class_n_m3_d2.html", null ]
-        ] ],
-        [ "VAFNM", "d7/dc8/class_v_a_f_n_m.html", [
-          [ "NM2D3", "d6/d88/class_n_m2_d3.html", null ],
-          [ "NM3D3", "d8/da2/class_n_m3_d3.html", null ]
-        ] ]
+        [ "LinearHardeningNM", "da/d43/class_linear_hardening_n_m.html", null ],
+        [ "VAFNM", "d7/dc8/class_v_a_f_n_m.html", null ]
       ] ]
     ] ],
     [ "DataNonlinearOrthotropic", "dd/ddd/struct_data_nonlinear_orthotropic.html", [
@@ -584,51 +720,19 @@ var hierarchy =
     ] ],
     [ "DataSection", "d0/d02/struct_data_section.html", [
       [ "Section", "df/d29/class_section.html", [
-        [ "Fibre", "d4/d4c/class_fibre.html", [
-          [ "Fibre1D", "d3/daf/class_fibre1_d.html", null ],
-          [ "Fibre2D", "d1/d90/class_fibre2_d.html", null ],
-          [ "Fibre3D", "d8/df2/class_fibre3_d.html", null ],
-          [ "Fibre3DOS", "d5/dee/class_fibre3_d_o_s.html", null ]
+        [ "Section::Cloneable< Derived, Section >", "de/d45/class_section_1_1_cloneable.html", [
+          [ "SectionExample", "d7/d6f/class_section_example.html", null ]
         ] ],
-        [ "Section1D", "d0/d55/class_section1_d.html", [
-          [ "Circle1D", "d8/d50/class_circle1_d.html", null ],
-          [ "Rectangle1D", "dd/d36/class_rectangle1_d.html", null ],
-          [ "TrussSection", "d0/d32/class_truss_section.html", null ]
-        ] ],
-        [ "Section2D", "d7/d9a/class_section2_d.html", [
-          [ "Cell2D", "d8/dd1/class_cell2_d.html", null ],
-          [ "Circle2D", "de/d65/class_circle2_d.html", null ],
-          [ "CircularHollow2D", "dd/dfc/class_circular_hollow2_d.html", null ],
-          [ "HSection2D", "df/d02/class_h_section2_d.html", null ],
-          [ "ISection2D", "d1/d8b/class_i_section2_d.html", [
-            [ "Box2D", "d9/df3/class_box2_d.html", null ],
-            [ "TSection2D", "d4/dce/class_t_section2_d.html", null ]
-          ] ],
-          [ "Rectangle2D", "d0/d10/class_rectangle2_d.html", null ]
-        ] ],
-        [ "Section3D", "df/df3/class_section3_d.html", [
-          [ "Box3D", "dd/de8/class_box3_d.html", null ],
-          [ "Cell3D", "dc/d96/class_cell3_d.html", null ],
-          [ "Circle3D", "de/d59/class_circle3_d.html", null ],
-          [ "CircularHollow3D", "d5/dae/class_circular_hollow3_d.html", null ],
-          [ "ISection3D", "dd/d7f/class_i_section3_d.html", [
-            [ "TSection3D", "d0/d7b/class_t_section3_d.html", null ]
-          ] ],
-          [ "Rectangle3D", "d2/dd3/class_rectangle3_d.html", null ]
-        ] ],
-        [ "SectionExample", "d7/d6f/class_section_example.html", null ],
+        [ "Fibre", "d4/d4c/class_fibre.html", null ],
+        [ "Section1D", "d0/d55/class_section1_d.html", null ],
+        [ "Section2D", "d7/d9a/class_section2_d.html", null ],
+        [ "Section3D", "df/df3/class_section3_d.html", null ],
         [ "SectionNM", "df/db4/class_section_n_m.html", [
           [ "NonlinearNM", "d8/dc8/class_nonlinear_n_m.html", null ],
-          [ "SectionNM2D", "d7/db2/class_section_n_m2_d.html", [
-            [ "NM2D1", "db/d83/class_n_m2_d1.html", null ]
-          ] ],
-          [ "SectionNM3D", "db/dfd/class_section_n_m3_d.html", [
-            [ "NM3D1", "df/d3d/class_n_m3_d1.html", null ]
-          ] ]
+          [ "SectionNM2D", "d7/db2/class_section_n_m2_d.html", null ],
+          [ "SectionNM3D", "db/dfd/class_section_n_m3_d.html", null ]
         ] ],
-        [ "SectionOS3D", "da/d8e/class_section_o_s3_d.html", [
-          [ "Cell3DOS", "d4/d44/class_cell3_d_o_s.html", null ]
-        ] ]
+        [ "SectionOS3D", "da/d8e/class_section_o_s3_d.html", null ]
       ] ]
     ] ],
     [ "DataSectionNM", "d2/df3/struct_data_section_n_m.html", [
@@ -731,7 +835,8 @@ var hierarchy =
       [ "GroupPenaltyBC", "d1/d4a/class_group_penalty_b_c.html", [
         [ "GroupMultiplierBC", "db/dfd/class_group_multiplier_b_c.html", null ]
       ] ],
-      [ "GroupReferenceForce", "dc/d51/class_group_reference_force.html", null ]
+      [ "GroupReferenceForce", "dc/d51/class_group_reference_force.html", null ],
+      [ "GroupUniformDisplacement", "dc/d4f/class_group_uniform_displacement.html", null ]
     ] ],
     [ "HDF", "d2/d9c/class_h_d_f.html", null ],
     [ "homotopy_config", "d3/d83/structhomotopy__config.html", null ],
@@ -825,7 +930,9 @@ var hierarchy =
     [ "SGCMS::IntegrationPoint::SectionIntegrationPoint", "df/dfd/struct_s_g_c_m_s_1_1_integration_point_1_1_section_integration_point.html", null ],
     [ "SectionShellData", "d6/d2d/struct_section_shell_data.html", [
       [ "SectionShell", "d6/d85/class_section_shell.html", [
-        [ "Homogeneous", "d8/dba/class_homogeneous.html", null ]
+        [ "SectionShell::Cloneable< Derived, SectionShell >", "db/d98/class_section_shell_1_1_cloneable.html", [
+          [ "Homogeneous", "d8/dba/class_homogeneous.html", null ]
+        ] ]
       ] ]
     ] ],
     [ "SolverSetting&lt; data_t &gt;", "d5/d59/struct_solver_setting.html", null ],
@@ -849,62 +956,46 @@ var hierarchy =
     [ "Tag", "d0/d57/class_tag.html", [
       [ "CopyableTag", "d7/d1d/class_copyable_tag.html", [
         [ "Amplitude", "de/d90/class_amplitude.html", [
-          [ "Combine", "d2/d33/class_combine.html", null ],
-          [ "Constant", "d9/d09/class_constant.html", null ],
-          [ "Cosine", "d3/d2a/class_cosine.html", null ],
-          [ "CustomAmplitude", "dc/d83/class_custom_amplitude.html", null ],
-          [ "Decay", "d9/d89/class_decay.html", null ],
-          [ "Linear", "db/d62/class_linear.html", null ],
-          [ "Modulated", "d8/d3a/class_modulated.html", null ],
-          [ "NZStrongMotion", "d4/dbd/class_n_z_strong_motion.html", null ],
-          [ "Ramp", "d7/d3e/class_ramp.html", null ],
-          [ "Sine", "de/dd2/class_sine.html", null ],
-          [ "Tabular", "d0/d22/class_tabular.html", [
-            [ "TabularSpline", "dd/d36/class_tabular_spline.html", null ]
+          [ "Amplitude::Cloneable< Derived, Amplitude >", "dd/d3a/class_amplitude_1_1_cloneable.html", [
+            [ "Combine", "d2/d33/class_combine.html", null ],
+            [ "Constant", "d9/d09/class_constant.html", null ],
+            [ "Cosine", "d3/d2a/class_cosine.html", null ],
+            [ "CustomAmplitude", "dc/d83/class_custom_amplitude.html", null ],
+            [ "Decay", "d9/d89/class_decay.html", null ],
+            [ "Linear", "db/d62/class_linear.html", null ],
+            [ "Modulated", "d8/d3a/class_modulated.html", null ],
+            [ "NZStrongMotion", "d4/dbd/class_n_z_strong_motion.html", null ],
+            [ "Ramp", "d7/d3e/class_ramp.html", null ],
+            [ "Sine", "de/dd2/class_sine.html", null ],
+            [ "Tabular", "d0/d22/class_tabular.html", null ]
           ] ]
         ] ],
         [ "Converger", "d7/dae/class_converger.html", [
-          [ "AbsDisp", "db/d5a/class_abs_disp.html", null ],
-          [ "AbsError", "d8/dab/class_abs_error.html", null ],
-          [ "AbsIncreAcc", "dc/d4d/class_abs_incre_acc.html", null ],
-          [ "AbsIncreDisp", "d4/d8d/class_abs_incre_disp.html", null ],
-          [ "AbsIncreEnergy", "d5/d86/class_abs_incre_energy.html", null ],
-          [ "AbsResidual", "de/dce/class_abs_residual.html", null ],
-          [ "FixedNumber", "dd/d07/class_fixed_number.html", null ],
-          [ "LogicConverger", "de/d65/class_logic_converger.html", [
-            [ "LogicConvergerAND", "d0/d8b/class_logic_converger_a_n_d.html", null ],
-            [ "LogicConvergerOR", "d6/d59/class_logic_converger_o_r.html", null ],
-            [ "LogicConvergerXOR", "d0/d94/class_logic_converger_x_o_r.html", null ]
+          [ "Converger::Cloneable< Derived, Converger >", "da/d92/class_converger_1_1_cloneable.html", [
+            [ "AbsDisp", "db/d5a/class_abs_disp.html", null ],
+            [ "AbsError", "d8/dab/class_abs_error.html", null ],
+            [ "AbsIncreAcc", "dc/d4d/class_abs_incre_acc.html", null ],
+            [ "AbsIncreDisp", "d4/d8d/class_abs_incre_disp.html", null ],
+            [ "AbsIncreEnergy", "d5/d86/class_abs_incre_energy.html", null ],
+            [ "AbsResidual", "de/dce/class_abs_residual.html", null ],
+            [ "FixedNumber", "dd/d07/class_fixed_number.html", null ],
+            [ "RelDisp", "dc/dee/class_rel_disp.html", null ],
+            [ "RelError", "dd/d17/class_rel_error.html", null ],
+            [ "RelIncreAcc", "d8/d3b/class_rel_incre_acc.html", null ],
+            [ "RelIncreDisp", "d2/d85/class_rel_incre_disp.html", null ],
+            [ "RelIncreEnergy", "dd/dec/class_rel_incre_energy.html", null ],
+            [ "RelResidual", "dc/db8/class_rel_residual.html", null ]
           ] ],
-          [ "RelDisp", "dc/dee/class_rel_disp.html", null ],
-          [ "RelError", "dd/d17/class_rel_error.html", null ],
-          [ "RelIncreAcc", "d8/d3b/class_rel_incre_acc.html", null ],
-          [ "RelIncreDisp", "d2/d85/class_rel_incre_disp.html", null ],
-          [ "RelIncreEnergy", "dd/dec/class_rel_incre_energy.html", null ],
-          [ "RelResidual", "dc/db8/class_rel_residual.html", null ]
+          [ "LogicConverger", "de/d65/class_logic_converger.html", null ]
         ] ],
         [ "Criterion", "d3/d46/class_criterion.html", [
-          [ "EnergyEvolution", "d1/d87/class_energy_evolution.html", [
-            [ "ComplementaryEnergyEvolution", "de/ddd/class_complementary_energy_evolution.html", null ],
-            [ "StrainEnergyEvolution", "de/d88/class_strain_energy_evolution.html", null ]
-          ] ],
-          [ "HistoryCriterion", "d8/d78/class_history_criterion.html", [
-            [ "MaxHistory", "dc/d95/class_max_history.html", null ],
-            [ "MinHistory", "db/d48/class_min_history.html", null ]
-          ] ],
-          [ "LogicCriterion", "d4/ddd/class_logic_criterion.html", [
-            [ "LogicCriterionAll", "db/d20/class_logic_criterion_all.html", null ],
-            [ "LogicCriterionAny", "d3/d3e/class_logic_criterion_any.html", null ]
-          ] ],
+          [ "Criterion::Cloneable< Derived, Criterion >", "df/dc3/class_criterion_1_1_cloneable.html", null ],
+          [ "EnergyEvolution", "d1/d87/class_energy_evolution.html", null ],
+          [ "HistoryCriterion", "d8/d78/class_history_criterion.html", null ],
+          [ "LogicCriterion", "d4/ddd/class_logic_criterion.html", null ],
           [ "NodeBasedCriterion", "df/da9/class_node_based_criterion.html", [
-            [ "DisplacementCriterion", "db/de9/class_displacement_criterion.html", [
-              [ "MaxDisplacement", "dc/df3/class_max_displacement.html", null ],
-              [ "MinDisplacement", "df/db4/class_min_displacement.html", null ]
-            ] ],
-            [ "ResistanceCriterion", "d9/d74/class_resistance_criterion.html", [
-              [ "MaxResistance", "df/ddd/class_max_resistance.html", null ],
-              [ "MinResistance", "d4/da5/class_min_resistance.html", null ]
-            ] ]
+            [ "DisplacementCriterion", "db/de9/class_displacement_criterion.html", null ],
+            [ "ResistanceCriterion", "d9/d74/class_resistance_criterion.html", null ]
           ] ]
         ] ],
         [ "Database", "dc/d83/class_database.html", null ],
@@ -914,20 +1005,11 @@ var hierarchy =
         ] ],
         [ "Material", "dc/dee/class_material.html", null ],
         [ "Orientation", "d2/dcd/class_orientation.html", [
-          [ "B2DL", "d6/d93/class_b2_d_l.html", [
-            [ "B2DC", "d9/d16/class_b2_d_c.html", null ]
-          ] ],
-          [ "B3DL", "d7/da8/class_b3_d_l.html", [
-            [ "B3DC", "df/dcf/class_b3_d_c.html", [
-              [ "B3DOSC", "da/dd7/class_b3_d_o_s_c.html", null ]
-            ] ],
-            [ "B3DOSL", "dd/dba/class_b3_d_o_s_l.html", null ]
-          ] ],
-          [ "T2DL", "d9/d8e/class_t2_d_l.html", [
-            [ "T2DC", "d7/d39/class_t2_d_c.html", null ]
-          ] ],
-          [ "T3DL", "d9/dc2/class_t3_d_l.html", [
-            [ "T3DC", "d9/d8e/class_t3_d_c.html", null ]
+          [ "Orientation::Cloneable< Derived, Orientation >", "de/d63/class_orientation_1_1_cloneable.html", [
+            [ "B2DL", "d6/d93/class_b2_d_l.html", null ],
+            [ "B3DL", "d7/da8/class_b3_d_l.html", null ],
+            [ "T2DL", "d9/d8e/class_t2_d_l.html", null ],
+            [ "T3DL", "d9/dc2/class_t3_d_l.html", null ]
           ] ]
         ] ],
         [ "Section", "df/d29/class_section.html", null ],
@@ -980,7 +1062,9 @@ var hierarchy =
               [ "RigidWallPenalty2D", "d0/d5a/class_rigid_wall_penalty2_d.html", null ],
               [ "RigidWallPenalty3D", "db/dd2/class_rigid_wall_penalty3_d.html", null ]
             ] ],
-            [ "UniformDisplacement", "d4/d5e/class_uniform_displacement.html", null ]
+            [ "UniformDisplacement", "d4/d5e/class_uniform_displacement.html", [
+              [ "GroupUniformDisplacement", "dc/d4f/class_group_uniform_displacement.html", null ]
+            ] ]
           ] ],
           [ "Load", "df/d07/class_load.html", [
             [ "BodyForce", "d6/d28/class_body_force.html", [

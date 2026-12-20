@@ -54,6 +54,7 @@ var group___step =
     [ "Step", "d1/dc3/class_step.html", [
       [ "Step", "d1/dc3/class_step.html#a6560dc003fc9bd03fc9ca0503aaabad6", null ],
       [ "analyze", "d1/dc3/class_step.html#aa61d7a98a81ebe670717f7551ff65b19", null ],
+      [ "clear_status", "d1/dc3/class_step.html#a05c4e1607f698d0daf69459cd8aa0372", null ],
       [ "configure_storage_scheme", "d1/dc3/class_step.html#ac8c97360f7bfe80e3b67109a0084df8d", null ],
       [ "get_converger", "d1/dc3/class_step.html#a88311b15ace493a4aa1db77183d3d09b", null ],
       [ "get_domain", "d1/dc3/class_step.html#a1258e7fd210bcc61363b7f8178c069f5", null ],
@@ -68,6 +69,7 @@ var group___step =
       [ "get_time_period", "d1/dc3/class_step.html#a4fa73e7c6c13a6612e8dbcb2585c269d", null ],
       [ "initialize", "d1/dc3/class_step.html#a55bb0adc45be3e17f6b417a00d248245", null ],
       [ "is_band", "d1/dc3/class_step.html#a2c7dbfd6d8e73a3bcedb827b5459630f", null ],
+      [ "is_finished", "d1/dc3/class_step.html#a6a236b342e7347ed50f11ec3b1b62081", null ],
       [ "is_fixed_step_size", "d1/dc3/class_step.html#adfd53ec1b9d3abc5422c0da05429cf97", null ],
       [ "is_sparse", "d1/dc3/class_step.html#ad315df4cebe223e9b2629079aaa8a873", null ],
       [ "is_symm", "d1/dc3/class_step.html#a4bfa51e2ddb52fbfd2a441bdd5877815", null ],
@@ -76,6 +78,7 @@ var group___step =
       [ "set_converger_tag", "d1/dc3/class_step.html#a21831a9c1d9d36e48a516c7fdb38b944", null ],
       [ "set_domain", "d1/dc3/class_step.html#a63ca2749256f908f5f5d2faaba9b8072", null ],
       [ "set_factory", "d1/dc3/class_step.html#a2b85152865499c1fc4602e45e4584be5", null ],
+      [ "set_finished", "d1/dc3/class_step.html#ab8fa9f50ef427bfa1282d78515997b39", null ],
       [ "set_fixed_step_size", "d1/dc3/class_step.html#ab0636b2354e06280e8ed99bfee471cef", null ],
       [ "set_ini_step_size", "d1/dc3/class_step.html#aec8213a825e513a763bfa34806105264", null ],
       [ "set_integrator", "d1/dc3/class_step.html#a25b667598c71df9a16963c417e9284d1", null ],

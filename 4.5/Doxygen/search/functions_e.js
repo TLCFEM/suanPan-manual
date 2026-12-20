@@ -20,7 +20,7 @@ var searchData=
   ['operator_3d_3d_17',['operator==',['../de/d24/class_resource_holder.html#aaa4512d25653d1b69d608047030ea09d',1,'ResourceHolder']]],
   ['operator_5b_5d_18',['operator[]',['../d9/df2/group___domain.html#ga06be2b0a936464f23e4cd6147b1a1584',1,'Storage::operator[]()'],['../dc/da3/structsuanpan_1_1graph.html#a1b5f9bbb5967e812fd329d067edfd96f',1,'suanpan::graph::operator[]()']]],
   ['optimize_19',['optimize',['../d2/db1/classsuanpan_1_1math_1_1_l_b_f_g_s.html#a51e1d5d90f2ace0c08492c880a7db329',1,'suanpan::math::LBFGS']]],
-  ['orientation_20',['Orientation',['../d2/dcd/class_orientation.html#acdea9b091a8d2a62a54935fd231598e7',1,'Orientation::Orientation()'],['../d6/d93/class_b2_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'B2DL::Orientation()'],['../d7/da8/class_b3_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'B3DL::Orientation()'],['../d9/d8e/class_t2_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'T2DL::Orientation()'],['../d9/dc2/class_t3_d_l.html#acdea9b091a8d2a62a54935fd231598e7',1,'T3DL::Orientation()']]],
+  ['orientation_20',['Orientation',['../d2/dcd/class_orientation.html#acdea9b091a8d2a62a54935fd231598e7',1,'Orientation']]],
   ['originoriented_21',['OriginOriented',['../df/d4f/class_origin_oriented.html#acf17804eb357970f561c7ed51d4b1279',1,'OriginOriented']]],
   ['orthotropic_5fstiffness_22',['orthotropic_stiffness',['../de/d2b/namespacesuanpan_1_1tensor.html#afe3fb980fe05fe74c03826fb53c441ef',1,'suanpan::tensor']]],
   ['orthotropicelastic3d_23',['OrthotropicElastic3D',['../da/d73/class_orthotropic_elastic3_d.html#abec763535848c10dee41cacead914cf9',1,'OrthotropicElastic3D']]],

@@ -13,7 +13,6 @@ var class_external_material =
     [ "record", "db/d58/class_external_material.html#a2a45d580bdfb0fcb1feb2dfb9911145c", null ],
     [ "reset_status", "db/d58/class_external_material.html#a7efd9675a002894f01453e2c91c38020", null ],
     [ "set_initial_history", "db/d58/class_external_material.html#a58437834512cd61914d39fe9d1a90c5a", null ],
-    [ "unique_copy", "db/d58/class_external_material.html#a41d312e6dd096bfe7d77b9ed686a2c2f", null ],
     [ "update_trial_status", "db/d58/class_external_material.html#a57acf18a92b57c3b318cc315dc64aaff", null ],
     [ "update_trial_status", "db/d58/class_external_material.html#ae38808393ad83a54a8cdd11b4cb8fab7", null ],
     [ "validate", "db/d58/class_external_material.html#a6ce9d7f9d495e18a6acfb33c89a869b1", null ]

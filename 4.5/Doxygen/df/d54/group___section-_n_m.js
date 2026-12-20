@@ -1,6 +1,7 @@
 var group___section__n_m =
 [
     [ "LinearHardeningNM", "da/d43/class_linear_hardening_n_m.html", [
+      [ "Clone", "da/d43/class_linear_hardening_n_m.html#a0b876b358893e6e9351a76e214b60093", null ],
       [ "LinearHardeningNM", "da/d43/class_linear_hardening_n_m.html#a2f2f932b64dd6a7aad9f0903cbe63c6b", null ],
       [ "LinearHardeningNM", "da/d43/class_linear_hardening_n_m.html#acba81c96b71bddbe44f73aecefa2168e", null ],
       [ "compute_dh", "da/d43/class_linear_hardening_n_m.html#a24db61c41dc40b8e0dc229ae74b13fda", null ],
@@ -9,42 +10,36 @@ var group___section__n_m =
     [ "NM2D1", "db/d83/class_n_m2_d1.html", [
       [ "NM2D1", "db/d83/class_n_m2_d1.html#a0a0250b0c0bcfce0ee215978d9b5927b", null ],
       [ "print", "db/d83/class_n_m2_d1.html#a41d4db611b01669c518b7bb385763bdf", null ],
-      [ "unique_copy", "db/d83/class_n_m2_d1.html#a5b2e5eb9af66a49576e2081cb116220b", null ],
       [ "update_trial_status", "db/d83/class_n_m2_d1.html#a2a40144e8289a900ad35e2b404660e2f", null ]
     ] ],
     [ "NM2D2", "dd/d7a/class_n_m2_d2.html", [
       [ "NM2D2", "dd/d7a/class_n_m2_d2.html#a128939d453ee46b2909d806985f9bc01", null ],
       [ "compute_ddf", "dd/d7a/class_n_m2_d2.html#a17abf78dec6c66db24583e76e3f43f12", null ],
       [ "compute_df", "dd/d7a/class_n_m2_d2.html#a75f20220fd32a68734e216001c4cd409", null ],
-      [ "compute_f", "dd/d7a/class_n_m2_d2.html#a3ee6e4c87cc8fa8dcce04c688adb8dd3", null ],
-      [ "unique_copy", "dd/d7a/class_n_m2_d2.html#a6fc0515161ea9a066a51fc40e58a27b3", null ]
+      [ "compute_f", "dd/d7a/class_n_m2_d2.html#a3ee6e4c87cc8fa8dcce04c688adb8dd3", null ]
     ] ],
     [ "NM2D3", "d6/d88/class_n_m2_d3.html", [
       [ "NM2D3", "d6/d88/class_n_m2_d3.html#a3f577d5d3a28f5efce3f0c2e422342c9", null ],
       [ "compute_ddf", "d6/d88/class_n_m2_d3.html#a74a03cfa219f2c5c5c2dcaf812a3a8d3", null ],
       [ "compute_df", "d6/d88/class_n_m2_d3.html#aaa03e9db54bc45e4fbf8adb47f627f1a", null ],
-      [ "compute_f", "d6/d88/class_n_m2_d3.html#ac9b9b9d3d9114dea8b3cf6336a757ec5", null ],
-      [ "unique_copy", "d6/d88/class_n_m2_d3.html#ae2df48b6e843ef5705abc3f63d7b97ef", null ]
+      [ "compute_f", "d6/d88/class_n_m2_d3.html#ac9b9b9d3d9114dea8b3cf6336a757ec5", null ]
     ] ],
     [ "NM3D1", "df/d3d/class_n_m3_d1.html", [
       [ "NM3D1", "df/d3d/class_n_m3_d1.html#af37838d7143f12ca09fc9102ba763707", null ],
       [ "print", "df/d3d/class_n_m3_d1.html#a8a1f3e301f283dc7f72f69e2f6b4a0a8", null ],
-      [ "unique_copy", "df/d3d/class_n_m3_d1.html#aa851ff65c891a90e761d3b256f4a4b07", null ],
       [ "update_trial_status", "df/d3d/class_n_m3_d1.html#a684aeae222537b5a5f82067a140e3956", null ]
     ] ],
     [ "NM3D2", "df/d9a/class_n_m3_d2.html", [
       [ "NM3D2", "df/d9a/class_n_m3_d2.html#aeb2abb5fe90c0dd74062acc16bf58a58", null ],
       [ "compute_ddf", "df/d9a/class_n_m3_d2.html#a2820087c86f9217562fe831ba79fa5ee", null ],
       [ "compute_df", "df/d9a/class_n_m3_d2.html#a5dba3eef1854984d93f106dfb16feefa", null ],
-      [ "compute_f", "df/d9a/class_n_m3_d2.html#a51047f44d10a8d3af2720cefce653aa0", null ],
-      [ "unique_copy", "df/d9a/class_n_m3_d2.html#adc215a82114915d1b634b528ac159067", null ]
+      [ "compute_f", "df/d9a/class_n_m3_d2.html#a51047f44d10a8d3af2720cefce653aa0", null ]
     ] ],
     [ "NM3D3", "d8/da2/class_n_m3_d3.html", [
       [ "NM3D3", "d8/da2/class_n_m3_d3.html#a3241d0c18ed73a2171c449aa5628e7c9", null ],
       [ "compute_ddf", "d8/da2/class_n_m3_d3.html#aa89395e6109831e8a085574ce15b66a2", null ],
       [ "compute_df", "d8/da2/class_n_m3_d3.html#a32efee20a30149a35c74b02ae1c920b3", null ],
-      [ "compute_f", "d8/da2/class_n_m3_d3.html#a3f522478289599f2e625cceb6e8bc76e", null ],
-      [ "unique_copy", "d8/da2/class_n_m3_d3.html#a5e83dd928c0073b6c4cce3063f82281d", null ]
+      [ "compute_f", "d8/da2/class_n_m3_d3.html#a3f522478289599f2e625cceb6e8bc76e", null ]
     ] ],
     [ "DataNonlinearNM", "d3/db3/struct_data_nonlinear_n_m.html", [
       [ "EA", "d3/db3/struct_data_nonlinear_n_m.html#aedb8647fa3c0781574bc95c0178394a9", null ],
@@ -96,6 +91,7 @@ var group___section__n_m =
       [ "EIS", "d5/d13/struct_data_section_n_m2_d.html#adfd99a1108534451844aced066825fec", null ]
     ] ],
     [ "SectionNM2D", "d7/db2/class_section_n_m2_d.html", [
+      [ "Clone", "d7/db2/class_section_n_m2_d.html#a3f3073710450ef92f96e80d8d738146b", null ],
       [ "SectionNM2D", "d7/db2/class_section_n_m2_d.html#ab8ab134bccfa0b2dd00e76543a9d4829", null ],
       [ "initialize", "d7/db2/class_section_n_m2_d.html#a969171d396f20af7f74ee19a66ab0573", null ]
     ] ],
@@ -105,6 +101,7 @@ var group___section__n_m =
       [ "EIW", "d2/de6/struct_data_section_n_m3_d.html#a9c80e361a4489e5d3a136351a5bdb4fd", null ]
     ] ],
     [ "SectionNM3D", "db/dfd/class_section_n_m3_d.html", [
+      [ "Clone", "db/dfd/class_section_n_m3_d.html#ab345e34b4db107a1be259efbe29cde20", null ],
       [ "SectionNM3D", "db/dfd/class_section_n_m3_d.html#adb78e5b02b6da77e0a9de9bf574b5c23", null ],
       [ "initialize", "db/dfd/class_section_n_m3_d.html#a9c417fed76b6759f9b03474cef502299", null ]
     ] ],
@@ -121,6 +118,7 @@ var group___section__n_m =
       [ "compute_sf", "db/dda/class_surface_n_m3_d.html#aa9ff31dfd88d15cfed5279e1759342d2", null ]
     ] ],
     [ "VAFNM", "d7/dc8/class_v_a_f_n_m.html", [
+      [ "Clone", "d7/dc8/class_v_a_f_n_m.html#a6f814b055f6d05e5aa51218a19c4999e", null ],
       [ "VAFNM", "d7/dc8/class_v_a_f_n_m.html#adab6a13f0e291ead301c3d9f63216164", null ],
       [ "VAFNM", "d7/dc8/class_v_a_f_n_m.html#aa9bb47a67bea17e2af29cc7345f49ee1", null ],
       [ "compute_dh", "d7/dc8/class_v_a_f_n_m.html#ac0c1db452b943c97baf22ed466db52a9", null ],

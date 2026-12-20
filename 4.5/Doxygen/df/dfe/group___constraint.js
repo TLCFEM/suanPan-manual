@@ -217,6 +217,10 @@ var group___constraint =
       [ "reset_status", "d4/d5e/class_uniform_displacement.html#a97898ac462c7ba7cf29908f67e5d8164", null ],
       [ "update_status", "d4/d5e/class_uniform_displacement.html#a2bda8cc1eb0a453aa332dd8dfcc4a104", null ]
     ] ],
+    [ "GroupUniformDisplacement", "dc/d4f/class_group_uniform_displacement.html", [
+      [ "GroupUniformDisplacement", "dc/d4f/class_group_uniform_displacement.html#a80e6609e2a334c7e90eb17f0ce027846", null ],
+      [ "initialize", "dc/d4f/class_group_uniform_displacement.html#aef86bd0dda069968a5230732aebaa046", null ]
+    ] ],
     [ "Contact2D", "d4/da1/class_contact2_d.html", [
       [ "Contact2D", "d4/da1/class_contact2_d.html#a98257911c1614756ef4a71a03ee64f77", null ],
       [ "clear_status", "d4/da1/class_contact2_d.html#a169f693e4ddbb44d8bac8ea51771cec8", null ],

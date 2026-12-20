@@ -20,6 +20,10 @@ var group___material =
       [ "trial_stiffness", "da/de4/struct_data_couple_material.html#aa8e05ebaaca9421d19decc81fcfafc91", null ]
     ] ],
     [ "CoupleMaterial", "d7/dc2/class_couple_material.html", [
+      [ "Cloneable", "db/d09/class_couple_material_1_1_cloneable.html", [
+        [ "unique_copy", "db/d09/class_couple_material_1_1_cloneable.html#a0d1513488635f175da16301a706cb5f4", null ]
+      ] ],
+      [ "Clone", "d7/dc2/class_couple_material.html#aaf3f7bdfbcd0f4cbaee384f3fce45ed1", null ],
       [ "CoupleMaterial", "d7/dc2/class_couple_material.html#a8a848a8567a33d812d936aaba90fe21f", null ],
       [ "~CoupleMaterial", "d7/dc2/class_couple_material.html#a46e83d33c91173d168032b73abcd8e04", null ],
       [ "clear_status", "d7/dc2/class_couple_material.html#a658fb3d7b6138afaa54ddf0f75630b71", null ],
@@ -50,8 +54,7 @@ var group___material =
     ] ],
     [ "IsotropicCouple", "d3/d6f/class_isotropic_couple.html", [
       [ "IsotropicCouple", "d3/d6f/class_isotropic_couple.html#a96822820970acb88a989b920aa2b61b1", null ],
-      [ "initialize", "d3/d6f/class_isotropic_couple.html#ab3d4feb5a67245d9a1048e02985ddc52", null ],
-      [ "unique_copy", "d3/d6f/class_isotropic_couple.html#a82845048a1b17e56e8974929f1fd7afe", null ]
+      [ "initialize", "d3/d6f/class_isotropic_couple.html#ab3d4feb5a67245d9a1048e02985ddc52", null ]
     ] ],
     [ "ExternalMaterial", "db/d58/class_external_material.html", [
       [ "ExternalMaterial", "db/d58/class_external_material.html#a109edb6315c7d00d6c7a4a243eac81ab", null ],
@@ -67,7 +70,6 @@ var group___material =
       [ "record", "db/d58/class_external_material.html#a2a45d580bdfb0fcb1feb2dfb9911145c", null ],
       [ "reset_status", "db/d58/class_external_material.html#a7efd9675a002894f01453e2c91c38020", null ],
       [ "set_initial_history", "db/d58/class_external_material.html#a58437834512cd61914d39fe9d1a90c5a", null ],
-      [ "unique_copy", "db/d58/class_external_material.html#a41d312e6dd096bfe7d77b9ed686a2c2f", null ],
       [ "update_trial_status", "db/d58/class_external_material.html#a57acf18a92b57c3b318cc315dc64aaff", null ],
       [ "update_trial_status", "db/d58/class_external_material.html#ae38808393ad83a54a8cdd11b4cb8fab7", null ],
       [ "validate", "db/d58/class_external_material.html#a6ce9d7f9d495e18a6acfb33c89a869b1", null ]
@@ -126,10 +128,14 @@ var group___material =
       [ "trial_stress", "de/de9/struct_data_material.html#a96fe3a4834c603ff1d57e80dd0749aa2", null ]
     ] ],
     [ "Material", "dc/dee/class_material.html", [
+      [ "Cloneable", "d6/dce/class_material_1_1_cloneable.html", [
+        [ "unique_copy", "d6/dce/class_material_1_1_cloneable.html#ae6d2b721c298f85bb5bb557f8eda7be6", null ]
+      ] ],
       [ "MaterialProperty", "d3/d70/class_material_1_1_material_property.html", [
         [ "MaterialProperty", "d3/d70/class_material_1_1_material_property.html#a4a6dd89f1c270a5732464df9949c432f", null ],
         [ "operator()", "d3/d70/class_material_1_1_material_property.html#ae948370ebb668fc758e793b52c92c71e", null ]
       ] ],
+      [ "Clone", "dc/dee/class_material.html#a71df46f0d88bc9c7d0f51c06a7a0d2f9", null ],
       [ "Parameter", "dc/dee/class_material.html#aee528d0231227177295979000659d5ef", [
         [ "ELASTIC", "dc/dee/class_material.html#aee528d0231227177295979000659d5efa61a085f4807a9157f9381a9b543efda2", null ],
         [ "POISSON", "dc/dee/class_material.html#aee528d0231227177295979000659d5efa92a9a9519a6a4f5edd0b2694fe1c9122", null ],
@@ -202,7 +208,6 @@ var group___material =
       [ "get", "d0/df4/class_material_template.html#a31f3ca96145ce79c377625dce84f3be7", null ],
       [ "initialize", "d0/df4/class_material_template.html#a4f7e3f1490ab708a1b634def4db3eb7a", null ],
       [ "reset_status", "d0/df4/class_material_template.html#ab85261aebd19cf58b31825c4021145ca", null ],
-      [ "unique_copy", "d0/df4/class_material_template.html#a7b556247a910f8d4db1d282da9959162", null ],
       [ "update_trial_status", "d0/df4/class_material_template.html#a04c61c6eb2a8720e0a528b64d3679b87", null ]
     ] ],
     [ "pod2", "de/db5/group___material.html#ga80f3071508c2e5d5a97a113a1050cf6a", null ],

@@ -1,5 +1,6 @@
 var class_nonlinear_gurson =
 [
+    [ "Clone", "d1/dd0/class_nonlinear_gurson.html#a4509f2f4c7f492c66e04fde5c6aa93f8", null ],
     [ "NonlinearGurson", "d1/dd0/class_nonlinear_gurson.html#a7d41be101a1d0effeaa85a7d05f9ffaf", null ],
     [ "get", "d1/dd0/class_nonlinear_gurson.html#a4c1a75ec027edf0ad56e4f39b1218c79", null ],
     [ "initialize", "d1/dd0/class_nonlinear_gurson.html#acdd9b51bc5902bf6045affc48abd4251", null ],

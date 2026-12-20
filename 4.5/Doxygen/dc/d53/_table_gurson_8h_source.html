@@ -117,7 +117,7 @@ $(function(){initNavTree('dc/d53/_table_gurson_8h_source.html','../../',''); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="../../d5/de7/_nonlinear_gurson_8h.html">NonlinearGurson.h</a>&quot;</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../d9/db0/class_table_gurson.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../d9/db0/class_table_gurson.html#a98cb84471a72d3100882855fbd3ee907">TableGurson</a> final : <span class="keyword">public</span> <a class="code hl_function" href="../../d1/dd0/class_nonlinear_gurson.html#a7d41be101a1d0effeaa85a7d05f9ffaf">NonlinearGurson</a> {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="../../d9/db0/class_table_gurson.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="../../d9/db0/class_table_gurson.html#a98cb84471a72d3100882855fbd3ee907">TableGurson</a> final : <span class="keyword">public</span> <a class="code hl_typedef" href="../../d1/dd0/class_nonlinear_gurson.html#a4509f2f4c7f492c66e04fde5c6aa93f8">NonlinearGurson::Clone</a>&lt;TableGurson&gt; {</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">const</span> mat hardening_table;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    [[nodiscard]] vec2 compute_hardening(<span class="keywordtype">double</span>) <span class="keyword">const override</span>;</div>
@@ -135,14 +135,11 @@ $(function(){initNavTree('dc/d53/_table_gurson_8h_source.html','../../',''); });
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keywordtype">double</span>,     <span class="comment">// en</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <span class="keywordtype">double</span> = 0. <span class="comment">// density</span></div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    );</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    unique_ptr&lt;Material&gt; <a class="code hl_function" href="../../d9/db0/class_table_gurson.html#a576f9b54b3c2f4dd49fb0442e84cdd98">unique_copy</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
 <div class="ttc" id="a_nonlinear_gurson_8h_html"><div class="ttname"><a href="../../d5/de7/_nonlinear_gurson_8h.html">NonlinearGurson.h</a></div></div>
-<div class="ttc" id="aclass_nonlinear_gurson_html_a7d41be101a1d0effeaa85a7d05f9ffaf"><div class="ttname"><a href="../../d1/dd0/class_nonlinear_gurson.html#a7d41be101a1d0effeaa85a7d05f9ffaf">NonlinearGurson::NonlinearGurson</a></div><div class="ttdeci">NonlinearGurson(unsigned, double, double, double, double, double, double, double, double=0.)</div><div class="ttdef"><b>Definition</b> NonlinearGurson.cpp:26</div></div>
-<div class="ttc" id="aclass_table_gurson_html_a576f9b54b3c2f4dd49fb0442e84cdd98"><div class="ttname"><a href="../../d9/db0/class_table_gurson.html#a576f9b54b3c2f4dd49fb0442e84cdd98">TableGurson::unique_copy</a></div><div class="ttdeci">unique_ptr&lt; Material &gt; unique_copy() override</div><div class="ttdef"><b>Definition</b> TableGurson.cpp:40</div></div>
+<div class="ttc" id="aclass_nonlinear_gurson_html_a4509f2f4c7f492c66e04fde5c6aa93f8"><div class="ttname"><a href="../../d1/dd0/class_nonlinear_gurson.html#a4509f2f4c7f492c66e04fde5c6aa93f8">NonlinearGurson::Clone</a></div><div class="ttdeci">Cloneable&lt; Derived, NonlinearGurson &gt; Clone</div><div class="ttdef"><b>Definition</b> NonlinearGurson.h:54</div></div>
 <div class="ttc" id="aclass_table_gurson_html_a98cb84471a72d3100882855fbd3ee907"><div class="ttname"><a href="../../d9/db0/class_table_gurson.html#a98cb84471a72d3100882855fbd3ee907">TableGurson::TableGurson</a></div><div class="ttdeci">TableGurson(unsigned, double, double, mat &amp;&amp;, double, double, double, double, double, double=0.)</div><div class="ttdef"><b>Definition</b> TableGurson.cpp:36</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
