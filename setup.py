@@ -147,7 +147,7 @@ def install() -> None:
         install_requires=Path("requirements.txt").read_text().splitlines(),
         entry_points={
             "mkdocs.plugins": [
-                "overwrite_math = plugins.overwrite.overwrite:OverwriteMath",
+                "overwrite_content = plugins.overwrite.content:OverwriteContent",
             ]
         },
     )

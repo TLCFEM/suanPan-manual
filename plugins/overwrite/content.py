@@ -20,7 +20,9 @@ from mkdocs.plugins import BasePlugin
 from .embed import replace_embeds
 
 
-class OverwriteMath(BasePlugin):
+class OverwriteContent(BasePlugin):
+    """Fix rendered math and convert GitBook embeds in MkDocs output."""
+
     def on_post_page(self, output, /, *, page, config):
         output = re.sub(
             r"<span class=arithmatex>\\\(<span class=arithmatex>\\\(",

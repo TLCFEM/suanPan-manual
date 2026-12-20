@@ -13,10 +13,10 @@
 #  You should have received a copy of the GNU General Public License
 #  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-"""Apply the ``overwrite_math`` corrections to a built Zensical site.
+"""Apply the ``overwrite_content`` corrections to a built Zensical site.
 
 Zensical does not run MkDocs plugins, so the rewrites performed by
-``plugins/overwrite/overwrite.py`` are applied to the generated HTML after
+``plugins/overwrite/content.py`` are applied to the generated HTML after
 ``zensical build`` instead. This includes converting GitBook embed tags into
 iframes. Usage::
 
