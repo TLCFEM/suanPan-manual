@@ -34,3 +34,15 @@ peek stats
 `peek num_threads` and `peek num_nodes` print the current thread and node counts.
 
 `peek statistics` (or `peek stats`) prints accumulated timings for the major analysis phases.
+The printed labels are:
+
+1. `Preprocessing used`
+2. `Initialization used`
+3. `Updating model state used`
+4. `Assembling system used`
+5. `Processing constraints used`
+6. `Solving system used`
+7. `Postprocessing used`
+8. `Total tracked time`
+
+`Total tracked time` is the sum of the seven phase timings.

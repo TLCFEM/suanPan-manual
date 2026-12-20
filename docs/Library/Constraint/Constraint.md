@@ -42,6 +42,7 @@ The `constraint` command dispatches on a set of registered tokens, several of wh
 | `MinimumGap2D`, `MinGap2D` | `MinimumGap2D` |
 | `MinimumGap3D`, `MinGap3D` | `MinimumGap3D` |
 | `UniformDisp` | `UniformDisplacement` |
+| `GroupUniformDisp` | `GroupUniformDisplacement` |
 
 The `constraint` dispatch keywords and the standalone `fix` and `fix2` commands are separate entry points.
 Both `fix` and `fix2` reach the same factory and create `PenaltyBC` and `MultiplierBC` objects respectively.

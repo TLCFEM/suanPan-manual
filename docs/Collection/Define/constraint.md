@@ -34,3 +34,5 @@ The leading `constraint` keyword can be replaced by a dedicated first-level comm
 | `particlecollision2d`, `particlecollision3d` | `ParticleCollision2D`, `ParticleCollision3D` |
 | `moleculardynamics2d`, `moleculardynamics3d` | `MolecularDynamics2D`, `MolecularDynamics3D` |
 | `sleeve2d`, `sleeve3d` | `Sleeve2D`, `Sleeve3D` |
+| `uniformdisp`, `uniformdisplacement` | `UniformDisplacement` |
+| `groupuniformdisp`, `groupuniformdisplacement` | `GroupUniformDisplacement` |

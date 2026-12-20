@@ -169,6 +169,7 @@
 * [LinearSpring2D](Library/Constraint/LinearSpring2D.md)
 * [MPC](Library/Constraint/MPC.md)
 * [UniformDisplacement](Library/Constraint/UniformDisplacement.md)
+* [GroupUniformDisplacement](Library/Constraint/GroupUniformDisplacement.md)
 * [MolecularDynamics2D](Library/Constraint/MolecularDynamics2D.md)
 * [MolecularDynamics3D](Library/Constraint/MolecularDynamics3D.md)
 * [ParticleCollision](Library/Constraint/ParticleCollision.md)
