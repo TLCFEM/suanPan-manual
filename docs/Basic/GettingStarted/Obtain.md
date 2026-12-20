@@ -102,6 +102,35 @@ echo "alias suanpan=\"flatpak run io.github.tlcfem.suanPan\"" >> ~/.bashrc
 
 Then it is possible to use `suanpan` to invoke the application.
 
+## Android
+
+On Android devices, suanPan can be used through [Termux](https://termux.dev/).
+Only the [F-Droid build of Termux](https://f-droid.org/en/packages/com.termux/) can be used.
+The Google Play Store version of Termux cannot be used.
+The package supports `arm64` devices only.
+
+Grant Termux access to shared storage.
+
+```bash
+termux-setup-storage
+```
+
+Download the development package from the [release page](https://github.com/TLCFEM/suanPan/releases) to the default download location, then install it.
+
+```bash
+pkg install ~/storage/downloads/<package>.deb
+```
+
+After installation, invoke suanPan with the following command.
+
+```bash
+suanPan
+```
+
+The full walkthrough is shown in the video below.
+
+<iframe width="315" height="560" src="https://www.youtube.com/embed/LX_QzORQdF0" title="suanPan on Android" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ## Execute Program
 
 By default, the `AVX2` support is turned on to utilize CPU capability.
