@@ -74,8 +74,8 @@ To compile the binary, a compiler that supports **C++20** is required.
 
 GCC 13, Clang 18, VS 2026, Intel compilers and later versions of those compilers are tested with the source code.
 
-On Windows, Visual Studio with Intel oneAPI toolkit is recommended.
-Alternatively, [WinLibs](http://winlibs.com/) can be used if GCC compilers are preferred.
+On Windows, CMake with MSVC or GCC (via WinLibs) is recommended.
+[WinLibs](http://winlibs.com/) provides GCC compilers for Windows.
 
 On other platforms (Linux and macOS), simply use GCC which comes with a valid Fortran compiler.
 Clang can also be used for C/CPP code, but since Clang and GCC have different support for new C++ standards, successful compilation is not guaranteed with Clang.
