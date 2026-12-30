@@ -1,13 +1,15 @@
 var NAVTREEINDEX8 =
 {
-"d3/dff/class_mindlin.html#a0a35fcb8ec813e62bef659ef2cfbe6fc":[4,5,5,2,1],
-"d3/dff/class_mindlin.html#a506b1fe332ef761a307b66a9cb64d137":[4,5,5,2,7],
-"d3/dff/class_mindlin.html#ab0862da97faf96716718f175c92f85cc":[4,5,5,2,0],
-"d3/dff/class_mindlin.html#aca696e86ea5f4eaebebab7a72d55b673":[4,5,5,2,4],
-"d3/dff/class_mindlin.html#ada4f5947839cea4cf377da8e7a2563de":[4,5,5,2,3],
-"d3/dff/class_mindlin.html#ae103de29f713a098caa218db37b3547b":[4,5,5,2,6],
-"d3/dff/class_mindlin.html#ae63a53e3626c7d5ba23b774731fb8b8e":[4,5,5,2,2],
-"d3/dff/class_mindlin.html#af0508ce1ac5812dcb0b1214e2dc7fd08":[4,5,5,2,5],
+"d3/dff/_matrix_modifier_8hpp_source.html":[8,0,6,10,13],
+"d3/dff/class_mindlin.html":[4,5,6,2],
+"d3/dff/class_mindlin.html#a0a35fcb8ec813e62bef659ef2cfbe6fc":[4,5,6,2,1],
+"d3/dff/class_mindlin.html#a506b1fe332ef761a307b66a9cb64d137":[4,5,6,2,7],
+"d3/dff/class_mindlin.html#ab0862da97faf96716718f175c92f85cc":[4,5,6,2,0],
+"d3/dff/class_mindlin.html#aca696e86ea5f4eaebebab7a72d55b673":[4,5,6,2,4],
+"d3/dff/class_mindlin.html#ada4f5947839cea4cf377da8e7a2563de":[4,5,6,2,3],
+"d3/dff/class_mindlin.html#ae103de29f713a098caa218db37b3547b":[4,5,6,2,6],
+"d3/dff/class_mindlin.html#ae63a53e3626c7d5ba23b774731fb8b8e":[4,5,6,2,2],
+"d3/dff/class_mindlin.html#af0508ce1ac5812dcb0b1214e2dc7fd08":[4,5,6,2,5],
 "d4/d03/class_band_mat_spike_base.html":[4,11,13],
 "d4/d03/class_band_mat_spike_base.html#a0a6071a0570a27fe2983ec2f0ac0867d":[4,11,13,11],
 "d4/d03/class_band_mat_spike_base.html#a16ece7bf1cec1b0029c7e499ee4a2195":[4,11,13,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "d4/d6b/class_element_base.html#aa82046b41089f1a180875739e4c7dade":[4,5,16,18],
 "d4/d6b/class_element_base.html#aa84288bc71b07cc85acc229ebe8a16a1":[4,5,16,64],
 "d4/d6b/class_element_base.html#aa99a2853b04f8f60dd394d2418ea859c":[4,5,16,2],
-"d4/d6b/class_element_base.html#aa9ba7ffa78256e33ba939a9361073ef1":[4,5,16,83],
-"d4/d6b/class_element_base.html#aaeecb3fe68bebe7f3d321910490a5c46":[4,5,16,90],
-"d4/d6b/class_element_base.html#aaf83ed16e5686a34df72bcc82cb99904":[4,5,16,42]
+"d4/d6b/class_element_base.html#aa9ba7ffa78256e33ba939a9361073ef1":[4,5,16,83]
 };

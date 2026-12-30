@@ -2,6 +2,7 @@ var group___element =
 [
     [ "Beam", "d2/df0/group___beam.html", "d2/df0/group___beam" ],
     [ "Cube", "de/ddf/group___cube.html", "de/ddf/group___cube" ],
+    [ "Utility", "da/d46/group___utility.html", "da/d46/group___utility" ],
     [ "Membrane", "d1/d0e/group___membrane.html", "d1/d0e/group___membrane" ],
     [ "Particle", "d5/da0/group___particle.html", "d5/da0/group___particle" ],
     [ "Patch", "d8/d7e/group___patch.html", "d8/d7e/group___patch" ],
@@ -9,7 +10,6 @@ var group___element =
     [ "Shell", "d0/d8c/group___shell.html", "d0/d8c/group___shell" ],
     [ "Special", "dc/d27/group___special.html", "dc/d27/group___special" ],
     [ "Truss", "de/d05/group___truss.html", "de/d05/group___truss" ],
-    [ "Utility", "da/d46/group___utility.html", "da/d46/group___utility" ],
     [ "suanpan", "d6/d9c/namespacesuanpan.html", null ],
     [ "suanpan::parser", "d5/dcb/namespacesuanpan_1_1parser.html", null ],
     [ "ElementExample", "de/dec/class_element_example.html", [
