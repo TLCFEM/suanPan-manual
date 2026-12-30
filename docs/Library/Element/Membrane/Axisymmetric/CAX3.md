@@ -5,6 +5,8 @@ Axisymmetric Linear Triangle
 * Number of Nodes: 3
 * Number of DoFs: 2
 * DoF Label: RADIAL, AXIAL
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ## Background
 
@@ -23,6 +25,9 @@ The stiffness is
 $$
 \mathbf K^e=2\pi r_c A\,\mathbf B^\mathrm T\mathbf D\mathbf B.
 $$
+
+The body force and the consistent mass matrix are integrated with a four-point third-order triangle rule, using the axisymmetric weight $$2\pi r$$ at each quadrature point.
+The density is constant, so the assembled mass matrix does not change with the state.
 
 The material must supply an axisymmetric tangent matrix, and the parent page [`CAX4`](CAX4.md) derives the full four-component formulation.
 

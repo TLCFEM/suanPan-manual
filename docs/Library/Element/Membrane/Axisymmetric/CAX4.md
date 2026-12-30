@@ -5,6 +5,8 @@ Axisymmetric Linear Quadrilateral
 * Number of Nodes: 4
 * Number of DoFs: 2
 * DoF Label: RADIAL, AXIAL
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ## Background
 
@@ -39,6 +41,7 @@ $$
 $$
 
 The default quadrature is the full $$2\times2$$ Gauss rule, and no reduced-integration token is registered for [`CAX4`](CAX4.md) in the element parser.
+The body force is assembled at the same $$2\times2$$ Gauss points as the stiffness, while the consistent mass matrix uses a three-by-three Gauss rule.
 
 Because the hoop strain contains $$1/r$$, the formulation is singular on the symmetry axis and the Gauss points should stay at positive radius.
 

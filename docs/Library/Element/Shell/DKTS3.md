@@ -5,6 +5,8 @@ DKT Triangle Shell
 * Number of Nodes: 3
 * Number of DoFs: 6 (Translation, Translation, Translation, Rotation, Rotation, Rotation)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ![encoding](../PIC/T3.svg)
 
@@ -27,6 +29,8 @@ The plate interpolation applies the discrete Kirchhoff constraint at the same th
 At a fibre of coordinate $$z$$ the strain is $$\mathbf\varepsilon(z)=\mathbf B_m\mathbf d_m+z\,\mathbf B_p\mathbf d_p$$, giving the membrane, bending and membrane--bending coupling blocks described on [ShellBase](ShellBase.md).
 
 Gauss integration through the thickness uses the selected number of layers, with $$z=\xi t/2$$ by default for three points.
+
+The consistent mass matrix combines a membrane block with the Allman drilling correction and a plate block with translational and rotary inertia, and the body force is rotated from local to global coordinates together with the stiffness.
 
 The local triad is built from the element geometry and the resistance and stiffness are rotated back to global coordinates by `ShellBase`.
 

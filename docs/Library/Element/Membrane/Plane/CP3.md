@@ -27,7 +27,7 @@ N_{1,y}&N_{1,x}&N_{2,y}&N_{2,x}&N_{3,y}&N_{3,x}
 $$
 
 Because $$\mathbf B$$ and $$\mathbf D$$ are constant, the single-centre-point rule is exact for homogeneous material and $$\mathbf K^e=A\,t\,\mathbf B^\mathrm T\mathbf D\mathbf B$$.
-The same centroid rule is used for the consistent mass matrix and the body-force vector.
+The consistent mass matrix uses the exact constant-strain-triangle coefficients $$(\rho tA/12)[2,1,1]$$, whereas the body-force vector still uses the centroid shape functions.
 The quadratic triangle [`CP6`](CP6.md) removes the constant-strain restriction by adding edge midnodes and a three-point rule.
 For axisymmetric problems the analogous constant-strain triangle is [`CAX3`](../Axisymmetric/CAX3.md).
 

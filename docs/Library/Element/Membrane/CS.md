@@ -5,6 +5,8 @@ Couple Stress Mixed Triangle/Quadrilateral
 * Number of Nodes: 3, 4, 5, 6, 7, 8
 * Number of DoFs: 3 (Translation, Translation, Rotation)
 * DoF Label: U1, U2, UR3
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ## Background
 
@@ -19,6 +21,8 @@ $$
 The six-field mixed variational principle used in the implementation introduces the displacement, rotation, strain, curvature, stress and couple stress as independent fields and removes the need for a local iteration.
 The characteristic length $$l$$ couples the curvature energy to the strain energy and sets the scale at which rotational effects become significant.
 A negative $$l$$ makes the element estimate the length as the square root of the element area, while a positive value fixes it explicitly.
+`CSMT3` uses the exact constant-strain mass coefficients and centroid body-force values, while the other variants assemble the consistent mass matrix and the body force at the same integration points as the stiffness.
+Both act only on the two translation DoFs, so the drilling rotation carries no mass or body-force term.
 The membrane geometries mirror the [`CP`](Plane/CP4.md) family, so the triangular and quadrilateral variants share the node ordering of [`CP3`](Plane/CP3.md) and [`CP8`](Plane/CP8.md).
 The formulation is objective for the rotation but does not by itself regularise softening; additional regularisation is required for fracture problems, for which [`DCP3`](PFM/DCP3.md) and [`DCP4`](PFM/DCP4.md) are available.
 

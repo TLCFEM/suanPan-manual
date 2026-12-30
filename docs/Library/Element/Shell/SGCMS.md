@@ -7,6 +7,8 @@ A planar shell element uses SGCMQ for membrane action and the DKT4 element for p
 * Number of Nodes: 4
 * Number of DoFs: 6 (Translation, Translation, Translation, Rotation, Rotation, Rotation)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 * Integration Membrane: Five-Point Irons Scheme
 * Integration Plate: 3rd Gauss Scheme
 
@@ -23,6 +25,8 @@ The plate part imposes the Kirchhoff condition at the four edge midpoints and us
 At a fibre of coordinate $$z$$ the strain is $$\mathbf\varepsilon=\mathbf B_m\mathbf d_m+z\,\mathbf B_p\mathbf d_p$$, which produces the coupled membrane--bending stiffness blocks described on [ShellBase](ShellBase.md).
 
 Unlike [S4](S4.md), no transverse shear strain is retained, so the plate is a thin-plate model that is free of shear locking.
+
+The consistent mass matrix combines a membrane block with the SGCMQ drilling interpolation and a plate block with translational and rotary inertia, and the body force is transformed from the local to the global frame.
 
 !!! info "deviation from theory"
     The plate part enforces the Kirchhoff condition only at the four midpoints and has no transverse shear energy.

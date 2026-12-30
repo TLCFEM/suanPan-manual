@@ -6,6 +6,8 @@ Bilinear Quadrilateral With Crack Phase
 * Number of DoFs: 3 (Translation, Translation, Damage)
 * DoF Label: U1, U2, DAMAGE
 * Integration Scheme: 2nd Order Gauss
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 * Zero Mass Entries On Damage DoFs
 
 ![encoding](../../PIC/Q4.svg)
@@ -31,6 +33,7 @@ The history field $$\mathcal H=\max\psi$$ drives damage evolution and prevents h
 
 The staggered version omits the displacement-damage coupling blocks, while `DCP4M` includes the term $$-2(1-d)\mathbf B^\mathrm T\mathbf\sigma\mathbf N^\mathrm T$$ in the off-diagonal blocks for a monolithic solve.
 A $$2\times2$$ Gauss rule is used, and a negative characteristic length is replaced by $$2\sqrt{A}$$ from the element area.
+The consistent mass matrix is integrated at the same four Gauss points as the stiffness and has zero entries on the damage DoF, while the body force acts only on the two translation DoFs.
 See [`DCP3`](DCP3.md) for the derivation of the coupled equations and the role of the history variable.
 
 ## Syntax

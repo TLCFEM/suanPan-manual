@@ -5,6 +5,8 @@ DKT Quadrilateral Plate
 * Number of Nodes: 4
 * Number of DoFs: 3 (Translation, Rotation, Rotation)
 * DoF Label: U3, UR1, UR2
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ![encoding](../PIC/Q4.svg)
 
@@ -21,6 +23,8 @@ The curvature matrix has the same form $$\mathbf\kappa=(\beta_{x,x},\,\beta_{y,y
 The in-plane integration uses 2-by-2 Gauss points, and the thickness integration uses the selected number of Gauss points with a default of three.
 
 No transverse shear energy is included, so the element is a thin-plate element that is free of shear locking but cannot represent thick-plate shear deformation.
+
+The consistent mass matrix uses the same 2-by-2 in-plane rule as the bending stiffness and contains the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force acts only on the transverse displacement $$U_3$$.
 
 !!! info "deviation from theory"
     The discrete Kirchhoff condition is satisfied only at the four edge midpoints and not pointwise.

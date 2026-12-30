@@ -19,14 +19,14 @@ The versions shown are those the project is built and tested against.
 - [CUDA](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/) 12.9
 - [Catch2](https://github.com/catchorg/Catch2) 3.16.1
 - [FEAST](http://www.feast-solver.org/) 4.0
-- [HDF5](https://www.hdfgroup.org/solutions/hdf5/) 2.2.0
+- [HDF5](https://www.hdfgroup.org/solutions/hdf5/) 2.3.1
 - [MAGMA](https://icl.utk.edu/magma/) 2.10.0
 - [OpenBLAS](https://github.com/xianyi/OpenBLAS) 0.3.34
 - [SPIKE](http://www.spike-solver.org/) 1.0
 - [SuperLU MT](https://portal.nersc.gov/project/sparse/superlu/) 4.0.0
 - [SuperLU](https://portal.nersc.gov/project/sparse/superlu/) 7.0.1
 - [TBB](https://github.com/oneapi-src/oneTBB) 2023.1.0
-- [VTK](https://vtk.org/) 9.7.2
+- [VTK](https://vtk.org/) 9.7.3
 - [argparse](https://github.com/p-ranav/argparse)
 - [cpp-linenoise](https://github.com/yhirose/cpp-linenoise)
 - [exprtk](https://github.com/ArashPartow/exprtk) 0.0.3

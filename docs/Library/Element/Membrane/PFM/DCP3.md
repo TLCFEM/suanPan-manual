@@ -6,6 +6,8 @@ Constant Strain Triangle With Crack Phase
 * Number of DoFs: 3 (Translation, Translation, Damage)
 * DoF Label: U1, U2, DAMAGE
 * Integration Scheme: Single Point Centre
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 * Zero Mass Entries On Damage DoFs
 
 ![encoding](../../PIC/T3.svg)
@@ -31,6 +33,7 @@ The history field $$\mathcal H=\max_t\psi(t)$$ enforces irreversibility of crack
 The displacement and damage fields use the same nodal interpolation, so each node carries `U1`, `U2` and `DAMAGE`.
 In the staggered scheme the coupling blocks are omitted and the two fields are solved in sequence; the `DCP3M` variant keeps the coupling blocks and solves monolithically.
 The element uses one centroid integration point, so the strain is constant over the triangle and $$l$$ defaults to $$2\sqrt{A}$$ when a negative value is supplied.
+The consistent mass matrix uses the exact constant-strain-triangle coefficients with zero entries on the damage DoF, and the body force is applied at the centroid to the two translation DoFs.
 
 !!! warning "implementation limitation"
     A single integration point makes the history field constant over each triangle, so the crack band cannot vary inside an element.

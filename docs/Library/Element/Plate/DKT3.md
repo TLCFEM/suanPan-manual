@@ -5,6 +5,8 @@ DKT Triangle Plate
 * Number of Nodes: 3
 * Number of DoFs: 3 (Translation, Rotation, Rotation)
 * DoF Label: U3, UR1, UR2
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ![encoding](../PIC/T3.svg)
 
@@ -66,6 +68,7 @@ which expresses the midside rotation in terms of the nodal transverse displaceme
 The rotation values at the three corners and three midpoints are then used to fit the polynomial field in $$\{1,x,y,xy,x^2,y^2\}$$, and differentiation yields the curvature matrix $$\mathbf B$$.
 
 The element stiffness is assembled from the three midside integration points and from the selected number of Gauss points through the thickness.
+The consistent mass matrix uses a four-point third-order triangle rule and contains both the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force acts only on the transverse displacement $$U_3$$.
 
 ## Syntax
 

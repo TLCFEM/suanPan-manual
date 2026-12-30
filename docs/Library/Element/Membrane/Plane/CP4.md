@@ -104,6 +104,7 @@ The penalty argument is converted to its absolute value, so a negative entry has
 
 `CP4R` forces reduced integration with hourglassing control, so the reduced-integration switch is dropped: `element CP4R (1) (2...5) (6) [7] [8] [9]` reads thickness, nonlinear-geometry switch and hourglassing penalty multiplier.
 `NonlocalCP4` is the nonlocal-damage variant; `element NonlocalCP4 (1) (2...5) (6) [7]` takes the material tag and optional thickness (default 1.0), requires a material with exactly one nonlocal variable, and adds an NL1 DoF at every node.
+It assembles mass and body force only on the translational DoFs; the nonlocal DoF carries no mass.
 
 ## References
 

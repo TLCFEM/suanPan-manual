@@ -29,6 +29,7 @@ The full `GCMQ` adds three enhanced strain modes to avoid excessive stiffness on
 The simplified `SGCMQ` omits these modes and the associated internal variables, giving a cheaper displacement-like element that is the membrane part of the shell [SGCMS](../../Shell/SGCMS.md).
 
 The three available integration rules are a five-point Irons rule, a third-order Lobatto rule and a third-order Gauss rule, selected by the letters `I`, `L` and `G`.
+Regardless of the selected stiffness scheme, the consistent mass matrix and the body force use a three-by-three Gauss rule and include the drilling interpolation, so the rotation DoF participates in both.
 
 ## References
 

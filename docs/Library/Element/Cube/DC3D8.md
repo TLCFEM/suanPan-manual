@@ -3,6 +3,8 @@
 * Number of Nodes: 8
 * Number of DoFs: 4 (Translation, Translation, Translation, Damage)
 * DoF Label: U1, U2, U3, DAMAGE
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ## Theory
 
@@ -59,6 +61,7 @@ The staggered `DC3D8` variant omits the coupling blocks and holds $$\mathcal H$$
 
 The element uses the $$2\times2\times2$$ Gauss rule.
 If the characteristic-length argument is negative, the implementation sets $$l=\sqrt[3]{V}$$ from the element volume $$V$$.
+The consistent mass matrix is assembled from the same eight integration points, and the body force likewise acts only on the translational DoFs; the damage DoF carries no mass and no body-force contribution.
 
 ## Syntax
 

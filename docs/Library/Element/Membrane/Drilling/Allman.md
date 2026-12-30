@@ -6,6 +6,7 @@ Allman's Triangle With Drilling DoFs
 * Number of DoFs: 3 (Translation, Translation, Rotation)
 * DoF Label: U1, U2, UR3
 * Integration Scheme: 3-Point Mid-edge
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ![encoding](../../PIC/T3.svg)
 
@@ -39,6 +40,9 @@ and the element stiffness is the usual $$\mathbf K=\int_A\mathbf B^{\mathsf T}\m
 
 The integration is performed at the three midside points with equal weight $$At/3$$, where $$A$$ is the triangle area; this is the origin of the `3-Point Mid-edge` label.
 
+The consistent mass matrix uses a six-point degree-4 triangle rule that accounts for the Allman drilling correction, and it is assembled only when the material supplies a nonzero density.
+The element has no body-force contribution.
+
 The same mid-edge idea underlies the quadrilateral drilling elements [GQ12](GQ12.md) and [GCMQ](GCMQ.md), while the plate-side discrete Kirchhoff interpolation used in shells is described on [DKT3](../../Plate/DKT3.md).
 
 !!! info "deviation from theory"
@@ -70,6 +74,7 @@ element Allman (1) (2...4) (5) [6]
 * The midside correction depends on rotation differences only, so a uniform drilling rotation produces no membrane strain and no drilling stiffness from a single element.
 * Restrain the UR3 DoF where necessary, since the Allman interpolation gives no stiffness to a uniform drilling rotation.
 * The element supports a consistent mass matrix when the material supplies a nonzero density and records the material response at the three integration points.
+* The element does not assemble a body-force contribution.
 * Use [GQ12](GQ12.md) instead when a four-node membrane with the same DoF layout is required.
 
 ## References

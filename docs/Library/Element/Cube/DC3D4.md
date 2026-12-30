@@ -3,6 +3,8 @@
 * Number of Nodes: 4
 * Number of DoFs: 4 (Translation, Translation, Translation, Damage)
 * DoF Label: U1, U2, U3, DAMAGE
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ## Theory
 
@@ -16,6 +18,7 @@ The discrete damage block is $$\mathbf K_{dd}=\int_\Omega\left[(2H+G_c/l)\mathbf
 
 The tetrahedral element uses one integration point at the centroid, so all fields are constant over the element.
 If the characteristic-length argument is negative, the implementation sets $$l=2\sqrt[3]{V}$$ from the element volume $$V$$.
+The consistent mass matrix uses the exact constant-strain tetrahedron coefficients, $$2\rho V/20$$ on the diagonal and $$\rho V/20$$ elsewhere, and, like the body force, acts only on the translational DoFs; the damage DoF carries no mass and no body-force contribution.
 
 !!! info "deviation from theory"
     The automatic length is twice the cube root of the element volume, whereas the hexahedral [DC3D8](DC3D8.md) uses $$\sqrt[3]{V}$$, so the two variants regularise the crack over different widths for the same element size.

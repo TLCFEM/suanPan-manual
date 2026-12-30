@@ -5,6 +5,8 @@ Mindlin Plate Element
 * Number of Nodes: 4
 * Number of DoFs: 3 (Translation, Rotation, Rotation)
 * DoF Label: U3, UR1, UR2
+* Supports Body Force
+* Constant Consistent Mass Matrix With Same Order Integration
 
 ![encoding](../PIC/Q4.svg)
 
@@ -41,6 +43,8 @@ This one-point rule is equivalent to an assumed-shear-strain or mixed formulatio
     No separate shear correction factor is computed from the section shape, so that factor is absorbed into the penalty coefficient.
 
 The bending part is integrated with 2-by-2 Gauss points in the plane and with the chosen number of Gauss layers through the thickness.
+
+The consistent mass matrix uses the same 2-by-2 in-plane rule and contains the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force acts only on the transverse displacement $$U_3$$.
 
 ## Syntax
 

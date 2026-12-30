@@ -49,6 +49,11 @@ For example, if a standard sinusoidal wave is used as excitation, its initial di
 Its initial velocity, however, must be unity.
 If it is not set to unity, the results may oscillate.
 
+For integrators that declare themselves sensitive to initial conditions, the solver checks at the beginning of a dynamic step whether the initial acceleration satisfies the equation of motion together with the applied load, damping, nonviscous and constraint forces.
+If the relative residual exceeds the single-precision machine epsilon, a warning is emitted because an inconsistent initial acceleration makes the response oscillate and lose the theoretical order of accuracy of the integrator.
+Specifying a consistent initial acceleration avoids the warning.
+Newmark requests the check only for the trapezoidal rule, that is when its third argument is $$1/2$$, while the explicit Tchamwa integrator opts out.
+
 Some material models support user-defined initial history variables.
 This can be useful when modelling, for example, rolled or annealed metal.
 Different material models may store history variables in different layouts.
