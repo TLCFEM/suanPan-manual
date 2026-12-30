@@ -27,7 +27,7 @@ var searchData=
   ['bathetwostep_24',['BatheTwoStep',['../d9/dd7/class_bathe_two_step.html#a77560e5fac105767ed19b6fa4896f846',1,'BatheTwoStep']]],
   ['bcast_5ffrom_5froot_25',['bcast_from_root',['../da/d46/group___utility.html#gae72d88aec94f2872617c10c3a0c144fe',1,'suanPan.h']]],
   ['bead_26',['Bead',['../d5/d68/class_bead.html#aebfc44ce1accceaf84808f007ad139b3',1,'Bead']]],
-  ['beam_27',['beam',['../db/da3/namespacesuanpan_1_1shape.html#ab81a3b27c41e43145166a886dae522bd',1,'suanpan::shape']]],
+  ['beam_27',['beam',['../db/da3/namespacesuanpan_1_1shape.html#a99830381e44e3fbe4f2df798da37b5f7',1,'suanpan::shape::beam(const T int_pts, const double length)'],['../db/da3/namespacesuanpan_1_1shape.html#ae129560e5128efbfcaa4849f3fb49657',1,'suanpan::shape::beam(const T int_pts, const Order order, const double length)']]],
   ['begin_28',['begin',['../d9/df2/group___domain.html#ga7bfcc96a0c37e9a615657b0e25d36ba2',1,'Storage::begin()'],['../d9/df2/group___domain.html#gada24dbb9bbd8bbb5f669e50614db6c79',1,'begin():&#160;Storage.hpp']]],
   ['bfgs_29',['BFGS',['../d0/d54/class_b_f_g_s.html#a95ca5cd214b13099bc527f2d4f1966b8',1,'BFGS']]],
   ['bfs_5flevels_30',['bfs_levels',['../d2/dce/namespacesuanpan_1_1detail.html#a9b30de48cec8f778d399bbf32f44e7b6',1,'suanpan::detail']]],

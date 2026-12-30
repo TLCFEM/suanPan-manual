@@ -11,7 +11,7 @@ var class_element =
     [ "clear_node_ptr", "d5/d50/class_element.html#a3c19e5807b567184bdeeb295bed108ed", null ],
     [ "clear_status", "d5/d50/class_element.html#ab850846dc96ea6cd7c738fba35d29374", null ],
     [ "commit_status", "d5/d50/class_element.html#ae6ed68a69a1f746d1cb40fc0e6499d31", null ],
-    [ "compute_shape_function", "d5/d50/class_element.html#aeb88200e8c8949e006aa012a706dc905", null ],
+    [ "compute_shape_function", "d5/d50/class_element.html#a2736d1c94173cc2a5e755afeee0ded8a", null ],
     [ "get", "d5/d50/class_element.html#a4d1dcdafc45a94952099d19d476e6486", null ],
     [ "get_characteristic_length", "d5/d50/class_element.html#a59e3b7d6b859e9063964d6f0e9043a00", null ],
     [ "get_complementary_energy", "d5/d50/class_element.html#ad8fb48eb4d2298824b3f5ebd7d5c6831", null ],

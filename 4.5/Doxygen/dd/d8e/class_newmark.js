@@ -5,6 +5,7 @@ var class_newmark =
     [ "assemble_resistance", "dd/d8e/class_newmark.html#aee6cfb17bedb33bd55d83db07db07120", null ],
     [ "from_incre_acceleration", "dd/d8e/class_newmark.html#a2ab4c2b9a833204af62e99bc3e3d9ca2", null ],
     [ "from_incre_velocity", "dd/d8e/class_newmark.html#adb0e4d960c480ec61112e95bd9a100be", null ],
+    [ "initial_condition_sensitive", "dd/d8e/class_newmark.html#ade771eb04d1d28f805c013bffdf0cc39", null ],
     [ "print", "dd/d8e/class_newmark.html#af32858c94c54a725741700c5c1007ade", null ],
     [ "update_parameter", "dd/d8e/class_newmark.html#a64c3ed32ca750894e0301cc15820a8e8", null ],
     [ "update_trial_status", "dd/d8e/class_newmark.html#a1c6a32d40a40d6b377d38570c03f4dc6", null ],

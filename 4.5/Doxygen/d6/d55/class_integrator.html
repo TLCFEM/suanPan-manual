@@ -130,6 +130,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a876b5faffe19cec9a36071477629af90" id="r_a876b5faffe19cec9a36071477629af90"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a876b5faffe19cec9a36071477629af90">set_domain</a> (const std::weak_ptr&lt; <a class="el" href="../../d4/d83/class_domain_base.html">DomainBase</a> &gt; &amp;)</td></tr>
 <tr class="memitem:a9a18b162e89034cc0ee5efb3b19ca5dc" id="r_a9a18b162e89034cc0ee5efb3b19ca5dc"><td class="memItemLeft" align="right" valign="top">shared_ptr&lt; <a class="el" href="../../d4/d83/class_domain_base.html">DomainBase</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a18b162e89034cc0ee5efb3b19ca5dc">get_domain</a> () const</td></tr>
 <tr class="memitem:a877129a65c0a537e642757973da64920" id="r_a877129a65c0a537e642757973da64920"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a877129a65c0a537e642757973da64920">initialize</a> ()</td></tr>
+<tr class="memitem:a021e6adc3966e15591077ac4d6c52591" id="r_a021e6adc3966e15591077ac4d6c52591"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a021e6adc3966e15591077ac4d6c52591">initial_condition_sensitive</a> () const</td></tr>
 <tr class="memitem:ad383ad0cdf6b4007befa53850c202d4d" id="r_ad383ad0cdf6b4007befa53850c202d4d"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="#a430d36c8dafccf42862127903037afea">Type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad383ad0cdf6b4007befa53850c202d4d">type</a> () const</td></tr>
 <tr class="memitem:a591476dad967fcbf8b6a5f17eeeeaed6" id="r_a591476dad967fcbf8b6a5f17eeeeaed6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a591476dad967fcbf8b6a5f17eeeeaed6">set_time_step_switch</a> (bool)</td></tr>
 <tr class="memitem:ad6d137b13bc9777e4a81038ca739b904" id="r_ad6d137b13bc9777e4a81038ca739b904"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6d137b13bc9777e4a81038ca739b904">allow_to_change_time_step</a> () const</td></tr>
@@ -1065,6 +1066,34 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d55/class_integrator_a26d4aafa57aedaebde86ffdef0a5e287_icgraph.svg" width="534" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
+
+</div>
+</div>
+<a id="a021e6adc3966e15591077ac4d6c52591" name="a021e6adc3966e15591077ac4d6c52591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a021e6adc3966e15591077ac4d6c52591">&#9670;&#160;</a></span>initial_condition_sensitive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Integrator::initial_condition_sensitive </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Indicate whether the convergence order is sensitive to the consistency of the initial acceleration. Sensitive integrators use the initial acceleration as the starting point of the recurrence and require it to satisfy the equation of motion, otherwise the theoretical order is not recovered. Integrators that start from the given displacement and velocity only can override this method and return false. </p>
+
+<p>Reimplemented in <a class="el" href="../../dd/d8e/class_newmark.html#ade771eb04d1d28f805c013bffdf0cc39">Newmark</a>, and <a class="el" href="../../dd/d2b/class_tchamwa.html#a35c8c4cb094a7e6c8c9ead34860df7d5">Tchamwa</a>.</p>
 
 </div>
 </div>

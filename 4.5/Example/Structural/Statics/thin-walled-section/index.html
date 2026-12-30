@@ -32,31 +32,31 @@
 <a id=__codelineno-1-7 name=__codelineno-1-7></a><span class=n>geometry</span><span class=o>.</span><span class=n>create_mesh</span><span class=p>(</span><span class=n>mesh_sizes</span><span class=o>=</span><span class=p>[</span><span class=mf>0.1</span><span class=p>])</span>
 <a id=__codelineno-1-8 name=__codelineno-1-8></a><span class=n>section</span> <span class=o>=</span> <span class=n>Section</span><span class=p>(</span><span class=n>geometry</span><span class=p>)</span>
 <a id=__codelineno-1-9 name=__codelineno-1-9></a><span class=n>section</span><span class=o>.</span><span class=n>plot_mesh</span><span class=p>(</span><span class=n>title</span><span class=o>=</span><span class=s2>"Circular Section Mesh"</span><span class=p>)</span>
-</code></pre></div></td></tr></table></div> <p><img alt=png src=../thin-walled-section_files/thin-walled-section_3_0.png></p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span></pre></div></td><td class=code><div><pre><span></span><code>&lt;Axes: title={'center': 'Circular Section Mesh'}&gt;
+</code></pre></div></td></tr></table></div> <p><img alt=png src=../thin-walled-section_files/thin-walled-section_3_0.png></p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-18-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-18-1 name=__codelineno-18-1></a>&lt;Axes: title={'center': 'Circular Section Mesh'}&gt;
 </code></pre></div></td></tr></table></div> <p>The mesh is generated internally using second-order triangular elements (CPS6 in ABAQUS notation). One can check the details of the created elements. The following shows the first element.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-2-1>1</a></span>
 <span class=normal><a href=#__codelineno-2-2>2</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-2-1 name=__codelineno-2-1></a><span class=n>ele</span> <span class=o>=</span> <span class=n>section</span><span class=o>.</span><span class=n>elements</span><span class=p>[</span><span class=mi>0</span><span class=p>]</span>
 <a id=__codelineno-2-2 name=__codelineno-2-2></a><span class=nb>print</span><span class=p>(</span><span class=n>ele</span><span class=p>)</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span>
-<span class=normal>3</span>
-<span class=normal>4</span>
-<span class=normal>5</span></pre></div></td><td class=code><div><pre><span></span><code>el_id: 0
-coords: [[-4.34131813 -4.06423264 -4.0599279  -4.20277539 -4.06208027 -4.20062302]
- [-2.05329056 -2.27511995 -1.92020289 -2.16420526 -2.09766142 -1.98674672]]
-node_ids: [ 71  72  65 634 635 636]
-material: Material(name='default', elastic_modulus=1, poissons_ratio=0, yield_strength=1, density=1, color='w')
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-19-1>1</a></span>
+<span class=normal><a href=#__codelineno-19-2>2</a></span>
+<span class=normal><a href=#__codelineno-19-3>3</a></span>
+<span class=normal><a href=#__codelineno-19-4>4</a></span>
+<span class=normal><a href=#__codelineno-19-5>5</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-19-1 name=__codelineno-19-1></a>el_id: 0
+<a id=__codelineno-19-2 name=__codelineno-19-2></a>coords: [[-4.34131813 -4.06423264 -4.0599279  -4.20277539 -4.06208027 -4.20062302]
+<a id=__codelineno-19-3 name=__codelineno-19-3></a> [-2.05329056 -2.27511995 -1.92020289 -2.16420526 -2.09766142 -1.98674672]]
+<a id=__codelineno-19-4 name=__codelineno-19-4></a>node_ids: [ 71  72  65 634 635 636]
+<a id=__codelineno-19-5 name=__codelineno-19-5></a>material: Material(name='default', elastic_modulus=1, poissons_ratio=0, yield_strength=1, density=1, color='w')
 </code></pre></div></td></tr></table></div> <h3 id=area>Area</h3> <p>The library has implemented basic utility functions for elements, such that basic properties for each element can be conveniently obtained.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-3-1>1</a></span>
 <span class=normal><a href=#__codelineno-3-2>2</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-3-1 name=__codelineno-3-1></a><span class=nb>print</span><span class=p>(</span><span class=s2>"(area, qx, qy, ixx, iyy, ixy, e, g, rho)"</span><span class=p>)</span>
 <a id=__codelineno-3-2 name=__codelineno-3-2></a><span class=nb>print</span><span class=p>(</span><span class=n>ele</span><span class=o>.</span><span class=n>geometric_properties</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span></pre></div></td><td class=code><div><pre><span></span><code>(area, qx, qy, ixx, iyy, ixy, e, g, rho)
-(np.float64(0.04964864399827368), np.float64(-0.10341172739101043), np.float64(-0.2062980375936595), np.float64(0.21565931750893302), np.float64(0.8574163726167687), np.float64(0.4296612130739341), 1, 0.5, 1)
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-20-1>1</a></span>
+<span class=normal><a href=#__codelineno-20-2>2</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-20-1 name=__codelineno-20-1></a>(area, qx, qy, ixx, iyy, ixy, e, g, rho)
+<a id=__codelineno-20-2 name=__codelineno-20-2></a>(np.float64(0.04964864399827368), np.float64(-0.10341172739101043), np.float64(-0.2062980375936595), np.float64(0.21565931750893302), np.float64(0.8574163726167687), np.float64(0.4296612130739341), 1, 0.5, 1)
 </code></pre></div></td></tr></table></div> <p>Alternatively, the area can also be computed as the determinant of the Jacobian matrix of the isoparametric mapping.</p> <h3 id=locations>Locations</h3> <p>We assume the triangle element is small enough so that the centroid can represent the location of the element. The centroid can be obtained by averaging the coordinates of the first three nodes.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-4-1>1</a></span>
 <span class=normal><a href=#__codelineno-4-2>2</a></span>
 <span class=normal><a href=#__codelineno-4-3>3</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-4-1 name=__codelineno-4-1></a><span class=n>coords</span> <span class=o>=</span> <span class=n>ele</span><span class=o>.</span><span class=n>coords</span><span class=p>[:,</span> <span class=p>:</span><span class=mi>3</span><span class=p>]</span>
 <a id=__codelineno-4-2 name=__codelineno-4-2></a><span class=n>centroid</span> <span class=o>=</span> <span class=n>coords</span><span class=o>.</span><span class=n>mean</span><span class=p>(</span><span class=n>axis</span><span class=o>=</span><span class=mi>1</span><span class=p>)</span>
 <a id=__codelineno-4-3 name=__codelineno-4-3></a><span class=nb>print</span><span class=p>(</span><span class=n>centroid</span><span class=p>)</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span></pre></div></td><td class=code><div><pre><span></span><code>[-4.15515956 -2.08287113]
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-21-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-21-1 name=__codelineno-21-1></a>[-4.15515956 -2.08287113]
 </code></pre></div></td></tr></table></div> <h3 id=warping-function>Warping Function</h3> <p>The library provides a function to calculate the warping function.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-5-1>1</a></span>
 <span class=normal><a href=#__codelineno-5-2>2</a></span>
 <span class=normal><a href=#__codelineno-5-3>3</a></span>
@@ -68,11 +68,11 @@ material: Material(name='default', elastic_modulus=1, poissons_ratio=0, yield_st
 <a id=__codelineno-5-4 name=__codelineno-5-4></a><span class=n>omega</span> <span class=o>=</span> <span class=n>solver</span><span class=o>.</span><span class=n>solve_direct_lagrange</span><span class=p>(</span><span class=n>stiffness</span><span class=p>,</span> <span class=n>force</span><span class=p>)</span>
 <a id=__codelineno-5-5 name=__codelineno-5-5></a><span class=nb>print</span><span class=p>(</span><span class=n>omega</span><span class=p>)</span>
 <a id=__codelineno-5-6 name=__codelineno-5-6></a><span class=nb>print</span><span class=p>(</span><span class=sa>f</span><span class=s2>"sum(omega) = </span><span class=si>{</span><span class=n>omega</span><span class=o>.</span><span class=n>sum</span><span class=p>()</span><span class=si>}</span><span class=s2>"</span><span class=p>)</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span>
-<span class=normal>3</span></pre></div></td><td class=code><div><pre><span></span><code>[ 1.67858221e-15 -2.60178384e-13 -4.10438922e-13 ...  1.99683128e-14
- -2.65718517e-14  3.35569502e-14]
-sum(omega) = -7.467539281770063e-12
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-22-1>1</a></span>
+<span class=normal><a href=#__codelineno-22-2>2</a></span>
+<span class=normal><a href=#__codelineno-22-3>3</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-22-1 name=__codelineno-22-1></a>[ 1.67858221e-15 -2.60178384e-13 -4.10438922e-13 ...  1.99683128e-14
+<a id=__codelineno-22-2 name=__codelineno-22-2></a> -2.65718517e-14  3.35569502e-14]
+<a id=__codelineno-22-3 name=__codelineno-22-3></a>sum(omega) = -7.467539281770063e-12
 </code></pre></div></td></tr></table></div> <p>As we are using a circular section as the example, the warping function is zero everywhere. The above method computes the warping in the local coordinate system. If one wants to use the centroid as the origin, one shall translate the coordinates first.</p> <h3 id=partial-derivatives>Partial Derivatives</h3> <p>To obtain <span class=arithmatex>\(\dfrac{\partial\omega}{\partial{}y}\)</span> and <span class=arithmatex>\(\dfrac{\partial\omega}{\partial{}z}\)</span>, we use the shape functions.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-6-1>1</a></span>
 <span class=normal><a href=#__codelineno-6-2>2</a></span>
 <span class=normal><a href=#__codelineno-6-3>3</a></span>
@@ -88,9 +88,9 @@ sum(omega) = -7.467539281770063e-12
 <a id=__codelineno-6-6 name=__codelineno-6-6></a><span class=n>centre_partial</span> <span class=o>=</span> <span class=n>B</span> <span class=o>@</span> <span class=n>omega</span><span class=p>[</span><span class=n>ele</span><span class=o>.</span><span class=n>node_ids</span><span class=p>]</span>
 <a id=__codelineno-6-7 name=__codelineno-6-7></a><span class=nb>print</span><span class=p>(</span><span class=sa>f</span><span class=s2>"warping function = </span><span class=si>{</span><span class=n>centre_omega</span><span class=si>}</span><span class=s2>"</span><span class=p>)</span>
 <a id=__codelineno-6-8 name=__codelineno-6-8></a><span class=nb>print</span><span class=p>(</span><span class=sa>f</span><span class=s2>"derivatives = </span><span class=si>{</span><span class=n>centre_partial</span><span class=si>}</span><span class=s2>"</span><span class=p>)</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span></pre></div></td><td class=code><div><pre><span></span><code>warping function = 1.1746141861179589e-12
-derivatives = [-2.11448768e-12 -1.18613941e-12]
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-23-1>1</a></span>
+<span class=normal><a href=#__codelineno-23-2>2</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-23-1 name=__codelineno-23-1></a>warping function = 1.1746141861179589e-12
+<a id=__codelineno-23-2 name=__codelineno-23-2></a>derivatives = [-2.11448768e-12 -1.18613941e-12]
 </code></pre></div></td></tr></table></div> <p>Since for circular sections, there is no warping, the corresponding derivatives are trivial.</p> <h3 id=a-universal-function>A Universal Function</h3> <p>It appears to be easy to obtain the necessary properties for each element. Here we provide a universal function to generate the required data.</p> <p>One shall adjust it accordingly for specific purposes.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-7-1> 1</a></span>
 <span class=normal><a href=#__codelineno-7-2> 2</a></span>
 <span class=normal><a href=#__codelineno-7-3> 3</a></span>
@@ -370,7 +370,7 @@ derivatives = [-2.11448768e-12 -1.18613941e-12]
 <a id=__codelineno-11-56 name=__codelineno-11-56></a><span class=nb>print</span><span class=p>(</span>
 <a id=__codelineno-11-57 name=__codelineno-11-57></a>    <span class=sa>f</span><span class=s2>"torsional constant = </span><span class=si>{</span><span class=nb>sum</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>area</span><span class=w> </span><span class=o>*</span><span class=w> </span><span class=p>((</span><span class=n>f</span><span class=o>.</span><span class=n>pz</span><span class=w> </span><span class=o>+</span><span class=w> </span><span class=n>f</span><span class=o>.</span><span class=n>y</span><span class=p>)</span><span class=w> </span><span class=o>*</span><span class=w> </span><span class=n>f</span><span class=o>.</span><span class=n>y</span><span class=w> </span><span class=o>-</span><span class=w> </span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>py</span><span class=w> </span><span class=o>-</span><span class=w> </span><span class=n>f</span><span class=o>.</span><span class=n>z</span><span class=p>)</span><span class=w> </span><span class=o>*</span><span class=w> </span><span class=n>f</span><span class=o>.</span><span class=n>z</span><span class=p>)</span><span class=w> </span><span class=k>for</span><span class=w> </span><span class=n>f</span><span class=w> </span><span class=ow>in</span><span class=w> </span><span class=n>cells</span><span class=p>)</span><span class=si>}</span><span class=s2>"</span>
 <a id=__codelineno-11-58 name=__codelineno-11-58></a><span class=p>)</span>
-</code></pre></div></td></tr></table></div> <p><img alt=png src=../thin-walled-section_files/thin-walled-section_21_0.png></p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span></pre></div></td><td class=code><div><pre><span></span><code>torsional constant = 76.38036877510449
+</code></pre></div></td></tr></table></div> <p><img alt=png src=../thin-walled-section_files/thin-walled-section_21_0.png></p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-24-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-24-1 name=__codelineno-24-1></a>torsional constant = 76.38036877510449
 </code></pre></div></td></tr></table></div> <h3 id=validation_1>Validation</h3> <p>We use the following script to validate the result.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-12-1> 1</a></span>
 <span class=normal><a href=#__codelineno-12-2> 2</a></span>
 <span class=normal><a href=#__codelineno-12-3> 3</a></span>
@@ -496,27 +496,27 @@ derivatives = [-2.11448768e-12 -1.18613941e-12]
 <a id=__codelineno-14-14 name=__codelineno-14-14></a>        <span class=n>plt</span><span class=o>.</span><span class=n>ylabel</span><span class=p>(</span><span class=s2>"torque"</span><span class=p>)</span>
 <a id=__codelineno-14-15 name=__codelineno-14-15></a>        <span class=n>plt</span><span class=o>.</span><span class=n>tight_layout</span><span class=p>()</span>
 <a id=__codelineno-14-16 name=__codelineno-14-16></a>        <span class=n>plt</span><span class=o>.</span><span class=n>show</span><span class=p>()</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal> 1</span>
-<span class=normal> 2</span>
-<span class=normal> 3</span>
-<span class=normal> 4</span>
-<span class=normal> 5</span>
-<span class=normal> 6</span>
-<span class=normal> 7</span>
-<span class=normal> 8</span>
-<span class=normal> 9</span>
-<span class=normal>10</span>
-<span class=normal>11</span></pre></div></td><td class=code><div><pre><span></span><code>[[0.         0.        ]
- [0.1        0.07493164]
- [0.2        0.15987849]
- [0.3        0.2648558 ]
- [0.4        0.39987876]
- [0.5        0.57496262]
- [0.6        0.80012258]
- [0.7        1.08537387]
- [0.8        1.44073171]
- [0.9        1.87621132]
- [1.         2.40182793]]
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-25-1> 1</a></span>
+<span class=normal><a href=#__codelineno-25-2> 2</a></span>
+<span class=normal><a href=#__codelineno-25-3> 3</a></span>
+<span class=normal><a href=#__codelineno-25-4> 4</a></span>
+<span class=normal><a href=#__codelineno-25-5> 5</a></span>
+<span class=normal><a href=#__codelineno-25-6> 6</a></span>
+<span class=normal><a href=#__codelineno-25-7> 7</a></span>
+<span class=normal><a href=#__codelineno-25-8> 8</a></span>
+<span class=normal><a href=#__codelineno-25-9> 9</a></span>
+<span class=normal><a href=#__codelineno-25-10>10</a></span>
+<span class=normal><a href=#__codelineno-25-11>11</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-25-1 name=__codelineno-25-1></a>[[0.         0.        ]
+<a id=__codelineno-25-2 name=__codelineno-25-2></a> [0.1        0.07493164]
+<a id=__codelineno-25-3 name=__codelineno-25-3></a> [0.2        0.15987849]
+<a id=__codelineno-25-4 name=__codelineno-25-4></a> [0.3        0.2648558 ]
+<a id=__codelineno-25-5 name=__codelineno-25-5></a> [0.4        0.39987876]
+<a id=__codelineno-25-6 name=__codelineno-25-6></a> [0.5        0.57496262]
+<a id=__codelineno-25-7 name=__codelineno-25-7></a> [0.6        0.80012258]
+<a id=__codelineno-25-8 name=__codelineno-25-8></a> [0.7        1.08537387]
+<a id=__codelineno-25-9 name=__codelineno-25-9></a> [0.8        1.44073171]
+<a id=__codelineno-25-10 name=__codelineno-25-10></a> [0.9        1.87621132]
+<a id=__codelineno-25-11 name=__codelineno-25-11></a> [1.         2.40182793]]
 </code></pre></div></td></tr></table></div> <p><img alt=png src=../thin-walled-section_files/thin-walled-section_23_1.png></p> <p>We shall see that the initial stiffness is <span class=arithmatex>\(74.93\)</span>, which is close to the torsional constant <span class=arithmatex>\(J\)</span>. Due to the existence of bi-moments, the torque is not linearly proportional to the rotation. If one records the <code>S</code> output, the St. Venant torsion would be <span class=arithmatex>\(GJ\phi'\)</span>.</p> <h2 id=flat-bar-example>Flat Bar Example</h2> <p>We show another example with analytical solution. This example is taken from this <a href=https://doi.org/10.1061/(ASCE)0733-9445(2005)131:7(1135)>paper</a>.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-15-1> 1</a></span>
 <span class=normal><a href=#__codelineno-15-2> 2</a></span>
 <span class=normal><a href=#__codelineno-15-3> 3</a></span>

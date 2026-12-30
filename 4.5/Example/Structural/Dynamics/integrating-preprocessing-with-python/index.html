@@ -13,21 +13,21 @@
 <a id=__codelineno-0-6 name=__codelineno-0-6></a>    <span class=n>usecols</span><span class=o>=</span><span class=s2>"A:CF"</span><span class=p>,</span>
 <a id=__codelineno-0-7 name=__codelineno-0-7></a><span class=p>)</span>
 <a id=__codelineno-0-8 name=__codelineno-0-8></a><span class=nb>print</span><span class=p>(</span><span class=n>section_table</span><span class=o>.</span><span class=n>head</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span>
-<span class=normal>3</span>
-<span class=normal>4</span>
-<span class=normal>5</span>
-<span class=normal>6</span>
-<span class=normal>7</span>
-<span class=normal>8</span></pre></div></td><td class=code><div><pre><span></span><code>  Type EDI_Std_Nomenclature AISC_Manual_Label T_F  ...   PD   T  WGi WGo
-0    W              W44X408           W44X408   T  ...  122  38  5.5   3
-1    W              W44X368           W44X368   F  ...  121  38  5.5   3
-2    W              W44X335           W44X335   F  ...  120  38  5.5   3
-3    W              W44X290           W44X290   F  ...  119  38  5.5   3
-4    W              W44X262           W44X262   F  ...  118  38  5.5   3
-
-[5 rows x 84 columns]
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-23-1>1</a></span>
+<span class=normal><a href=#__codelineno-23-2>2</a></span>
+<span class=normal><a href=#__codelineno-23-3>3</a></span>
+<span class=normal><a href=#__codelineno-23-4>4</a></span>
+<span class=normal><a href=#__codelineno-23-5>5</a></span>
+<span class=normal><a href=#__codelineno-23-6>6</a></span>
+<span class=normal><a href=#__codelineno-23-7>7</a></span>
+<span class=normal><a href=#__codelineno-23-8>8</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-23-1 name=__codelineno-23-1></a>  Type EDI_Std_Nomenclature AISC_Manual_Label T_F  ...   PD   T  WGi WGo
+<a id=__codelineno-23-2 name=__codelineno-23-2></a>0    W              W44X408           W44X408   T  ...  122  38  5.5   3
+<a id=__codelineno-23-3 name=__codelineno-23-3></a>1    W              W44X368           W44X368   F  ...  121  38  5.5   3
+<a id=__codelineno-23-4 name=__codelineno-23-4></a>2    W              W44X335           W44X335   F  ...  120  38  5.5   3
+<a id=__codelineno-23-5 name=__codelineno-23-5></a>3    W              W44X290           W44X290   F  ...  119  38  5.5   3
+<a id=__codelineno-23-6 name=__codelineno-23-6></a>4    W              W44X262           W44X262   F  ...  118  38  5.5   3
+<a id=__codelineno-23-7 name=__codelineno-23-7></a>
+<a id=__codelineno-23-8 name=__codelineno-23-8></a>[5 rows x 84 columns]
 </code></pre></div></td></tr></table></div> <p>Section properties such as area and moment of inertia can be extracted from this table using section designations. It is possible to define such a function now.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-1-1> 1</a></span>
 <span class=normal><a href=#__codelineno-1-2> 2</a></span>
 <span class=normal><a href=#__codelineno-1-3> 3</a></span>
@@ -48,7 +48,7 @@
 <a id=__codelineno-1-9 name=__codelineno-1-9></a>    <span class=n>zx</span> <span class=o>=</span> <span class=n>section_table</span><span class=o>.</span><span class=n>at</span><span class=p>[</span><span class=n>index</span><span class=p>[</span><span class=mi>0</span><span class=p>],</span> <span class=s2>"Zx"</span><span class=p>]</span>  <span class=c1># plastic modulus</span>
 <a id=__codelineno-1-10 name=__codelineno-1-10></a>    <span class=k>return</span> <span class=n>a</span><span class=p>,</span> <span class=n>sx</span><span class=p>,</span> <span class=n>ix</span><span class=p>,</span> <span class=n>zx</span>
 </code></pre></div></td></tr></table></div> <p>Then we can use this function to extract section properties from the table. For example,</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-2-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-2-1 name=__codelineno-2-1></a><span class=nb>print</span><span class=p>(</span><span class=n>from_table</span><span class=p>(</span><span class=s2>"W44X230"</span><span class=p>))</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span></pre></div></td><td class=code><div><pre><span></span><code>(np.float64(67.8), np.float64(971.0), np.float64(20800.0), np.float64(1100.0))
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-24-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-24-1 name=__codelineno-24-1></a>(np.float64(67.8), np.float64(971.0), np.float64(20800.0), np.float64(1100.0))
 </code></pre></div></td></tr></table></div> <h2 id=geometry-of-the-frame-structure>Geometry of the Frame Structure</h2> <p>For simplicity, we assume the frame structure has the same column/beam section for all the columns/beams on the same floor. Under such a condition, two lists of section designations can be provided so that elements can be created. Similarly, geometry information such as floor height, bay span, as well as floor mass, can be provided in the same way.</p> <p>For example, we can define several lists as follows.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-3-1>1</a></span>
 <span class=normal><a href=#__codelineno-3-2>2</a></span>
 <span class=normal><a href=#__codelineno-3-3>3</a></span>
@@ -75,7 +75,7 @@
 <a id=__codelineno-4-7 name=__codelineno-4-7></a><span class=nb>print</span><span class=p>(</span><span class=n>x_coor</span><span class=p>,</span> <span class=n>y_coor</span><span class=p>)</span>
 <a id=__codelineno-4-8 name=__codelineno-4-8></a>
 <a id=__codelineno-4-9 name=__codelineno-4-9></a><span class=k>del</span> <span class=n>span</span><span class=p>,</span> <span class=n>height</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span></pre></div></td><td class=code><div><pre><span></span><code>[  0. 240. 480.] [  0. 120. 240. 360.]
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-25-1>1</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-25-1 name=__codelineno-25-1></a>[  0. 240. 480.] [  0. 120. 240. 360.]
 </code></pre></div></td></tr></table></div> <p>By using the above coordinates, we can create a grid of nodes. A simple <code>Node</code> class is defined to represent nodes.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-5-1> 1</a></span>
 <span class=normal><a href=#__codelineno-5-2> 2</a></span>
 <span class=normal><a href=#__codelineno-5-3> 3</a></span>
@@ -135,29 +135,29 @@
 <a id=__codelineno-5-28 name=__codelineno-5-28></a>
 <a id=__codelineno-5-29 name=__codelineno-5-29></a><span class=k>with</span> <span class=nb>open</span><span class=p>(</span><span class=s2>"node.sp"</span><span class=p>,</span> <span class=s2>"r"</span><span class=p>)</span> <span class=k>as</span> <span class=n>f</span><span class=p>:</span>
 <a id=__codelineno-5-30 name=__codelineno-5-30></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal> 1</span>
-<span class=normal> 2</span>
-<span class=normal> 3</span>
-<span class=normal> 4</span>
-<span class=normal> 5</span>
-<span class=normal> 6</span>
-<span class=normal> 7</span>
-<span class=normal> 8</span>
-<span class=normal> 9</span>
-<span class=normal>10</span>
-<span class=normal>11</span>
-<span class=normal>12</span></pre></div></td><td class=code><div><pre><span></span><code>node 1 0.00 0.00
-node 2 0.00 120.00
-node 3 0.00 240.00
-node 4 0.00 360.00
-node 5 240.00 0.00
-node 6 240.00 120.00
-node 7 240.00 240.00
-node 8 240.00 360.00
-node 9 480.00 0.00
-node 10 480.00 120.00
-node 11 480.00 240.00
-node 12 480.00 360.00
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-26-1> 1</a></span>
+<span class=normal><a href=#__codelineno-26-2> 2</a></span>
+<span class=normal><a href=#__codelineno-26-3> 3</a></span>
+<span class=normal><a href=#__codelineno-26-4> 4</a></span>
+<span class=normal><a href=#__codelineno-26-5> 5</a></span>
+<span class=normal><a href=#__codelineno-26-6> 6</a></span>
+<span class=normal><a href=#__codelineno-26-7> 7</a></span>
+<span class=normal><a href=#__codelineno-26-8> 8</a></span>
+<span class=normal><a href=#__codelineno-26-9> 9</a></span>
+<span class=normal><a href=#__codelineno-26-10>10</a></span>
+<span class=normal><a href=#__codelineno-26-11>11</a></span>
+<span class=normal><a href=#__codelineno-26-12>12</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-26-1 name=__codelineno-26-1></a>node 1 0.00 0.00
+<a id=__codelineno-26-2 name=__codelineno-26-2></a>node 2 0.00 120.00
+<a id=__codelineno-26-3 name=__codelineno-26-3></a>node 3 0.00 240.00
+<a id=__codelineno-26-4 name=__codelineno-26-4></a>node 4 0.00 360.00
+<a id=__codelineno-26-5 name=__codelineno-26-5></a>node 5 240.00 0.00
+<a id=__codelineno-26-6 name=__codelineno-26-6></a>node 6 240.00 120.00
+<a id=__codelineno-26-7 name=__codelineno-26-7></a>node 7 240.00 240.00
+<a id=__codelineno-26-8 name=__codelineno-26-8></a>node 8 240.00 360.00
+<a id=__codelineno-26-9 name=__codelineno-26-9></a>node 9 480.00 0.00
+<a id=__codelineno-26-10 name=__codelineno-26-10></a>node 10 480.00 120.00
+<a id=__codelineno-26-11 name=__codelineno-26-11></a>node 11 480.00 240.00
+<a id=__codelineno-26-12 name=__codelineno-26-12></a>node 12 480.00 360.00
 </code></pre></div></td></tr></table></div> <p>The <code>node_grid</code> can be used to generate elements.</p> <h3 id=generate-beam-elements>Generate Beam Elements</h3> <p>Starting with the second row, beam elements can be generated by looping over each row.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-6-1> 1</a></span>
 <span class=normal><a href=#__codelineno-6-2> 2</a></span>
 <span class=normal><a href=#__codelineno-6-3> 3</a></span>
@@ -323,23 +323,23 @@ node 12 480.00 360.00
 <a id=__codelineno-6-81 name=__codelineno-6-81></a>
 <a id=__codelineno-6-82 name=__codelineno-6-82></a><span class=k>with</span> <span class=nb>open</span><span class=p>(</span><span class=s2>"beam.sp"</span><span class=p>,</span> <span class=s2>"r"</span><span class=p>)</span> <span class=k>as</span> <span class=n>f</span><span class=p>:</span>
 <a id=__codelineno-6-83 name=__codelineno-6-83></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span>
-<span class=normal>3</span>
-<span class=normal>4</span>
-<span class=normal>5</span>
-<span class=normal>6</span>
-<span class=normal>7</span>
-<span class=normal>8</span>
-<span class=normal>9</span></pre></div></td><td class=code><div><pre><span></span><code>section NM2D3 1 5.8000e+02 4.2920e+04 1.0000e+00 7.0000e+00 1.15 0.01 0. 0. 0.1429 1. 0.
-element NMB21 1 2 6 1
-element NMB21 2 6 10 1
-section NM2D3 2 5.8000e+02 4.2920e+04 1.0000e+00 7.0000e+00 1.15 0.01 0. 0. 0.1429 1. 0.
-element NMB21 3 3 7 2
-element NMB21 4 7 11 2
-section NM2D3 3 5.8000e+02 4.2920e+04 1.0000e+00 7.0000e+00 1.15 0.01 0. 0. 0.1429 1. 0.
-element NMB21 5 4 8 3
-element NMB21 6 8 12 3
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-27-1>1</a></span>
+<span class=normal><a href=#__codelineno-27-2>2</a></span>
+<span class=normal><a href=#__codelineno-27-3>3</a></span>
+<span class=normal><a href=#__codelineno-27-4>4</a></span>
+<span class=normal><a href=#__codelineno-27-5>5</a></span>
+<span class=normal><a href=#__codelineno-27-6>6</a></span>
+<span class=normal><a href=#__codelineno-27-7>7</a></span>
+<span class=normal><a href=#__codelineno-27-8>8</a></span>
+<span class=normal><a href=#__codelineno-27-9>9</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-27-1 name=__codelineno-27-1></a>section NM2D3 1 5.8000e+02 4.2920e+04 1.0000e+00 7.0000e+00 1.15 0.01 0. 0. 0.1429 1. 0.
+<a id=__codelineno-27-2 name=__codelineno-27-2></a>element NMB21 1 2 6 1
+<a id=__codelineno-27-3 name=__codelineno-27-3></a>element NMB21 2 6 10 1
+<a id=__codelineno-27-4 name=__codelineno-27-4></a>section NM2D3 2 5.8000e+02 4.2920e+04 1.0000e+00 7.0000e+00 1.15 0.01 0. 0. 0.1429 1. 0.
+<a id=__codelineno-27-5 name=__codelineno-27-5></a>element NMB21 3 3 7 2
+<a id=__codelineno-27-6 name=__codelineno-27-6></a>element NMB21 4 7 11 2
+<a id=__codelineno-27-7 name=__codelineno-27-7></a>section NM2D3 3 5.8000e+02 4.2920e+04 1.0000e+00 7.0000e+00 1.15 0.01 0. 0. 0.1429 1. 0.
+<a id=__codelineno-27-8 name=__codelineno-27-8></a>element NMB21 5 4 8 3
+<a id=__codelineno-27-9 name=__codelineno-27-9></a>element NMB21 6 8 12 3
 </code></pre></div></td></tr></table></div> <h3 id=generate-column-elements>Generate Column Elements</h3> <p>Similarly, column elements can be generated by looping over each column.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-7-1> 1</a></span>
 <span class=normal><a href=#__codelineno-7-2> 2</a></span>
 <span class=normal><a href=#__codelineno-7-3> 3</a></span>
@@ -375,29 +375,29 @@ element NMB21 6 8 12 3
 <a id=__codelineno-7-16 name=__codelineno-7-16></a>
 <a id=__codelineno-7-17 name=__codelineno-7-17></a><span class=k>with</span> <span class=nb>open</span><span class=p>(</span><span class=s2>"column.sp"</span><span class=p>,</span> <span class=s2>"r"</span><span class=p>)</span> <span class=k>as</span> <span class=n>f</span><span class=p>:</span>
 <a id=__codelineno-7-18 name=__codelineno-7-18></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal> 1</span>
-<span class=normal> 2</span>
-<span class=normal> 3</span>
-<span class=normal> 4</span>
-<span class=normal> 5</span>
-<span class=normal> 6</span>
-<span class=normal> 7</span>
-<span class=normal> 8</span>
-<span class=normal> 9</span>
-<span class=normal>10</span>
-<span class=normal>11</span>
-<span class=normal>12</span></pre></div></td><td class=code><div><pre><span></span><code>section NM2D3 4 1.6472e+03 6.9600e+04 2.8400e+00 1.5500e+01 1.15 0.01 0. 0. 0.1452 1. 0.
-element NMB21 7 1 2 4
-element NMB21 8 5 6 4
-element NMB21 9 9 10 4
-section NM2D3 5 1.3543e+03 5.5100e+04 2.3350e+00 1.2700e+01 1.15 0.01 0. 0. 0.1299 1. 0.
-element NMB21 10 2 3 5
-element NMB21 11 6 7 5
-element NMB21 12 10 11 5
-section NM2D3 6 1.3543e+03 5.5100e+04 2.3350e+00 1.2700e+01 1.15 0.01 0. 0. 0.1299 1. 0.
-element NMB21 13 3 4 6
-element NMB21 14 7 8 6
-element NMB21 15 11 12 6
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-28-1> 1</a></span>
+<span class=normal><a href=#__codelineno-28-2> 2</a></span>
+<span class=normal><a href=#__codelineno-28-3> 3</a></span>
+<span class=normal><a href=#__codelineno-28-4> 4</a></span>
+<span class=normal><a href=#__codelineno-28-5> 5</a></span>
+<span class=normal><a href=#__codelineno-28-6> 6</a></span>
+<span class=normal><a href=#__codelineno-28-7> 7</a></span>
+<span class=normal><a href=#__codelineno-28-8> 8</a></span>
+<span class=normal><a href=#__codelineno-28-9> 9</a></span>
+<span class=normal><a href=#__codelineno-28-10>10</a></span>
+<span class=normal><a href=#__codelineno-28-11>11</a></span>
+<span class=normal><a href=#__codelineno-28-12>12</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-28-1 name=__codelineno-28-1></a>section NM2D3 4 1.6472e+03 6.9600e+04 2.8400e+00 1.5500e+01 1.15 0.01 0. 0. 0.1452 1. 0.
+<a id=__codelineno-28-2 name=__codelineno-28-2></a>element NMB21 7 1 2 4
+<a id=__codelineno-28-3 name=__codelineno-28-3></a>element NMB21 8 5 6 4
+<a id=__codelineno-28-4 name=__codelineno-28-4></a>element NMB21 9 9 10 4
+<a id=__codelineno-28-5 name=__codelineno-28-5></a>section NM2D3 5 1.3543e+03 5.5100e+04 2.3350e+00 1.2700e+01 1.15 0.01 0. 0. 0.1299 1. 0.
+<a id=__codelineno-28-6 name=__codelineno-28-6></a>element NMB21 10 2 3 5
+<a id=__codelineno-28-7 name=__codelineno-28-7></a>element NMB21 11 6 7 5
+<a id=__codelineno-28-8 name=__codelineno-28-8></a>element NMB21 12 10 11 5
+<a id=__codelineno-28-9 name=__codelineno-28-9></a>section NM2D3 6 1.3543e+03 5.5100e+04 2.3350e+00 1.2700e+01 1.15 0.01 0. 0. 0.1299 1. 0.
+<a id=__codelineno-28-10 name=__codelineno-28-10></a>element NMB21 13 3 4 6
+<a id=__codelineno-28-11 name=__codelineno-28-11></a>element NMB21 14 7 8 6
+<a id=__codelineno-28-12 name=__codelineno-28-12></a>element NMB21 15 11 12 6
 </code></pre></div></td></tr></table></div> <h3 id=fibre-based-elements>Fibre Based Elements</h3> <p>A similar procedure can be used to generate fibre-based elements with slight modifications. Here we use the <a href=../../../../Library/Element/Beam/F21/ ><code>F21</code></a> element. It relies on sections, and designations can be directly used to create sections. In this example, we use the <a href=../../../../Library/Section/Code/US/ ><code>US2D</code></a> category.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-8-1> 1</a></span>
 <span class=normal><a href=#__codelineno-8-2> 2</a></span>
 <span class=normal><a href=#__codelineno-8-3> 3</a></span>
@@ -419,53 +419,53 @@ element NMB21 15 11 12 6
 <a id=__codelineno-8-9 name=__codelineno-8-9></a>
 <a id=__codelineno-8-10 name=__codelineno-8-10></a><span class=k>with</span> <span class=nb>open</span><span class=p>(</span><span class=s2>"fibre_frame.sp"</span><span class=p>,</span> <span class=s2>"r"</span><span class=p>)</span> <span class=k>as</span> <span class=n>f</span><span class=p>:</span>
 <a id=__codelineno-8-11 name=__codelineno-8-11></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal> 1</span>
-<span class=normal> 2</span>
-<span class=normal> 3</span>
-<span class=normal> 4</span>
-<span class=normal> 5</span>
-<span class=normal> 6</span>
-<span class=normal> 7</span>
-<span class=normal> 8</span>
-<span class=normal> 9</span>
-<span class=normal>10</span>
-<span class=normal>11</span>
-<span class=normal>12</span>
-<span class=normal>13</span>
-<span class=normal>14</span>
-<span class=normal>15</span>
-<span class=normal>16</span>
-<span class=normal>17</span>
-<span class=normal>18</span>
-<span class=normal>19</span>
-<span class=normal>20</span>
-<span class=normal>21</span>
-<span class=normal>22</span>
-<span class=normal>23</span>
-<span class=normal>24</span></pre></div></td><td class=code><div><pre><span></span><code>material Bilinear1D 1 29 0.05 0.01
-
-section US2D W21X68 1 1
-section US2D W21X68 2 1
-section US2D W21X68 3 1
-section US2D W14X193 4 1
-section US2D W14X159 5 1
-section US2D W14X159 6 1
-
-element F21 1 2 6 1
-element F21 2 6 10 1
-element F21 3 3 7 2
-element F21 4 7 11 2
-element F21 5 4 8 3
-element F21 6 8 12 3
-element F21 7 1 2 4
-element F21 8 5 6 4
-element F21 9 9 10 4
-element F21 10 2 3 5
-element F21 11 6 7 5
-element F21 12 10 11 5
-element F21 13 3 4 6
-element F21 14 7 8 6
-element F21 15 11 12 6
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-29-1> 1</a></span>
+<span class=normal><a href=#__codelineno-29-2> 2</a></span>
+<span class=normal><a href=#__codelineno-29-3> 3</a></span>
+<span class=normal><a href=#__codelineno-29-4> 4</a></span>
+<span class=normal><a href=#__codelineno-29-5> 5</a></span>
+<span class=normal><a href=#__codelineno-29-6> 6</a></span>
+<span class=normal><a href=#__codelineno-29-7> 7</a></span>
+<span class=normal><a href=#__codelineno-29-8> 8</a></span>
+<span class=normal><a href=#__codelineno-29-9> 9</a></span>
+<span class=normal><a href=#__codelineno-29-10>10</a></span>
+<span class=normal><a href=#__codelineno-29-11>11</a></span>
+<span class=normal><a href=#__codelineno-29-12>12</a></span>
+<span class=normal><a href=#__codelineno-29-13>13</a></span>
+<span class=normal><a href=#__codelineno-29-14>14</a></span>
+<span class=normal><a href=#__codelineno-29-15>15</a></span>
+<span class=normal><a href=#__codelineno-29-16>16</a></span>
+<span class=normal><a href=#__codelineno-29-17>17</a></span>
+<span class=normal><a href=#__codelineno-29-18>18</a></span>
+<span class=normal><a href=#__codelineno-29-19>19</a></span>
+<span class=normal><a href=#__codelineno-29-20>20</a></span>
+<span class=normal><a href=#__codelineno-29-21>21</a></span>
+<span class=normal><a href=#__codelineno-29-22>22</a></span>
+<span class=normal><a href=#__codelineno-29-23>23</a></span>
+<span class=normal><a href=#__codelineno-29-24>24</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-29-1 name=__codelineno-29-1></a>material Bilinear1D 1 29 0.05 0.01
+<a id=__codelineno-29-2 name=__codelineno-29-2></a>
+<a id=__codelineno-29-3 name=__codelineno-29-3></a>section US2D W21X68 1 1
+<a id=__codelineno-29-4 name=__codelineno-29-4></a>section US2D W21X68 2 1
+<a id=__codelineno-29-5 name=__codelineno-29-5></a>section US2D W21X68 3 1
+<a id=__codelineno-29-6 name=__codelineno-29-6></a>section US2D W14X193 4 1
+<a id=__codelineno-29-7 name=__codelineno-29-7></a>section US2D W14X159 5 1
+<a id=__codelineno-29-8 name=__codelineno-29-8></a>section US2D W14X159 6 1
+<a id=__codelineno-29-9 name=__codelineno-29-9></a>
+<a id=__codelineno-29-10 name=__codelineno-29-10></a>element F21 1 2 6 1
+<a id=__codelineno-29-11 name=__codelineno-29-11></a>element F21 2 6 10 1
+<a id=__codelineno-29-12 name=__codelineno-29-12></a>element F21 3 3 7 2
+<a id=__codelineno-29-13 name=__codelineno-29-13></a>element F21 4 7 11 2
+<a id=__codelineno-29-14 name=__codelineno-29-14></a>element F21 5 4 8 3
+<a id=__codelineno-29-15 name=__codelineno-29-15></a>element F21 6 8 12 3
+<a id=__codelineno-29-16 name=__codelineno-29-16></a>element F21 7 1 2 4
+<a id=__codelineno-29-17 name=__codelineno-29-17></a>element F21 8 5 6 4
+<a id=__codelineno-29-18 name=__codelineno-29-18></a>element F21 9 9 10 4
+<a id=__codelineno-29-19 name=__codelineno-29-19></a>element F21 10 2 3 5
+<a id=__codelineno-29-20 name=__codelineno-29-20></a>element F21 11 6 7 5
+<a id=__codelineno-29-21 name=__codelineno-29-21></a>element F21 12 10 11 5
+<a id=__codelineno-29-22 name=__codelineno-29-22></a>element F21 13 3 4 6
+<a id=__codelineno-29-23 name=__codelineno-29-23></a>element F21 14 7 8 6
+<a id=__codelineno-29-24 name=__codelineno-29-24></a>element F21 15 11 12 6
 </code></pre></div></td></tr></table></div> <h3 id=generate-mass>Generate Mass</h3> <p>For simplicity, we only apply horizontal mass to each node. The procedure is similar to that of frame elements.</p> <p>To keep code modular, we define a mass grid to store mass at each node.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-9-1> 1</a></span>
 <span class=normal><a href=#__codelineno-9-2> 2</a></span>
 <span class=normal><a href=#__codelineno-9-3> 3</a></span>
@@ -507,13 +507,13 @@ element F21 15 11 12 6
 <a id=__codelineno-9-19 name=__codelineno-9-19></a><span class=nb>print</span><span class=p>(</span><span class=n>mass_grid</span><span class=p>)</span>
 <a id=__codelineno-9-20 name=__codelineno-9-20></a>
 <a id=__codelineno-9-21 name=__codelineno-9-21></a><span class=k>del</span> <span class=n>column_num</span><span class=p>,</span> <span class=n>portions</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span>
-<span class=normal>3</span>
-<span class=normal>4</span></pre></div></td><td class=code><div><pre><span></span><code>[[0.         0.         0.        ]
- [0.00020833 0.00041667 0.00020833]
- [0.00020833 0.00041667 0.00020833]
- [0.00020833 0.00041667 0.00020833]]
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-30-1>1</a></span>
+<span class=normal><a href=#__codelineno-30-2>2</a></span>
+<span class=normal><a href=#__codelineno-30-3>3</a></span>
+<span class=normal><a href=#__codelineno-30-4>4</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-30-1 name=__codelineno-30-1></a>[[0.         0.         0.        ]
+<a id=__codelineno-30-2 name=__codelineno-30-2></a> [0.00020833 0.00041667 0.00020833]
+<a id=__codelineno-30-3 name=__codelineno-30-3></a> [0.00020833 0.00041667 0.00020833]
+<a id=__codelineno-30-4 name=__codelineno-30-4></a> [0.00020833 0.00041667 0.00020833]]
 </code></pre></div></td></tr></table></div> <p>Now we assign mass to each node.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-10-1>1</a></span>
 <span class=normal><a href=#__codelineno-10-2>2</a></span>
 <span class=normal><a href=#__codelineno-10-3>3</a></span>
@@ -531,23 +531,23 @@ element F21 15 11 12 6
 <a id=__codelineno-10-7 name=__codelineno-10-7></a>
 <a id=__codelineno-10-8 name=__codelineno-10-8></a><span class=k>with</span> <span class=nb>open</span><span class=p>(</span><span class=s2>"mass.sp"</span><span class=p>,</span> <span class=s2>"r"</span><span class=p>)</span> <span class=k>as</span> <span class=n>f</span><span class=p>:</span>
 <a id=__codelineno-10-9 name=__codelineno-10-9></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal>1</span>
-<span class=normal>2</span>
-<span class=normal>3</span>
-<span class=normal>4</span>
-<span class=normal>5</span>
-<span class=normal>6</span>
-<span class=normal>7</span>
-<span class=normal>8</span>
-<span class=normal>9</span></pre></div></td><td class=code><div><pre><span></span><code>element Mass 16 2 2.0833e-04 1 2
-element Mass 17 6 4.1667e-04 1 2
-element Mass 18 10 2.0833e-04 1 2
-element Mass 19 3 2.0833e-04 1 2
-element Mass 20 7 4.1667e-04 1 2
-element Mass 21 11 2.0833e-04 1 2
-element Mass 22 4 2.0833e-04 1 2
-element Mass 23 8 4.1667e-04 1 2
-element Mass 24 12 2.0833e-04 1 2
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-31-1>1</a></span>
+<span class=normal><a href=#__codelineno-31-2>2</a></span>
+<span class=normal><a href=#__codelineno-31-3>3</a></span>
+<span class=normal><a href=#__codelineno-31-4>4</a></span>
+<span class=normal><a href=#__codelineno-31-5>5</a></span>
+<span class=normal><a href=#__codelineno-31-6>6</a></span>
+<span class=normal><a href=#__codelineno-31-7>7</a></span>
+<span class=normal><a href=#__codelineno-31-8>8</a></span>
+<span class=normal><a href=#__codelineno-31-9>9</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-31-1 name=__codelineno-31-1></a>element Mass 16 2 2.0833e-04 1 2
+<a id=__codelineno-31-2 name=__codelineno-31-2></a>element Mass 17 6 4.1667e-04 1 2
+<a id=__codelineno-31-3 name=__codelineno-31-3></a>element Mass 18 10 2.0833e-04 1 2
+<a id=__codelineno-31-4 name=__codelineno-31-4></a>element Mass 19 3 2.0833e-04 1 2
+<a id=__codelineno-31-5 name=__codelineno-31-5></a>element Mass 20 7 4.1667e-04 1 2
+<a id=__codelineno-31-6 name=__codelineno-31-6></a>element Mass 21 11 2.0833e-04 1 2
+<a id=__codelineno-31-7 name=__codelineno-31-7></a>element Mass 22 4 2.0833e-04 1 2
+<a id=__codelineno-31-8 name=__codelineno-31-8></a>element Mass 23 8 4.1667e-04 1 2
+<a id=__codelineno-31-9 name=__codelineno-31-9></a>element Mass 24 12 2.0833e-04 1 2
 </code></pre></div></td></tr></table></div> <h2 id=analysis-settings>Analysis Settings</h2> <p>The basic geometry of the model is defined in <code>node.sp</code>, <code>beam.sp</code>, <code>column.sp</code> and <code>mass.sp</code>. We import those files in the main script.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-11-1>1</a></span>
 <span class=normal><a href=#__codelineno-11-2>2</a></span>
 <span class=normal><a href=#__codelineno-11-3>3</a></span>
@@ -653,81 +653,81 @@ element Mass 24 12 2.0833e-04 1 2
 <a id=__codelineno-17-2 name=__codelineno-17-2></a>
 <a id=__codelineno-17-3 name=__codelineno-17-3></a><span class=k>with</span> <span class=nb>open</span><span class=p>(</span><span class=s2>"three-storey-frame.sp"</span><span class=p>,</span> <span class=s2>"r"</span><span class=p>)</span> <span class=k>as</span> <span class=n>f</span><span class=p>:</span>
 <a id=__codelineno-17-4 name=__codelineno-17-4></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal> 1</span>
-<span class=normal> 2</span>
-<span class=normal> 3</span>
-<span class=normal> 4</span>
-<span class=normal> 5</span>
-<span class=normal> 6</span>
-<span class=normal> 7</span>
-<span class=normal> 8</span>
-<span class=normal> 9</span>
-<span class=normal>10</span>
-<span class=normal>11</span>
-<span class=normal>12</span>
-<span class=normal>13</span>
-<span class=normal>14</span>
-<span class=normal>15</span>
-<span class=normal>16</span>
-<span class=normal>17</span>
-<span class=normal>18</span>
-<span class=normal>19</span>
-<span class=normal>20</span>
-<span class=normal>21</span>
-<span class=normal>22</span>
-<span class=normal>23</span>
-<span class=normal>24</span>
-<span class=normal>25</span>
-<span class=normal>26</span>
-<span class=normal>27</span>
-<span class=normal>28</span>
-<span class=normal>29</span>
-<span class=normal>30</span>
-<span class=normal>31</span>
-<span class=normal>32</span>
-<span class=normal>33</span>
-<span class=normal>34</span>
-<span class=normal>35</span>
-<span class=normal>36</span>
-<span class=normal>37</span>
-<span class=normal>38</span></pre></div></td><td class=code><div><pre><span></span><code>file node.sp
-file beam.sp
-file column.sp
-file mass.sp
-fix 1 E 1 1 5 9
-
-amplitude Tabular 1 ELNS
-
-acceleration 1 1 1.93044e+02 1
-
-hdf5recorder 1 Node U 1 2 3 4 5 6 7 8 9 10 11 12
-
-hdf5recorder 2 Element YF 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
-
-step dynamic 1 4.000e+01
-set ini_step_size 1.00e-02
-set fixed_step_size true
-set sparse_mat true
-set system_solver SuperLU
-
-converger AbsIncreDisp 1 1E-10 10 true
-
-integrator LeeNewmarkFull 1 .25 .5 \
--type0 2.66040e-02 1.87264e-01 \
--type0 2.66170e-02 5.30209e+00 \
--type0 2.66310e-02 2.82431e+01 \
--type0 2.70320e-02 1.51584e+02 \
--type0 2.65990e-02 9.96227e-01 \
--type0 3.90780e-02 1.00100e-03 \
--type0 2.70050e-02 6.56300e-03 \
--type0 2.66190e-02 3.51830e-02 \
--type0 3.91040e-02 9.95802e+02
-
-analyze
-
-save recorder 1 2
-
-exit
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-32-1> 1</a></span>
+<span class=normal><a href=#__codelineno-32-2> 2</a></span>
+<span class=normal><a href=#__codelineno-32-3> 3</a></span>
+<span class=normal><a href=#__codelineno-32-4> 4</a></span>
+<span class=normal><a href=#__codelineno-32-5> 5</a></span>
+<span class=normal><a href=#__codelineno-32-6> 6</a></span>
+<span class=normal><a href=#__codelineno-32-7> 7</a></span>
+<span class=normal><a href=#__codelineno-32-8> 8</a></span>
+<span class=normal><a href=#__codelineno-32-9> 9</a></span>
+<span class=normal><a href=#__codelineno-32-10>10</a></span>
+<span class=normal><a href=#__codelineno-32-11>11</a></span>
+<span class=normal><a href=#__codelineno-32-12>12</a></span>
+<span class=normal><a href=#__codelineno-32-13>13</a></span>
+<span class=normal><a href=#__codelineno-32-14>14</a></span>
+<span class=normal><a href=#__codelineno-32-15>15</a></span>
+<span class=normal><a href=#__codelineno-32-16>16</a></span>
+<span class=normal><a href=#__codelineno-32-17>17</a></span>
+<span class=normal><a href=#__codelineno-32-18>18</a></span>
+<span class=normal><a href=#__codelineno-32-19>19</a></span>
+<span class=normal><a href=#__codelineno-32-20>20</a></span>
+<span class=normal><a href=#__codelineno-32-21>21</a></span>
+<span class=normal><a href=#__codelineno-32-22>22</a></span>
+<span class=normal><a href=#__codelineno-32-23>23</a></span>
+<span class=normal><a href=#__codelineno-32-24>24</a></span>
+<span class=normal><a href=#__codelineno-32-25>25</a></span>
+<span class=normal><a href=#__codelineno-32-26>26</a></span>
+<span class=normal><a href=#__codelineno-32-27>27</a></span>
+<span class=normal><a href=#__codelineno-32-28>28</a></span>
+<span class=normal><a href=#__codelineno-32-29>29</a></span>
+<span class=normal><a href=#__codelineno-32-30>30</a></span>
+<span class=normal><a href=#__codelineno-32-31>31</a></span>
+<span class=normal><a href=#__codelineno-32-32>32</a></span>
+<span class=normal><a href=#__codelineno-32-33>33</a></span>
+<span class=normal><a href=#__codelineno-32-34>34</a></span>
+<span class=normal><a href=#__codelineno-32-35>35</a></span>
+<span class=normal><a href=#__codelineno-32-36>36</a></span>
+<span class=normal><a href=#__codelineno-32-37>37</a></span>
+<span class=normal><a href=#__codelineno-32-38>38</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-32-1 name=__codelineno-32-1></a>file node.sp
+<a id=__codelineno-32-2 name=__codelineno-32-2></a>file beam.sp
+<a id=__codelineno-32-3 name=__codelineno-32-3></a>file column.sp
+<a id=__codelineno-32-4 name=__codelineno-32-4></a>file mass.sp
+<a id=__codelineno-32-5 name=__codelineno-32-5></a>fix 1 E 1 1 5 9
+<a id=__codelineno-32-6 name=__codelineno-32-6></a>
+<a id=__codelineno-32-7 name=__codelineno-32-7></a>amplitude Tabular 1 ELNS
+<a id=__codelineno-32-8 name=__codelineno-32-8></a>
+<a id=__codelineno-32-9 name=__codelineno-32-9></a>acceleration 1 1 1.93044e+02 1
+<a id=__codelineno-32-10 name=__codelineno-32-10></a>
+<a id=__codelineno-32-11 name=__codelineno-32-11></a>hdf5recorder 1 Node U 1 2 3 4 5 6 7 8 9 10 11 12
+<a id=__codelineno-32-12 name=__codelineno-32-12></a>
+<a id=__codelineno-32-13 name=__codelineno-32-13></a>hdf5recorder 2 Element YF 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+<a id=__codelineno-32-14 name=__codelineno-32-14></a>
+<a id=__codelineno-32-15 name=__codelineno-32-15></a>step dynamic 1 4.000e+01
+<a id=__codelineno-32-16 name=__codelineno-32-16></a>set ini_step_size 1.00e-02
+<a id=__codelineno-32-17 name=__codelineno-32-17></a>set fixed_step_size true
+<a id=__codelineno-32-18 name=__codelineno-32-18></a>set sparse_mat true
+<a id=__codelineno-32-19 name=__codelineno-32-19></a>set system_solver SuperLU
+<a id=__codelineno-32-20 name=__codelineno-32-20></a>
+<a id=__codelineno-32-21 name=__codelineno-32-21></a>converger AbsIncreDisp 1 1E-10 10 true
+<a id=__codelineno-32-22 name=__codelineno-32-22></a>
+<a id=__codelineno-32-23 name=__codelineno-32-23></a>integrator LeeNewmarkFull 1 .25 .5 \
+<a id=__codelineno-32-24 name=__codelineno-32-24></a>-type0 2.66040e-02 1.87264e-01 \
+<a id=__codelineno-32-25 name=__codelineno-32-25></a>-type0 2.66170e-02 5.30209e+00 \
+<a id=__codelineno-32-26 name=__codelineno-32-26></a>-type0 2.66310e-02 2.82431e+01 \
+<a id=__codelineno-32-27 name=__codelineno-32-27></a>-type0 2.70320e-02 1.51584e+02 \
+<a id=__codelineno-32-28 name=__codelineno-32-28></a>-type0 2.65990e-02 9.96227e-01 \
+<a id=__codelineno-32-29 name=__codelineno-32-29></a>-type0 3.90780e-02 1.00100e-03 \
+<a id=__codelineno-32-30 name=__codelineno-32-30></a>-type0 2.70050e-02 6.56300e-03 \
+<a id=__codelineno-32-31 name=__codelineno-32-31></a>-type0 2.66190e-02 3.51830e-02 \
+<a id=__codelineno-32-32 name=__codelineno-32-32></a>-type0 3.91040e-02 9.95802e+02
+<a id=__codelineno-32-33 name=__codelineno-32-33></a>
+<a id=__codelineno-32-34 name=__codelineno-32-34></a>analyze
+<a id=__codelineno-32-35 name=__codelineno-32-35></a>
+<a id=__codelineno-32-36 name=__codelineno-32-36></a>save recorder 1 2
+<a id=__codelineno-32-37 name=__codelineno-32-37></a>
+<a id=__codelineno-32-38 name=__codelineno-32-38></a>exit
 </code></pre></div></td></tr></table></div> <p>Finally, let's pack everything into an archive so that it can be <a href=../three-storey-frame.zip>downloaded</a>.</p> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Python</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-18-1> 1</a></span>
 <span class=normal><a href=#__codelineno-18-2> 2</a></span>
 <span class=normal><a href=#__codelineno-18-3> 3</a></span>
@@ -951,91 +951,91 @@ exit
 <a id=__codelineno-22-51 name=__codelineno-22-51></a>    <span class=nb>print</span><span class=p>(</span><span class=n>f</span><span class=o>.</span><span class=n>read</span><span class=p>())</span>
 <a id=__codelineno-22-52 name=__codelineno-22-52></a>
 <a id=__codelineno-22-53 name=__codelineno-22-53></a><span class=n>analysis_dir</span><span class=o>.</span><span class=n>cleanup</span><span class=p>()</span>
-</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal> 1</span>
-<span class=normal> 2</span>
-<span class=normal> 3</span>
-<span class=normal> 4</span>
-<span class=normal> 5</span>
-<span class=normal> 6</span>
-<span class=normal> 7</span>
-<span class=normal> 8</span>
-<span class=normal> 9</span>
-<span class=normal>10</span>
-<span class=normal>11</span>
-<span class=normal>12</span>
-<span class=normal>13</span>
-<span class=normal>14</span>
-<span class=normal>15</span>
-<span class=normal>16</span>
-<span class=normal>17</span>
-<span class=normal>18</span>
-<span class=normal>19</span>
-<span class=normal>20</span>
-<span class=normal>21</span>
-<span class=normal>22</span>
-<span class=normal>23</span>
-<span class=normal>24</span>
-<span class=normal>25</span>
-<span class=normal>26</span>
-<span class=normal>27</span>
-<span class=normal>28</span>
-<span class=normal>29</span>
-<span class=normal>30</span>
-<span class=normal>31</span>
-<span class=normal>32</span>
-<span class=normal>33</span>
-<span class=normal>34</span>
-<span class=normal>35</span>
-<span class=normal>36</span>
-<span class=normal>37</span>
-<span class=normal>38</span>
-<span class=normal>39</span>
-<span class=normal>40</span>
-<span class=normal>41</span>
-<span class=normal>42</span>
-<span class=normal>43</span></pre></div></td><td class=code><div><pre><span></span><code>\begin{tikzpicture}[scale=2]
-\coordinate(N1)at(0.0,0.0);
-\coordinate(N2)at(0.0,1.2);
-\coordinate(N3)at(0.0,2.4);
-\coordinate(N4)at(0.0,3.6);
-\coordinate(N5)at(2.4,0.0);
-\coordinate(N6)at(2.4,1.2);
-\coordinate(N7)at(2.4,2.4);
-\coordinate(N8)at(2.4,3.6);
-\coordinate(N9)at(4.8,0.0);
-\coordinate(N10)at(4.8,1.2);
-\coordinate(N11)at(4.8,2.4);
-\coordinate(N12)at(4.8,3.6);
-\draw[line width=1mm](N2)--(N6)node[midway,fill=white,font=\tiny]{W21X68};
-\draw[line width=1mm](N6)--(N10)node[midway,fill=white,font=\tiny]{W21X68};
-\draw[line width=1mm](N3)--(N7)node[midway,fill=white,font=\tiny]{W21X68};
-\draw[line width=1mm](N7)--(N11)node[midway,fill=white,font=\tiny]{W21X68};
-\draw[line width=1mm](N4)--(N8)node[midway,fill=white,font=\tiny]{W21X68};
-\draw[line width=1mm](N8)--(N12)node[midway,fill=white,font=\tiny]{W21X68};
-\draw[line width=1mm](N1)--(N2)node[midway,fill=white,font=\tiny,rotate=90]{W14X193};
-\draw[line width=1mm](N5)--(N6)node[midway,fill=white,font=\tiny,rotate=90]{W14X193};
-\draw[line width=1mm](N9)--(N10)node[midway,fill=white,font=\tiny,rotate=90]{W14X193};
-\draw[line width=1mm](N2)--(N3)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
-\draw[line width=1mm](N6)--(N7)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
-\draw[line width=1mm](N10)--(N11)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
-\draw[line width=1mm](N3)--(N4)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
-\draw[line width=1mm](N7)--(N8)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
-\draw[line width=1mm](N11)--(N12)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N2)!.1!(N6)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N2)!.9!(N6)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N7)!.9!(N8)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N6)!.1!(N10)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N6)!.9!(N10)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N3)!.1!(N7)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N3)!.9!(N7)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N7)!.1!(N11)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N7)!.9!(N11)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N4)!.1!(N8)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N8)!.9!(N12)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N1)!.1!(N2)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N5)!.1!(N6)$){};
-\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N9)!.1!(N10)$){};
-\end{tikzpicture}
+</code></pre></div></td></tr></table></div> <div class=highlight><table class=highlighttable><tr><th colspan=2 class=filename><span class=filename>Text Only</span></th></tr><tr><td class=linenos><div class=linenodiv><pre><span></span><span class=normal><a href=#__codelineno-33-1> 1</a></span>
+<span class=normal><a href=#__codelineno-33-2> 2</a></span>
+<span class=normal><a href=#__codelineno-33-3> 3</a></span>
+<span class=normal><a href=#__codelineno-33-4> 4</a></span>
+<span class=normal><a href=#__codelineno-33-5> 5</a></span>
+<span class=normal><a href=#__codelineno-33-6> 6</a></span>
+<span class=normal><a href=#__codelineno-33-7> 7</a></span>
+<span class=normal><a href=#__codelineno-33-8> 8</a></span>
+<span class=normal><a href=#__codelineno-33-9> 9</a></span>
+<span class=normal><a href=#__codelineno-33-10>10</a></span>
+<span class=normal><a href=#__codelineno-33-11>11</a></span>
+<span class=normal><a href=#__codelineno-33-12>12</a></span>
+<span class=normal><a href=#__codelineno-33-13>13</a></span>
+<span class=normal><a href=#__codelineno-33-14>14</a></span>
+<span class=normal><a href=#__codelineno-33-15>15</a></span>
+<span class=normal><a href=#__codelineno-33-16>16</a></span>
+<span class=normal><a href=#__codelineno-33-17>17</a></span>
+<span class=normal><a href=#__codelineno-33-18>18</a></span>
+<span class=normal><a href=#__codelineno-33-19>19</a></span>
+<span class=normal><a href=#__codelineno-33-20>20</a></span>
+<span class=normal><a href=#__codelineno-33-21>21</a></span>
+<span class=normal><a href=#__codelineno-33-22>22</a></span>
+<span class=normal><a href=#__codelineno-33-23>23</a></span>
+<span class=normal><a href=#__codelineno-33-24>24</a></span>
+<span class=normal><a href=#__codelineno-33-25>25</a></span>
+<span class=normal><a href=#__codelineno-33-26>26</a></span>
+<span class=normal><a href=#__codelineno-33-27>27</a></span>
+<span class=normal><a href=#__codelineno-33-28>28</a></span>
+<span class=normal><a href=#__codelineno-33-29>29</a></span>
+<span class=normal><a href=#__codelineno-33-30>30</a></span>
+<span class=normal><a href=#__codelineno-33-31>31</a></span>
+<span class=normal><a href=#__codelineno-33-32>32</a></span>
+<span class=normal><a href=#__codelineno-33-33>33</a></span>
+<span class=normal><a href=#__codelineno-33-34>34</a></span>
+<span class=normal><a href=#__codelineno-33-35>35</a></span>
+<span class=normal><a href=#__codelineno-33-36>36</a></span>
+<span class=normal><a href=#__codelineno-33-37>37</a></span>
+<span class=normal><a href=#__codelineno-33-38>38</a></span>
+<span class=normal><a href=#__codelineno-33-39>39</a></span>
+<span class=normal><a href=#__codelineno-33-40>40</a></span>
+<span class=normal><a href=#__codelineno-33-41>41</a></span>
+<span class=normal><a href=#__codelineno-33-42>42</a></span>
+<span class=normal><a href=#__codelineno-33-43>43</a></span></pre></div></td><td class=code><div><pre><span></span><code><a id=__codelineno-33-1 name=__codelineno-33-1></a>\begin{tikzpicture}[scale=2]
+<a id=__codelineno-33-2 name=__codelineno-33-2></a>\coordinate(N1)at(0.0,0.0);
+<a id=__codelineno-33-3 name=__codelineno-33-3></a>\coordinate(N2)at(0.0,1.2);
+<a id=__codelineno-33-4 name=__codelineno-33-4></a>\coordinate(N3)at(0.0,2.4);
+<a id=__codelineno-33-5 name=__codelineno-33-5></a>\coordinate(N4)at(0.0,3.6);
+<a id=__codelineno-33-6 name=__codelineno-33-6></a>\coordinate(N5)at(2.4,0.0);
+<a id=__codelineno-33-7 name=__codelineno-33-7></a>\coordinate(N6)at(2.4,1.2);
+<a id=__codelineno-33-8 name=__codelineno-33-8></a>\coordinate(N7)at(2.4,2.4);
+<a id=__codelineno-33-9 name=__codelineno-33-9></a>\coordinate(N8)at(2.4,3.6);
+<a id=__codelineno-33-10 name=__codelineno-33-10></a>\coordinate(N9)at(4.8,0.0);
+<a id=__codelineno-33-11 name=__codelineno-33-11></a>\coordinate(N10)at(4.8,1.2);
+<a id=__codelineno-33-12 name=__codelineno-33-12></a>\coordinate(N11)at(4.8,2.4);
+<a id=__codelineno-33-13 name=__codelineno-33-13></a>\coordinate(N12)at(4.8,3.6);
+<a id=__codelineno-33-14 name=__codelineno-33-14></a>\draw[line width=1mm](N2)--(N6)node[midway,fill=white,font=\tiny]{W21X68};
+<a id=__codelineno-33-15 name=__codelineno-33-15></a>\draw[line width=1mm](N6)--(N10)node[midway,fill=white,font=\tiny]{W21X68};
+<a id=__codelineno-33-16 name=__codelineno-33-16></a>\draw[line width=1mm](N3)--(N7)node[midway,fill=white,font=\tiny]{W21X68};
+<a id=__codelineno-33-17 name=__codelineno-33-17></a>\draw[line width=1mm](N7)--(N11)node[midway,fill=white,font=\tiny]{W21X68};
+<a id=__codelineno-33-18 name=__codelineno-33-18></a>\draw[line width=1mm](N4)--(N8)node[midway,fill=white,font=\tiny]{W21X68};
+<a id=__codelineno-33-19 name=__codelineno-33-19></a>\draw[line width=1mm](N8)--(N12)node[midway,fill=white,font=\tiny]{W21X68};
+<a id=__codelineno-33-20 name=__codelineno-33-20></a>\draw[line width=1mm](N1)--(N2)node[midway,fill=white,font=\tiny,rotate=90]{W14X193};
+<a id=__codelineno-33-21 name=__codelineno-33-21></a>\draw[line width=1mm](N5)--(N6)node[midway,fill=white,font=\tiny,rotate=90]{W14X193};
+<a id=__codelineno-33-22 name=__codelineno-33-22></a>\draw[line width=1mm](N9)--(N10)node[midway,fill=white,font=\tiny,rotate=90]{W14X193};
+<a id=__codelineno-33-23 name=__codelineno-33-23></a>\draw[line width=1mm](N2)--(N3)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
+<a id=__codelineno-33-24 name=__codelineno-33-24></a>\draw[line width=1mm](N6)--(N7)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
+<a id=__codelineno-33-25 name=__codelineno-33-25></a>\draw[line width=1mm](N10)--(N11)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
+<a id=__codelineno-33-26 name=__codelineno-33-26></a>\draw[line width=1mm](N3)--(N4)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
+<a id=__codelineno-33-27 name=__codelineno-33-27></a>\draw[line width=1mm](N7)--(N8)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
+<a id=__codelineno-33-28 name=__codelineno-33-28></a>\draw[line width=1mm](N11)--(N12)node[midway,fill=white,font=\tiny,rotate=90]{W14X159};
+<a id=__codelineno-33-29 name=__codelineno-33-29></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N2)!.1!(N6)$){};
+<a id=__codelineno-33-30 name=__codelineno-33-30></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N2)!.9!(N6)$){};
+<a id=__codelineno-33-31 name=__codelineno-33-31></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N7)!.9!(N8)$){};
+<a id=__codelineno-33-32 name=__codelineno-33-32></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N6)!.1!(N10)$){};
+<a id=__codelineno-33-33 name=__codelineno-33-33></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N6)!.9!(N10)$){};
+<a id=__codelineno-33-34 name=__codelineno-33-34></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N3)!.1!(N7)$){};
+<a id=__codelineno-33-35 name=__codelineno-33-35></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N3)!.9!(N7)$){};
+<a id=__codelineno-33-36 name=__codelineno-33-36></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N7)!.1!(N11)$){};
+<a id=__codelineno-33-37 name=__codelineno-33-37></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N7)!.9!(N11)$){};
+<a id=__codelineno-33-38 name=__codelineno-33-38></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N4)!.1!(N8)$){};
+<a id=__codelineno-33-39 name=__codelineno-33-39></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N8)!.9!(N12)$){};
+<a id=__codelineno-33-40 name=__codelineno-33-40></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N1)!.1!(N2)$){};
+<a id=__codelineno-33-41 name=__codelineno-33-41></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N5)!.1!(N6)$){};
+<a id=__codelineno-33-42 name=__codelineno-33-42></a>\node[fill=red,circle,draw,inner sep=0,minimum size=3mm]at($(N9)!.1!(N10)$){};
+<a id=__codelineno-33-43 name=__codelineno-33-43></a>\end{tikzpicture}
 </code></pre></div></td></tr></table></div> </article> </div> <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script> </div> </main> <footer class=md-footer> <nav class="md-footer__inner md-grid" aria-label=Footer> <a href=../elemental-damping/ class="md-footer__link md-footer__link--prev" aria-label="Previous: [★★☆☆☆] Elemental Damping"> <div class="md-footer__button md-icon"> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg> </div> <div class=md-footer__title> <span class=md-footer__direction> Previous </span> <div class=md-ellipsis> [★★☆☆☆] Elemental Damping </div> </div> </a> <a href=../mass-spring-dashpot-system/ class="md-footer__link md-footer__link--next" aria-label="Next: [★★☆☆☆] Mass-Spring-Dashpot System"> <div class=md-footer__title> <span class=md-footer__direction> Next </span> <div class=md-ellipsis> [★★☆☆☆] Mass-Spring-Dashpot System </div> </div> <div class="md-footer__button md-icon"> <svg xmlns=http://www.w3.org/2000/svg viewbox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg> </div> </a> </nav> <div class="md-footer-meta md-typeset"> <div class="md-footer-meta__inner md-grid"> <div class=md-copyright> <div class=md-copyright__highlight> Copyright © 2017-2027 Theodore Chang </div> Made with <a href=https://squidfunk.github.io/mkdocs-material/ target=_blank rel=noopener> Material for MkDocs </a> </div> </div> </div> </footer> </div> <div class=md-dialog data-md-component=dialog> <div class="md-dialog__inner md-typeset"></div> </div> <script id=__config type=application/json>{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.footer"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script> <script src=../../../../assets/javascripts/bundle.a5f9d56c.min.js></script> <script src=../../../../javascripts/mathjax.js></script> <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?version=4.8.0&features=es6"></script> <script src=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js></script> <script data-mkdocs-jupyter-mathjax="{&quot;url&quot;: &quot;https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js&quot;, &quot;version&quot;: 4}">
 /* Shared by full pages and Material's instant navigation. */
 (() => {

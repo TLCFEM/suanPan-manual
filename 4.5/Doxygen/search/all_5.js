@@ -93,7 +93,7 @@ var searchData=
   ['bead_2ecpp_90',['Bead.cpp',['../d1/d6c/_bead_8cpp.html',1,'']]],
   ['bead_2eh_91',['Bead.h',['../da/da0/_bead_8h.html',1,'']]],
   ['beam_92',['Beam',['../d2/df0/group___beam.html',1,'']]],
-  ['beam_93',['beam',['../db/da3/namespacesuanpan_1_1shape.html#ab81a3b27c41e43145166a886dae522bd',1,'suanpan::shape']]],
+  ['beam_93',['beam',['../db/da3/namespacesuanpan_1_1shape.html#a99830381e44e3fbe4f2df798da37b5f7',1,'suanpan::shape::beam(const T int_pts, const double length)'],['../db/da3/namespacesuanpan_1_1shape.html#ae129560e5128efbfcaa4849f3fb49657',1,'suanpan::shape::beam(const T int_pts, const Order order, const double length)']]],
   ['beame_94',['BEAME',['../d2/d70/group___recorder.html#gga4e0517338e6c4a31a2addafc06d4f3a3aee32e83273f25051ccfafb8697f524f7',1,'OutputType.h']]],
   ['beams_95',['BEAMS',['../d2/d70/group___recorder.html#gga4e0517338e6c4a31a2addafc06d4f3a3ae56a8e66cd1c7ce61aa594c6513b3aac',1,'OutputType.h']]],
   ['begin_96',['begin',['../d9/df2/group___domain.html#ga7bfcc96a0c37e9a615657b0e25d36ba2',1,'Storage::begin()'],['../d9/df2/group___domain.html#gada24dbb9bbd8bbb5f669e50614db6c79',1,'begin():&#160;Storage.hpp']]],

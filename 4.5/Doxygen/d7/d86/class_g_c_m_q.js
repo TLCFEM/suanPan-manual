@@ -2,7 +2,7 @@ var class_g_c_m_q =
 [
     [ "clear_status", "d7/d86/class_g_c_m_q.html#afaf8ecf6ca396d21e9422e232a415478", null ],
     [ "commit_status", "d7/d86/class_g_c_m_q.html#a590b54c1b224f45d9773ca7030f8bf6b", null ],
-    [ "compute_shape_function", "d7/d86/class_g_c_m_q.html#acf6358f8a92b7fba28ad4601369aa0fb", null ],
+    [ "compute_shape_function", "d7/d86/class_g_c_m_q.html#a2f4a6431aad74be02379e98e4d3d2cd8", null ],
     [ "initialize", "d7/d86/class_g_c_m_q.html#aab80787d2dc84d19b9287ccf37091551", null ],
     [ "print", "d7/d86/class_g_c_m_q.html#ae0ff66a200f50cff9fb2db51553549c5", null ],
     [ "record", "d7/d86/class_g_c_m_q.html#afa27240b9ad9da08abc8b12580b6ca94", null ],

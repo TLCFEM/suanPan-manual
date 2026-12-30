@@ -3,7 +3,7 @@ var class_p_s =
     [ "PS", "db/d61/class_p_s.html#ac853df7751f67352cf3481ee2427a884", null ],
     [ "clear_status", "db/d61/class_p_s.html#a28f4652503a89d0f6c153d66f14af72c", null ],
     [ "commit_status", "db/d61/class_p_s.html#a18632850606300150e49bce46310b76e", null ],
-    [ "compute_shape_function", "db/d61/class_p_s.html#adba69f489e6812a1acadc847ee950c88", null ],
+    [ "compute_shape_function", "db/d61/class_p_s.html#a7c6b0630ed5253058eb344b552636593", null ],
     [ "initialize", "db/d61/class_p_s.html#ad09698a2a4b7d97c88a4461a58b47de6", null ],
     [ "print", "db/d61/class_p_s.html#a4579cc5ba53e2b27deab439329a6723b", null ],
     [ "record", "db/d61/class_p_s.html#a0178e21571369087031a0e6786cba6e5", null ],

@@ -81,6 +81,7 @@ var group___integrator =
     ] ],
     [ "Tchamwa", "dd/d2b/class_tchamwa.html", [
       [ "Tchamwa", "dd/d2b/class_tchamwa.html#adaefbf77ed89342a4de89bbbe3e840c3", null ],
+      [ "initial_condition_sensitive", "dd/d2b/class_tchamwa.html#a35c8c4cb094a7e6c8c9ead34860df7d5", null ],
       [ "print", "dd/d2b/class_tchamwa.html#a8b8c0d5da8f69345f48225ea6bd62562", null ],
       [ "update_parameter", "dd/d2b/class_tchamwa.html#a9679409369a2d04fa54bd1699398af54", null ],
       [ "update_trial_status", "dd/d2b/class_tchamwa.html#aa79001fb05cabafe8de652ae8b3c3737", null ]
@@ -252,6 +253,7 @@ var group___integrator =
       [ "assemble_resistance", "dd/d8e/class_newmark.html#aee6cfb17bedb33bd55d83db07db07120", null ],
       [ "from_incre_acceleration", "dd/d8e/class_newmark.html#a2ab4c2b9a833204af62e99bc3e3d9ca2", null ],
       [ "from_incre_velocity", "dd/d8e/class_newmark.html#adb0e4d960c480ec61112e95bd9a100be", null ],
+      [ "initial_condition_sensitive", "dd/d8e/class_newmark.html#ade771eb04d1d28f805c013bffdf0cc39", null ],
       [ "print", "dd/d8e/class_newmark.html#af32858c94c54a725741700c5c1007ade", null ],
       [ "update_parameter", "dd/d8e/class_newmark.html#a64c3ed32ca750894e0301cc15820a8e8", null ],
       [ "update_trial_status", "dd/d8e/class_newmark.html#a1c6a32d40a40d6b377d38570c03f4dc6", null ],
@@ -370,6 +372,7 @@ var group___integrator =
       [ "get_residual", "d6/d55/class_integrator.html#a040928aba64806b65fb8b0d7ce349492", null ],
       [ "get_trial_displacement", "d6/d55/class_integrator.html#a6f96570d5795a30e9c28dab0724bd1f5", null ],
       [ "has_corrector", "d6/d55/class_integrator.html#a26d4aafa57aedaebde86ffdef0a5e287", null ],
+      [ "initial_condition_sensitive", "d6/d55/class_integrator.html#a021e6adc3966e15591077ac4d6c52591", null ],
       [ "initialize", "d6/d55/class_integrator.html#a877129a65c0a537e642757973da64920", null ],
       [ "load_scaling_factor", "d6/d55/class_integrator.html#a04a2acee3c7c1473377356bb97a133fe", null ],
       [ "matrix_is_assembled", "d6/d55/class_integrator.html#ad9791c032038deef83367eb74f339214", null ],

@@ -212,7 +212,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a789efe602eefba1a51affef941c6256b" id="r_a789efe602eefba1a51affef941c6256b"><td class="memItemLeft" align="right" valign="top">const vec &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a789efe602eefba1a51affef941c6256b">get_momentum</a> () const override</td></tr>
 <tr class="memitem:a59e3b7d6b859e9063964d6f0e9043a00" id="r_a59e3b7d6b859e9063964d6f0e9043a00"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/de6/classdouble.html">double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59e3b7d6b859e9063964d6f0e9043a00">get_characteristic_length</a> () const override</td></tr>
 <tr class="memitem:a4d1dcdafc45a94952099d19d476e6486" id="r_a4d1dcdafc45a94952099d19d476e6486"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../df/de6/classdouble.html">double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d1dcdafc45a94952099d19d476e6486">get</a> (<a class="el" href="../../d4/d6b/class_element_base.html#a31e3a07f0d0d378aef25b1c31c97dbe1">Parameter</a>) const override</td></tr>
-<tr class="memitem:aeb88200e8c8949e006aa012a706dc905" id="r_aeb88200e8c8949e006aa012a706dc905"><td class="memItemLeft" align="right" valign="top">mat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb88200e8c8949e006aa012a706dc905">compute_shape_function</a> (const mat &amp;, unsigned) const override</td></tr>
+<tr class="memitem:a2736d1c94173cc2a5e755afeee0ded8a" id="r_a2736d1c94173cc2a5e755afeee0ded8a"><td class="memItemLeft" align="right" valign="top">mat&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2736d1c94173cc2a5e755afeee0ded8a">compute_shape_function</a> (const mat &amp;, <a class="el" href="../../da/d46/group___utility.html#ga62868cc7ddcd4a6713e97d9df5d74e79">Order</a>) const override</td></tr>
 <tr class="inherit_header pub_methods_class_element_base"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_class_element_base')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="../../d4/d6b/class_element_base.html">ElementBase</a></td></tr>
 <tr class="memitem:aa99a2853b04f8f60dd394d2418ea859c inherit pub_methods_class_element_base" id="r_aa99a2853b04f8f60dd394d2418ea859c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6b/class_element_base.html#aa99a2853b04f8f60dd394d2418ea859c">ElementBase</a> (const unsigned T)</td></tr>
 <tr class="memitem:a2f18a54dfa4e41656aed9b7f73cf3da6 inherit pub_methods_class_element_base" id="r_a2f18a54dfa4e41656aed9b7f73cf3da6"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d6b/class_element_base.html#a2f18a54dfa4e41656aed9b7f73cf3da6">initialize</a> (const shared_ptr&lt; <a class="el" href="../../d4/d83/class_domain_base.html">DomainBase</a> &gt; &amp;)=0</td></tr>
@@ -790,8 +790,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="aeb88200e8c8949e006aa012a706dc905" name="aeb88200e8c8949e006aa012a706dc905"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeb88200e8c8949e006aa012a706dc905">&#9670;&#160;</a></span>compute_shape_function()</h2>
+<a id="a2736d1c94173cc2a5e755afeee0ded8a" name="a2736d1c94173cc2a5e755afeee0ded8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2736d1c94173cc2a5e755afeee0ded8a">&#9670;&#160;</a></span>compute_shape_function()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -807,7 +807,7 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const</td>
+          <td class="paramtype"><a class="el" href="../../da/d46/group___utility.html#ga62868cc7ddcd4a6713e97d9df5d74e79">Order</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -817,9 +817,9 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Implements <a class="el" href="../../d4/d6b/class_element_base.html#a2f55fc0d4111671e00d448fc04796946">ElementBase</a>.</p>
+<p>Implements <a class="el" href="../../d4/d6b/class_element_base.html#ae531bd4a0b455474ce2e5af92f8ba886">ElementBase</a>.</p>
 
-<p>Reimplemented in <a class="el" href="../../d7/d86/class_g_c_m_q.html#acf6358f8a92b7fba28ad4601369aa0fb">GCMQ</a>, <a class="el" href="../../d4/da8/class_g_q12.html#a4975546a47dce6ce7bc4dc1d76947263">GQ12</a>, <a class="el" href="../../d1/db2/class_p_c_p_e4_d_c.html#a76f26da0124738c6e3eca230f67a7a3a">PCPE4DC</a>, <a class="el" href="../../db/d53/class_p_c_p_e4_u_c.html#a0f9f2e5193212b2a8e64da1a83a37924">PCPE4UC</a>, <a class="el" href="../../d9/d88/class_p_c_p_e8_d_c.html#a085477c70e01fd6e37a68233c24ab46f">PCPE8DC</a>, <a class="el" href="../../d4/ddd/class_p_c_p_e8_u_c.html#a0f458133bce7356ebb97d1c2cf4538ea">PCPE8UC</a>, <a class="el" href="../../db/d61/class_p_s.html#adba69f489e6812a1acadc847ee950c88">PS</a>, <a class="el" href="../../dd/d4b/class_q_e2.html#a7a0b0473d2d48e7366da3cacd55a3f06">QE2</a>, and <a class="el" href="../../d2/daf/class_s_g_c_m_q.html#a3b42c0d137032acb084e4ce5089c51dc">SGCMQ</a>.</p>
+<p>Reimplemented in <a class="el" href="../../d7/d86/class_g_c_m_q.html#a2f4a6431aad74be02379e98e4d3d2cd8">GCMQ</a>, <a class="el" href="../../d4/da8/class_g_q12.html#aa9e0dd785fdd2569a21769554b2a6ac9">GQ12</a>, <a class="el" href="../../d1/db2/class_p_c_p_e4_d_c.html#a8d01c4ddb873c5cf0e00975debaf8046">PCPE4DC</a>, <a class="el" href="../../db/d53/class_p_c_p_e4_u_c.html#a83a3a6c0f6d0f24a2d4183aacd6bc0b7">PCPE4UC</a>, <a class="el" href="../../d9/d88/class_p_c_p_e8_d_c.html#a2602220c075fa3bb5cff6ca8487b224e">PCPE8DC</a>, <a class="el" href="../../d4/ddd/class_p_c_p_e8_u_c.html#a882c7a0a03de95a875bd324aceefcc55">PCPE8UC</a>, <a class="el" href="../../db/d61/class_p_s.html#a7c6b0630ed5253058eb344b552636593">PS</a>, <a class="el" href="../../dd/d4b/class_q_e2.html#a47004045438be1aaeeded93d15f154b4">QE2</a>, and <a class="el" href="../../d2/daf/class_s_g_c_m_q.html#aed3cc5c6ed4e6c7007d910deea45af0c">SGCMQ</a>.</p>
 
 </div>
 </div>

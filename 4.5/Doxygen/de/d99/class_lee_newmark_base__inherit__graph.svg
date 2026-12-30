@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" id="main" onload="init(evt)"><style>.edge,.node,[data-mouse-over-selected=false]{opacity:.7}.edge.selected,.node.selected,[data-mouse-over-selected=true]{opacity:1}.edge:hover path{stroke:red}.edge:hover polygon{stroke:red;fill:red}</style><defs><g id="zoomPlus"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomplus.mouseover" end="zoomplus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8M0-4v8" pointer-events="none"/></g><g id="zoomMin"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomminus.mouseover" end="zoomminus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8" pointer-events="none"/></g><g id="arrowUp" transform="translate(30 24)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowRight" transform="rotate(90 3.5 39.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowDown" transform="matrix(-1 0 0 -1 30 48)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowLeft" transform="rotate(-90 26.5 9.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><circle id="rim" cx="0" cy="0" r="7"/><circle id="rim2" cx="0" cy="0" r="3.5"/><use xlink:href="#rim2" id="resetDef" fill="#404040"><set attributeName="fill" begin="reset.mouseover" end="reset.mouseout" to="#808080"/></use></defs><script type="application/ecmascript">var viewWidth = 340;
-var viewHeight = 2207;
+var viewHeight = 2224;
 var sectionId = &apos;dynsection-0&apos;;</script><script xlink:href="../../svg.min.js" type="application/ecmascript"/><svg id="graph" class="graph"><g id="viewport"><title>LeeNewmarkBase</title><g id="Node000001" class="node"><title>Node1</title><a xlink:title="A LeeNewmarkBase class defines a solver using Newmark algorithm with Lee damping model." id="a_Node000001">
 <path fill="#999" d="M250.88-776H83.62v424h167.26z"/>
 <text xml:space="preserve" x="120" y="-761.55" font-family="Consolas" font-size="11">LeeNewmarkBase</text>
@@ -110,173 +110,175 @@ var sectionId = &apos;dynsection-0&apos;;</script><script xlink:href="../../svg.
 <path fill="none" stroke="#63b8ff" d="M221.85-341.05c4.44 18.06 8.73 35.49 12.67 51.51"/>
 <path fill="none" stroke="#63b8ff" d="m218.49-340.03 1.01-10.55 5.79 8.87z"/>
 </a></g><g id="Node000002" class="node"><title>Node2</title><a xlink:href="../../dd/d8e/class_newmark.html" xlink:title="A Newmark class defines a solver using Newmark algorithm." id="a_Node000002" target="_top">
-<path fill="#fff" d="M261-1092H73.5v280H261z"/>
-<text xml:space="preserve" x="143.62" y="-1077.55" font-family="Consolas" font-size="11">Newmark</text>
-<text xml:space="preserve" x="77.5" y="-1060.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1060.05" font-family="Consolas" font-size="11">C0</text>
-<text xml:space="preserve" x="77.5" y="-1042.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1042.55" font-family="Consolas" font-size="11">C1</text>
-<text xml:space="preserve" x="77.5" y="-1025.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1025.05" font-family="Consolas" font-size="11">C2</text>
-<text xml:space="preserve" x="77.5" y="-1007.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1007.55" font-family="Consolas" font-size="11">C3</text>
-<text xml:space="preserve" x="77.5" y="-990.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-990.05" font-family="Consolas" font-size="11">C4</text>
-<text xml:space="preserve" x="77.5" y="-972.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-972.55" font-family="Consolas" font-size="11">C5</text>
-<text xml:space="preserve" x="77.5" y="-955.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-955.05" font-family="Consolas" font-size="11">Newmark()</text>
-<text xml:space="preserve" x="77.5" y="-937.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-937.55" font-family="Consolas" font-size="11">assemble_resistance()</text>
-<text xml:space="preserve" x="77.5" y="-920.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-920.05" font-family="Consolas" font-size="11">assemble_effective</text>
-<text xml:space="preserve" x="88.25" y="-906.55" font-family="Consolas" font-size="11">_matrix()</text>
-<text xml:space="preserve" x="77.5" y="-889.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-889.05" font-family="Consolas" font-size="11">update_trial_status()</text>
-<text xml:space="preserve" x="77.5" y="-871.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-871.55" font-family="Consolas" font-size="11">from_incre_velocity()</text>
-<text xml:space="preserve" x="77.5" y="-854.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-854.05" font-family="Consolas" font-size="11">from_incre_acceleration()</text>
-<text xml:space="preserve" x="77.5" y="-836.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-836.55" font-family="Consolas" font-size="11">print()</text>
-<text xml:space="preserve" x="77.5" y="-819.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-819.05" font-family="Consolas" font-size="11">update_parameter()</text>
-<path fill="#666" stroke="#666" d="M73.5-1072.5H261z"/>
-<path fill="#666" stroke="#666" d="M73.5-967.5h12.75z"/>
-<path fill="#666" stroke="#666" d="M86.25-967.5H261z"/>
-<path fill="none" stroke="#666" d="M73.5-812v-280H261v280z"/>
+<path fill="#fff" d="M274.5-1109.5H60V-812h214.5z"/>
+<text xml:space="preserve" x="143.62" y="-1095.05" font-family="Consolas" font-size="11">Newmark</text>
+<text xml:space="preserve" x="64" y="-1077.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1077.55" font-family="Consolas" font-size="11">C0</text>
+<text xml:space="preserve" x="64" y="-1060.05" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1060.05" font-family="Consolas" font-size="11">C1</text>
+<text xml:space="preserve" x="64" y="-1042.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1042.55" font-family="Consolas" font-size="11">C2</text>
+<text xml:space="preserve" x="64" y="-1025.05" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1025.05" font-family="Consolas" font-size="11">C3</text>
+<text xml:space="preserve" x="64" y="-1007.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1007.55" font-family="Consolas" font-size="11">C4</text>
+<text xml:space="preserve" x="64" y="-990.05" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-990.05" font-family="Consolas" font-size="11">C5</text>
+<text xml:space="preserve" x="64" y="-972.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-972.55" font-family="Consolas" font-size="11">Newmark()</text>
+<text xml:space="preserve" x="64" y="-955.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-955.05" font-family="Consolas" font-size="11">initial_condition_sensitive()</text>
+<text xml:space="preserve" x="64" y="-937.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-937.55" font-family="Consolas" font-size="11">assemble_resistance()</text>
+<text xml:space="preserve" x="64" y="-920.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-920.05" font-family="Consolas" font-size="11">assemble_effective</text>
+<text xml:space="preserve" x="74.75" y="-906.55" font-family="Consolas" font-size="11">_matrix()</text>
+<text xml:space="preserve" x="64" y="-889.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-889.05" font-family="Consolas" font-size="11">update_trial_status()</text>
+<text xml:space="preserve" x="64" y="-871.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-871.55" font-family="Consolas" font-size="11">from_incre_velocity()</text>
+<text xml:space="preserve" x="64" y="-854.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-854.05" font-family="Consolas" font-size="11">from_incre_acceleration()</text>
+<text xml:space="preserve" x="64" y="-836.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-836.55" font-family="Consolas" font-size="11">print()</text>
+<text xml:space="preserve" x="64" y="-819.05" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-819.05" font-family="Consolas" font-size="11">update_parameter()</text>
+<path fill="#666" stroke="#666" d="M60-1090h214.5z"/>
+<path fill="#666" stroke="#666" d="M60-985h12.75z"/>
+<path fill="#666" stroke="#666" d="M72.75-985H274.5z"/>
+<path fill="none" stroke="#666" d="M60-812v-297.5h214.5V-812z"/>
 </a></g><g id="edge1_Node000001_Node000002" class="edge"><title>Node2-&gt;Node1</title><a id="a_edge1_Node000001_Node000002">
-<path fill="none" stroke="#63b8ff" d="M167.25-800.68v24.85"/>
+<path fill="none" stroke="#63b8ff" d="M167.25-800.94v25.14"/>
 <path fill="none" stroke="#63b8ff" d="m163.75-800.68 3.5-10 3.5 10z"/>
 </a></g><g id="Node000003" class="node"><title>Node3</title><a xlink:href="../../d2/df8/class_implicit_integrator.html" id="a_Node000003" target="_top">
-<path fill="#fff" d="M234-1219.5H100.5v91.5H234z"/>
-<text xml:space="preserve" x="106.5" y="-1205.05" font-family="Consolas" font-size="11">ImplicitIntegrator</text>
-<text xml:space="preserve" x="163.88" y="-1187.55" font-family="Consolas" font-size="11"> </text>
+<path fill="#fff" d="M234-1237H100.5v91.5H234z"/>
+<text xml:space="preserve" x="106.5" y="-1222.55" font-family="Consolas" font-size="11">ImplicitIntegrator</text>
+<text xml:space="preserve" x="163.88" y="-1205.05" font-family="Consolas" font-size="11"> </text>
+<text xml:space="preserve" x="104.5" y="-1187.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="115.25" y="-1187.55" font-family="Consolas" font-size="11">type()</text>
 <text xml:space="preserve" x="104.5" y="-1170.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="115.25" y="-1170.05" font-family="Consolas" font-size="11">type()</text>
+<text xml:space="preserve" x="115.25" y="-1170.05" font-family="Consolas" font-size="11">assemble_matrix()</text>
 <text xml:space="preserve" x="104.5" y="-1152.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="115.25" y="-1152.55" font-family="Consolas" font-size="11">assemble_matrix()</text>
-<text xml:space="preserve" x="104.5" y="-1135.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="115.25" y="-1135.05" font-family="Consolas" font-size="11">Integrator()</text>
+<text xml:space="preserve" x="115.25" y="-1152.55" font-family="Consolas" font-size="11">Integrator()</text>
+<path fill="#666" stroke="#666" d="M100.5-1217.5H234z"/>
 <path fill="#666" stroke="#666" d="M100.5-1200H234z"/>
-<path fill="#666" stroke="#666" d="M100.5-1182.5H234z"/>
-<path fill="none" stroke="#666" d="M100.5-1128v-91.5H234v91.5z"/>
+<path fill="none" stroke="#666" d="M100.5-1145.5v-91.5H234v91.5z"/>
 </a></g><g id="edge2_Node000002_Node000003" class="edge"><title>Node3-&gt;Node2</title><a id="a_edge2_Node000002_Node000003">
-<path fill="none" stroke="#63b8ff" d="M167.25-1116.73v25.17"/>
-<path fill="none" stroke="#63b8ff" d="m163.75-1116.5 3.5-10 3.5 10z"/>
+<path fill="none" stroke="#63b8ff" d="M167.25-1134.36v25.27"/>
+<path fill="none" stroke="#63b8ff" d="m163.75-1134.14 3.5-10 3.5 10z"/>
 </a></g><g id="Node000004" class="node"><title>Node4</title><a xlink:href="../../d6/d55/class_integrator.html" xlink:title="The Integrator class is basically a wrapper of the DomainBase class with regard to some status changi..." id="a_Node000004" target="_top">
-<path fill="#fff" d="M261-1646H73.5v390.5H261z"/>
-<text xml:space="preserve" x="133.5" y="-1631.55" font-family="Consolas" font-size="11">Integrator</text>
-<text xml:space="preserve" x="163.88" y="-1614.05" font-family="Consolas" font-size="11"> </text>
-<text xml:space="preserve" x="77.5" y="-1596.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1596.55" font-family="Consolas" font-size="11">Integrator()</text>
-<text xml:space="preserve" x="77.5" y="-1579.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1579.05" font-family="Consolas" font-size="11">set_domain()</text>
-<text xml:space="preserve" x="77.5" y="-1561.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1561.55" font-family="Consolas" font-size="11">get_domain()</text>
-<text xml:space="preserve" x="77.5" y="-1544.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1544.05" font-family="Consolas" font-size="11">initialize()</text>
-<text xml:space="preserve" x="77.5" y="-1526.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1526.55" font-family="Consolas" font-size="11">type()</text>
-<text xml:space="preserve" x="77.5" y="-1509.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1509.05" font-family="Consolas" font-size="11">set_time_step_switch()</text>
-<text xml:space="preserve" x="77.5" y="-1491.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1491.55" font-family="Consolas" font-size="11">allow_to_change_time</text>
-<text xml:space="preserve" x="88.25" y="-1478.05" font-family="Consolas" font-size="11">_step()</text>
-<text xml:space="preserve" x="77.5" y="-1460.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1460.55" font-family="Consolas" font-size="11">set_matrix_assembled</text>
-<text xml:space="preserve" x="88.25" y="-1447.05" font-family="Consolas" font-size="11">_switch()</text>
-<text xml:space="preserve" x="77.5" y="-1429.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1429.55" font-family="Consolas" font-size="11">matrix_is_assembled()</text>
-<text xml:space="preserve" x="77.5" y="-1412.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="88.25" y="-1412.05" font-family="Consolas" font-size="11">time_independent_matrix()</text>
-<text xml:space="preserve" x="88.25" y="-1394.55" font-family="Consolas" font-size="11">and 49 more...</text>
-<text xml:space="preserve" x="77.5" y="-1377.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1377.05" font-family="Consolas" font-size="11">assemble_resistance</text>
-<text xml:space="preserve" x="88.25" y="-1363.55" font-family="Consolas" font-size="11">_vectors()</text>
-<text xml:space="preserve" x="77.5" y="-1346.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1346.05" font-family="Consolas" font-size="11">update_parameter()</text>
-<text xml:space="preserve" x="77.5" y="-1328.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1328.55" font-family="Consolas" font-size="11">process_load_impl()</text>
-<text xml:space="preserve" x="77.5" y="-1311.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1311.05" font-family="Consolas" font-size="11">process_constraint</text>
-<text xml:space="preserve" x="88.25" y="-1297.55" font-family="Consolas" font-size="11">_impl()</text>
-<text xml:space="preserve" x="77.5" y="-1280.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1280.05" font-family="Consolas" font-size="11">has_corrector()</text>
-<text xml:space="preserve" x="77.5" y="-1262.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="88.25" y="-1262.55" font-family="Consolas" font-size="11">correct_trial_status()</text>
-<path fill="#666" stroke="#666" d="M73.5-1626.5H261z"/>
-<path fill="#666" stroke="#666" d="M73.5-1609H261z"/>
-<path fill="none" stroke="#666" d="M73.5-1255.5V-1646H261v390.5z"/>
+<path fill="#fff" d="M274.5-1663.5H60v390.5h214.5z"/>
+<text xml:space="preserve" x="133.5" y="-1649.05" font-family="Consolas" font-size="11">Integrator</text>
+<text xml:space="preserve" x="163.88" y="-1631.55" font-family="Consolas" font-size="11"> </text>
+<text xml:space="preserve" x="64" y="-1614.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1614.05" font-family="Consolas" font-size="11">Integrator()</text>
+<text xml:space="preserve" x="64" y="-1596.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1596.55" font-family="Consolas" font-size="11">set_domain()</text>
+<text xml:space="preserve" x="64" y="-1579.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1579.05" font-family="Consolas" font-size="11">get_domain()</text>
+<text xml:space="preserve" x="64" y="-1561.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1561.55" font-family="Consolas" font-size="11">initialize()</text>
+<text xml:space="preserve" x="64" y="-1544.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1544.05" font-family="Consolas" font-size="11">initial_condition_sensitive()</text>
+<text xml:space="preserve" x="64" y="-1526.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1526.55" font-family="Consolas" font-size="11">type()</text>
+<text xml:space="preserve" x="64" y="-1509.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1509.05" font-family="Consolas" font-size="11">set_time_step_switch()</text>
+<text xml:space="preserve" x="64" y="-1491.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1491.55" font-family="Consolas" font-size="11">allow_to_change_time</text>
+<text xml:space="preserve" x="74.75" y="-1478.05" font-family="Consolas" font-size="11">_step()</text>
+<text xml:space="preserve" x="64" y="-1460.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1460.55" font-family="Consolas" font-size="11">set_matrix_assembled</text>
+<text xml:space="preserve" x="74.75" y="-1447.05" font-family="Consolas" font-size="11">_switch()</text>
+<text xml:space="preserve" x="64" y="-1429.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="74.75" y="-1429.55" font-family="Consolas" font-size="11">matrix_is_assembled()</text>
+<text xml:space="preserve" x="74.75" y="-1412.05" font-family="Consolas" font-size="11">and 50 more...</text>
+<text xml:space="preserve" x="64" y="-1394.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1394.55" font-family="Consolas" font-size="11">assemble_resistance</text>
+<text xml:space="preserve" x="74.75" y="-1381.05" font-family="Consolas" font-size="11">_vectors()</text>
+<text xml:space="preserve" x="64" y="-1363.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1363.55" font-family="Consolas" font-size="11">update_parameter()</text>
+<text xml:space="preserve" x="64" y="-1346.05" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1346.05" font-family="Consolas" font-size="11">process_load_impl()</text>
+<text xml:space="preserve" x="64" y="-1328.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1328.55" font-family="Consolas" font-size="11">process_constraint</text>
+<text xml:space="preserve" x="74.75" y="-1315.05" font-family="Consolas" font-size="11">_impl()</text>
+<text xml:space="preserve" x="64" y="-1297.55" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1297.55" font-family="Consolas" font-size="11">has_corrector()</text>
+<text xml:space="preserve" x="64" y="-1280.05" font-family="Consolas" font-size="11">#</text>
+<text xml:space="preserve" x="74.75" y="-1280.05" font-family="Consolas" font-size="11">correct_trial_status()</text>
+<path fill="#666" stroke="#666" d="M60-1644h214.5z"/>
+<path fill="#666" stroke="#666" d="M60-1626.5h214.5z"/>
+<path fill="none" stroke="#666" d="M60-1273v-390.5h214.5v390.5z"/>
 </a></g><g id="edge3_Node000003_Node000004" class="edge"><title>Node4-&gt;Node3</title><a id="a_edge3_Node000003_Node000004">
-<path fill="none" stroke="#63b8ff" d="M167.25-1244.29v24.86"/>
-<path fill="none" stroke="#63b8ff" d="m163.75-1244.26 3.5-10 3.5 10z"/>
+<path fill="none" stroke="#63b8ff" d="M167.25-1261.79v24.86"/>
+<path fill="none" stroke="#63b8ff" d="m163.75-1261.76 3.5-10 3.5 10z"/>
 </a></g><g id="Node000005" class="node"><title>Node5</title><a xlink:href="../../db/db8/class_unique_tag.html" xlink:title="Label objects that cannot be copied." id="a_Node000005" target="_top">
-<path fill="#fff" d="M217.12-1861h-99.74v179h99.74z"/>
-<text xml:space="preserve" x="136.88" y="-1846.55" font-family="Consolas" font-size="11">UniqueTag</text>
-<text xml:space="preserve" x="163.88" y="-1829.05" font-family="Consolas" font-size="11"> </text>
+<path fill="#fff" d="M217.12-1878.5h-99.74v179h99.74z"/>
+<text xml:space="preserve" x="136.88" y="-1864.05" font-family="Consolas" font-size="11">UniqueTag</text>
+<text xml:space="preserve" x="163.88" y="-1846.55" font-family="Consolas" font-size="11"> </text>
+<text xml:space="preserve" x="121.38" y="-1829.05" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="132.12" y="-1829.05" font-family="Consolas" font-size="11">UniqueTag()</text>
 <text xml:space="preserve" x="121.38" y="-1811.55" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-1811.55" font-family="Consolas" font-size="11">UniqueTag()</text>
 <text xml:space="preserve" x="121.38" y="-1794.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1794.05" font-family="Consolas" font-size="11">UniqueTag()</text>
+<text xml:space="preserve" x="132.12" y="-1794.05" font-family="Consolas" font-size="11">operator=()</text>
 <text xml:space="preserve" x="121.38" y="-1776.55" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-1776.55" font-family="Consolas" font-size="11">operator=()</text>
 <text xml:space="preserve" x="121.38" y="-1759.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1759.05" font-family="Consolas" font-size="11">operator=()</text>
+<text xml:space="preserve" x="132.12" y="-1759.05" font-family="Consolas" font-size="11">~UniqueTag()</text>
 <text xml:space="preserve" x="121.38" y="-1741.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1741.55" font-family="Consolas" font-size="11">~UniqueTag()</text>
+<text xml:space="preserve" x="132.12" y="-1741.55" font-family="Consolas" font-size="11">Tag()</text>
 <text xml:space="preserve" x="121.38" y="-1724.05" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-1724.05" font-family="Consolas" font-size="11">Tag()</text>
 <text xml:space="preserve" x="121.38" y="-1706.55" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-1706.55" font-family="Consolas" font-size="11">Tag()</text>
-<text xml:space="preserve" x="121.38" y="-1689.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1689.05" font-family="Consolas" font-size="11">Tag()</text>
+<path fill="#666" stroke="#666" d="M117.38-1859h99.74z"/>
 <path fill="#666" stroke="#666" d="M117.38-1841.5h99.74z"/>
-<path fill="#666" stroke="#666" d="M117.38-1824h99.74z"/>
-<path fill="none" stroke="#666" d="M117.38-1682v-179h99.74v179z"/>
+<path fill="none" stroke="#666" d="M117.38-1699.5v-179h99.74v179z"/>
 </a></g><g id="edge4_Node000004_Node000005" class="edge"><title>Node5-&gt;Node4</title><a id="a_edge4_Node000004_Node000005">
-<path fill="none" stroke="#63b8ff" d="M167.25-1670.8v25.05"/>
-<path fill="none" stroke="#63b8ff" d="m163.75-1670.62 3.5-10 3.5 10z"/>
+<path fill="none" stroke="#63b8ff" d="M167.25-1688.3v25.05"/>
+<path fill="none" stroke="#63b8ff" d="m163.75-1688.12 3.5-10 3.5 10z"/>
 </a></g><g id="Node000006" class="node"><title>Node6</title><a xlink:href="../../d0/d57/class_tag.html" xlink:title="A base Tag class." id="a_Node000006" target="_top">
-<path fill="#fff" d="M217.12-2198.5h-99.74v301.5h99.74z"/>
-<text xml:space="preserve" x="157.12" y="-2184.05" font-family="Consolas" font-size="11">Tag</text>
-<text xml:space="preserve" x="163.88" y="-2166.55" font-family="Consolas" font-size="11"> </text>
+<path fill="#fff" d="M217.12-2216h-99.74v301.5h99.74z"/>
+<text xml:space="preserve" x="157.12" y="-2201.55" font-family="Consolas" font-size="11">Tag</text>
+<text xml:space="preserve" x="163.88" y="-2184.05" font-family="Consolas" font-size="11"> </text>
+<text xml:space="preserve" x="121.38" y="-2166.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="132.12" y="-2166.55" font-family="Consolas" font-size="11">Tag()</text>
 <text xml:space="preserve" x="121.38" y="-2149.05" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-2149.05" font-family="Consolas" font-size="11">Tag()</text>
 <text xml:space="preserve" x="121.38" y="-2131.55" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-2131.55" font-family="Consolas" font-size="11">Tag()</text>
 <text xml:space="preserve" x="121.38" y="-2114.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-2114.05" font-family="Consolas" font-size="11">Tag()</text>
+<text xml:space="preserve" x="132.12" y="-2114.05" font-family="Consolas" font-size="11">operator=()</text>
 <text xml:space="preserve" x="121.38" y="-2096.55" font-family="Consolas" font-size="11">+</text>
 <text xml:space="preserve" x="132.12" y="-2096.55" font-family="Consolas" font-size="11">operator=()</text>
 <text xml:space="preserve" x="121.38" y="-2079.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-2079.05" font-family="Consolas" font-size="11">operator=()</text>
+<text xml:space="preserve" x="132.12" y="-2079.05" font-family="Consolas" font-size="11">~Tag()</text>
 <text xml:space="preserve" x="121.38" y="-2061.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-2061.55" font-family="Consolas" font-size="11">~Tag()</text>
+<text xml:space="preserve" x="132.12" y="-2061.55" font-family="Consolas" font-size="11">set_tag()</text>
 <text xml:space="preserve" x="121.38" y="-2044.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-2044.05" font-family="Consolas" font-size="11">set_tag()</text>
+<text xml:space="preserve" x="132.12" y="-2044.05" font-family="Consolas" font-size="11">get_tag()</text>
 <text xml:space="preserve" x="121.38" y="-2026.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-2026.55" font-family="Consolas" font-size="11">get_tag()</text>
+<text xml:space="preserve" x="132.12" y="-2026.55" font-family="Consolas" font-size="11">enable()</text>
 <text xml:space="preserve" x="121.38" y="-2009.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-2009.05" font-family="Consolas" font-size="11">enable()</text>
+<text xml:space="preserve" x="132.12" y="-2009.05" font-family="Consolas" font-size="11">disable()</text>
 <text xml:space="preserve" x="121.38" y="-1991.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1991.55" font-family="Consolas" font-size="11">disable()</text>
+<text xml:space="preserve" x="132.12" y="-1991.55" font-family="Consolas" font-size="11">guard()</text>
 <text xml:space="preserve" x="121.38" y="-1974.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1974.05" font-family="Consolas" font-size="11">guard()</text>
+<text xml:space="preserve" x="132.12" y="-1974.05" font-family="Consolas" font-size="11">unguard()</text>
 <text xml:space="preserve" x="121.38" y="-1956.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1956.55" font-family="Consolas" font-size="11">unguard()</text>
+<text xml:space="preserve" x="132.12" y="-1956.55" font-family="Consolas" font-size="11">is_active()</text>
 <text xml:space="preserve" x="121.38" y="-1939.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1939.05" font-family="Consolas" font-size="11">is_active()</text>
+<text xml:space="preserve" x="132.12" y="-1939.05" font-family="Consolas" font-size="11">is_guarded()</text>
 <text xml:space="preserve" x="121.38" y="-1921.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1921.55" font-family="Consolas" font-size="11">is_guarded()</text>
-<text xml:space="preserve" x="121.38" y="-1904.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="132.12" y="-1904.05" font-family="Consolas" font-size="11">print()</text>
+<text xml:space="preserve" x="132.12" y="-1921.55" font-family="Consolas" font-size="11">print()</text>
+<path fill="#666" stroke="#666" d="M117.38-2196.5h99.74z"/>
 <path fill="#666" stroke="#666" d="M117.38-2179h99.74z"/>
-<path fill="#666" stroke="#666" d="M117.38-2161.5h99.74z"/>
-<path fill="none" stroke="#666" d="M117.38-1897v-301.5h99.74v301.5z"/>
+<path fill="none" stroke="#666" d="M117.38-1914.5V-2216h99.74v301.5z"/>
 </a></g><g id="edge5_Node000005_Node000006" class="edge"><title>Node6-&gt;Node5</title><a id="a_edge5_Node000005_Node000006">
-<path fill="none" stroke="#63b8ff" d="M167.25-1885.89v25.11"/>
-<path fill="none" stroke="#63b8ff" d="m163.75-1885.67 3.5-10 3.5 10z"/>
+<path fill="none" stroke="#63b8ff" d="M167.25-1903.39v25.11"/>
+<path fill="none" stroke="#63b8ff" d="m163.75-1903.17 3.5-10 3.5 10z"/>
 </a></g><g id="Node000008" class="node"><title>Node8</title><a xlink:href="../../d7/de2/class_lee_elemental_newmark.html" id="a_Node000008" target="_top">
 <path fill="#fff" d="M148.38-56.5H12.12V0h136.26z"/>
 <text xml:space="preserve" x="16.12" y="-42.05" font-family="Consolas" font-size="11">LeeElementalNewmark</text>

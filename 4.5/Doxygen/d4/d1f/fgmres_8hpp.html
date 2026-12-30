@@ -105,28 +105,13 @@ $(function(){initNavTree('d4/d1f/fgmres_8hpp.html','../../',''); });
 
 <p>Defensive C++ wrapper around the oneMKL reverse-communication FGMRES routines (dfgmres_init, dfgmres_check, dfgmres, dfgmres_get).  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;array&gt;</code><br />
-<code>#include &lt;mkl_rci.h&gt;</code><br />
-<code>#include &lt;<a class="el" href="../../d8/d8f/suan_pan_8h_source.html">suanPan.h</a>&gt;</code><br />
-</div><div class="textblock"><div class="dynheader">
-Include dependency graph for fgmres.hpp:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/da4/fgmres_8hpp__incl.svg" width="100%" height="445"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-</div><div class="textblock"><div class="dynheader">
+<div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d32/fgmres_8hpp__dep__incl.svg" width="284" height="135"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="../../d4/d1f/fgmres_8hpp_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
-Functions</h2></td></tr>
-<tr class="memitem:ga3c3e9d169c2c29e5f729590caf994c71" id="r_ga3c3e9d169c2c29e5f729590caf994c71"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; <br />
-requires requires(const T&amp; a, const mat&amp; b) { { a * b } -&gt; std::same_as&lt;mat&gt;; a.n_rows; }</td></tr>
-<tr class="memitem:ga3c3e9d169c2c29e5f729590caf994c71 template"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d46/group___utility.html#ga3c3e9d169c2c29e5f729590caf994c71">fgmres_solve</a> (const T &amp;kernel, const vec &amp;diagonal, <a class="el" href="../../df/de6/classdouble.html">double</a> *left, <a class="el" href="../../df/de6/classdouble.html">double</a> *right, const <a class="el" href="../../df/de6/classdouble.html">double</a> tolerance, MKL_INT *itercount=nullptr)</td></tr>
-</table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Defensive C++ wrapper around the oneMKL reverse-communication FGMRES routines (dfgmres_init, dfgmres_check, dfgmres, dfgmres_get). </p>
 <p>oneMKL keeps the solver state in user-owned ipar/dpar/tmp arrays and asks the caller, via RCI_request, to perform the matrix-vector product (request 1) and to apply the inverse preconditioner (request 3). This wrapper owns those arrays, validates the setup, services both callbacks, retrieves the solution and maps every oneMKL status to a documented return code. The reverse communication loop is bounded so a bad request stream cannot spin forever.</p>

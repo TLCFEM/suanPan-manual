@@ -145,7 +145,7 @@ $(function(){initNavTree('db/d44/_sparse_mat_f_g_m_r_e_s_8hpp_source.html','../.
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    Col&lt;int&gt; info(B.n_cols);</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">for</span>(uword I{0}; I &lt; B.n_cols; ++I) info[I] = <a class="code hl_function" href="../../da/d46/group___utility.html#ga3c3e9d169c2c29e5f729590caf994c71">fgmres_solve</a>(csr_mat, precond, X.colptr(I), (<span class="keywordtype">double</span>*)B.colptr(I), this-&gt;setting.tolerance);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">for</span>(uword I{0}; I &lt; B.n_cols; ++I) info[I] = fgmres_solve(csr_mat, precond, X.colptr(I), (<span class="keywordtype">double</span>*)B.colptr(I), this-&gt;setting.tolerance);</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">return</span> info.min();</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>}</div>
@@ -160,7 +160,6 @@ $(function(){initNavTree('db/d44/_sparse_mat_f_g_m_r_e_s_8hpp_source.html','../.
 <div class="ttc" id="acsr__form_8hpp_html"><div class="ttname"><a href="../../d3/d7d/csr__form_8hpp.html">csr_form.hpp</a></div></div>
 <div class="ttc" id="afgmres_8hpp_html"><div class="ttname"><a href="../../d4/d1f/fgmres_8hpp.html">fgmres.hpp</a></div><div class="ttdoc">Defensive C++ wrapper around the oneMKL reverse-communication FGMRES routines (dfgmres_init,...</div></div>
 <div class="ttc" id="agroup___meta_mat_html_ga22e3dbd45140cefa6dc5543c9b05434e"><div class="ttname"><a href="../../de/d8b/group___meta_mat.html#ga22e3dbd45140cefa6dc5543c9b05434e">SparseMatFGMRES::direct_solve</a></div><div class="ttdeci">int direct_solve(Mat&lt; T &gt; &amp;, const Mat&lt; T &gt; &amp;) override</div><div class="ttdef"><b>Definition</b> SparseMatFGMRES.hpp:50</div></div>
-<div class="ttc" id="agroup___utility_html_ga3c3e9d169c2c29e5f729590caf994c71"><div class="ttname"><a href="../../da/d46/group___utility.html#ga3c3e9d169c2c29e5f729590caf994c71">fgmres_solve</a></div><div class="ttdeci">int fgmres_solve(const T &amp;kernel, const vec &amp;diagonal, double *left, double *right, const double tolerance, MKL_INT *itercount=nullptr)</div><div class="ttdef"><b>Definition</b> fgmres.hpp:62</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

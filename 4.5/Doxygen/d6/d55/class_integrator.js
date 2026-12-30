@@ -30,6 +30,7 @@ var class_integrator =
     [ "get_residual", "d6/d55/class_integrator.html#a040928aba64806b65fb8b0d7ce349492", null ],
     [ "get_trial_displacement", "d6/d55/class_integrator.html#a6f96570d5795a30e9c28dab0724bd1f5", null ],
     [ "has_corrector", "d6/d55/class_integrator.html#a26d4aafa57aedaebde86ffdef0a5e287", null ],
+    [ "initial_condition_sensitive", "d6/d55/class_integrator.html#a021e6adc3966e15591077ac4d6c52591", null ],
     [ "initialize", "d6/d55/class_integrator.html#a877129a65c0a537e642757973da64920", null ],
     [ "load_scaling_factor", "d6/d55/class_integrator.html#a04a2acee3c7c1473377356bb97a133fe", null ],
     [ "matrix_is_assembled", "d6/d55/class_integrator.html#ad9791c032038deef83367eb74f339214", null ],
