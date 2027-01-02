@@ -6,7 +6,7 @@ DKT Triangle Shell
 * Number of DoFs: 6 (Translation, Translation, Translation, Rotation, Rotation, Rotation)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 6-Point Triangle Integration
 
 ![encoding](../PIC/T3.svg)
 
@@ -30,7 +30,7 @@ At a fibre of coordinate $$z$$ the strain is $$\mathbf\varepsilon(z)=\mathbf B_m
 
 Gauss integration through the thickness uses the selected number of layers, with $$z=\xi t/2$$ by default for three points.
 
-The consistent mass matrix combines a membrane block with the Allman drilling correction and a plate block with translational and rotary inertia, and the body force is rotated from local to global coordinates together with the stiffness.
+The consistent mass matrix and body force use a six-point degree-4 triangle rule in the plane; the mass matrix combines a membrane block with the Allman drilling correction and a plate block with translational and rotary inertia, and the body force is rotated from local to global coordinates together with the stiffness.
 
 The local triad is built from the element geometry and the resistance and stiffness are rotated back to global coordinates by `ShellBase`.
 
@@ -55,11 +55,12 @@ element DKTS3 (1) (2...4) (5) (6) [7] [8]
 * The optional integration-point count is a Gauss rule through the thickness and is capped at twenty in the constructor.
 
 !!! warning "implementation limitation"
-    Only the through-thickness count is adjustable.
+    Only the through-thickness stiffness count is adjustable.
+    The mass matrix and body force use a fixed six-point triangle rule in the plane.
     The element is restricted to flat geometry with the local frame taken from the first three nodes.
 
 !!! note "developer note"
-    The membrane and plate integrations are fixed at the three mid-edge points.
+    The stiffness membrane and plate integrations are fixed at the three mid-edge points, while mass and body force use the fixed six-point triangle rule.
 
 * The thickness is required and sets both the fibre coordinates and the layer weights.
 * Use a plane-stress two-dimensional material such as [`Elastic2D`](../../Material/Material2D/Elastic2D.md) so that the bending stiffness has the correct thin-plate coefficient.

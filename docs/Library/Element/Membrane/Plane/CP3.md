@@ -7,7 +7,7 @@ Constant Strain Triangle
 * DoF Label: U1, U2
 * Integration Scheme: Single Point Centre
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With Exact Simplex Coefficients
 
 ![encoding](../../PIC/T3.svg)
 

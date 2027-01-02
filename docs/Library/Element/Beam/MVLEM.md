@@ -5,6 +5,8 @@ Multiple Vertical Line Element Model
 * Number of Nodes: 2
 * Number of DoFs: 3 (Translation, Translation, Rotation)
 * DoF Label: U1, U2, UR3
+* Supports Mass
+* Does Not Support Body Force
 
 The `MVLEM` element is often used in modelling walls.
 It is in fact a simplified beam element with shear response.
@@ -51,6 +53,33 @@ The axial forces of the vertical springs and the shear force are computed from t
 !!! warning "implementation limitation"
     The element is constructed with `nlgeom = false`, so no corotational update or geometric stiffness is available for walls undergoing large rotations.
     Flexure and shear enter the stiffness as a direct sum of $$\mathbf K^V$$ and $$\mathbf K^H$$, with no interaction surface coupling them.
+
+### Mass matrix
+
+The consistent mass matrix is assembled from the fibre densities when their total is positive.
+For fibre $$i$$ with concrete area $$A_{c,i}$$, steel area $$A_{s,i}$$, densities $$\rho_{c,i}$$ and $$\rho_{s,i}$$, width $$B_i$$ and eccentricity $$x_i$$, the mass density per unit length, first moment and second moment are
+
+$$
+\mu=\sum_i(A_{c,i}\rho_{c,i}+A_{s,i}\rho_{s,i}),\qquad
+s=\sum_i\mu_i x_i,\qquad
+j=\sum_i\mu_i\left(x_i^2+\frac{B_i^2}{12}\right).
+$$
+
+Using $$m_0=\mu h/3$$, $$s_0=s h/3$$ and $$i_0=jh/3$$ together with their half values $$m_1=m_0/2$$, $$s_1=s_0/2$$ and $$i_1=i_0/2$$, the local mass matrix in the order $$[u_1,v_1,\theta_1,u_2,v_2,\theta_2]$$ is
+
+$$
+\mathbf M_l=\begin{bmatrix}
+m_0&0&0&m_1&0&0\\
+0&m_0&s_0&0&m_1&s_1\\
+0&s_0&i_0&0&s_1&i_1\\
+m_1&0&0&m_0&0&0\\
+0&m_1&s_1&0&m_0&s_0\\
+0&s_1&i_1&0&s_0&i_0
+\end{bmatrix}.
+$$
+
+The global mass matrix is $$\mathbf M=\mathbf T^{\mathrm T}\mathbf M_l\mathbf T$$, where $$\mathbf T$$ is the transformation that maps global nodal displacements to local displacements.
+It is installed once as a constant mass matrix, and the element assembles no body-force vector.
 
 ## Syntax
 

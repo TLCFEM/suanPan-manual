@@ -6,7 +6,8 @@ Allman's Triangle With Drilling DoFs
 * Number of DoFs: 3 (Translation, Translation, Rotation)
 * DoF Label: U1, U2, UR3
 * Integration Scheme: 3-Point Mid-edge
-* Constant Consistent Mass Matrix With Same Order Integration
+* Does Not Support Body Force
+* Constant Consistent Mass Matrix With 6-Point Triangle Integration
 
 ![encoding](../../PIC/T3.svg)
 

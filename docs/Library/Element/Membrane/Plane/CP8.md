@@ -5,9 +5,9 @@ Second Order Quadrilateral
 * Number of Nodes: 8
 * Number of DoFs: 2 (Translation, Translation)
 * DoF Label: U1, U2
-* Integration Scheme: 2nd Order Irons (Full) or 2nd Order Gauss (Reduced)
+* Integration Scheme: 3rd Order Gauss (Full) or Five-Point Irons (Reduced)
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ![encoding](../../PIC/Q8.svg)
 
@@ -23,8 +23,8 @@ $$
 The nodes are ordered counter-clockwise from $$(\xi,\eta)=(-1,-1)$$, with midside nodes on the bottom, right, top and left edges.
 The quadratic interpolation allows curved edges and a strain field that varies linearly within each element.
 The strain is assembled as $$\mathbf\varepsilon=\mathbf B\mathbf a$$ with the same Voigt pattern as [`CP4`](CP4.md), and the stiffness is $$\mathbf K^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q$$.
-In the source the full scheme is the five-point Irons rule, which is exact to polynomial degree three.
-Reduced integration uses $$2\times2$$ Gauss points.
+The full scheme uses a $$3\times3$$ Gauss rule, and reduced integration uses the five-point Irons rule.
+The consistent mass matrix and body force always use the full $$3\times3$$ Gauss rule, including when reduced stiffness integration is selected.
 
 ## Syntax
 
@@ -41,7 +41,8 @@ element CP8 (1) (2...9) (10) [11] [12] [13]
 ## Remarks
 
 * The `CP8` element resembles CPS8, CPE8, CPS8R and CPE8R elements in ABAQUS.
-* The full integration scheme uses the five-point Irons rule, exact to degree three, while the reduced integration uses a $$2\times2$$ Gauss scheme.
+* The full stiffness scheme uses the $$3\times3$$ Gauss rule, while the reduced stiffness scheme uses the five-point Irons rule.
+* The consistent mass matrix and body force always use the $$3\times3$$ Gauss rule.
 * The reduced-integration variant does not add an hourglass stiffness, so check for zero-energy modes in coarse meshes.
 
 !!! warning "implementation limitation"

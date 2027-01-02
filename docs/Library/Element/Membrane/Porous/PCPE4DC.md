@@ -6,7 +6,7 @@ Bilinear Quadrilateral With Pore Pressure (Drained)
 * Number of DoFs: 4 (Solid Translation, Solid Translation, Fluid Translation, Fluid Translation)
 * DoF Label: U1, U2, FU1, FU2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 
 ![encoding](../../PIC/Q4.svg)
 
@@ -74,7 +74,8 @@ $$
 
 so that only relative motion of the two phases dissipates energy.
 
-The consistent mass matrix uses $$(1-n)\rho_s$$ on the solid DoFs and $$n\rho_f$$ on the fluid DoFs, and the body force is split in the same proportions.
+The consistent mass matrix and body force are integrated with the same $$2\times2$$ Gauss rule as the stiffness.
+The mass matrix uses $$(1-n)\rho_s$$ on the solid DoFs and $$n\rho_f$$ on the fluid DoFs, while the body force is split between the two phase DoF sets in those same density proportions.
 
 Both damping and mass are installed once during initialization through `ConstantDamping` and `ConstantMass`.
 
@@ -127,7 +128,7 @@ Interactions with other elements (with different arrangements of DoFs) can only 
 * Because seepage is a velocity-proportional damping term, pore pressure dissipation requires a transient or dynamic analysis step, while a purely static step has no time scale for consolidation.
 * Fluid DoFs are labelled `FU1` and `FU2` and can be restrained with commands such as `fix 3 fu1 1 2 3 4`.
 * The recorded pore pressure `PP` is sampled at the four Gauss points, and other recorded quantities are forwarded to the solid material.
-* Use [PCPE8DC](PCPE8DC.md) for a quadratic approximation with five-point Irons integration when higher accuracy per element is needed.
+* Use [PCPE8DC](PCPE8DC.md) for a quadratic approximation with 3×3 Gauss integration when higher accuracy per element is needed.
 
 ## Example
 

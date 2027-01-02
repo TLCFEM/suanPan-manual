@@ -4,6 +4,7 @@ Spring Using Displacement
 
 * Number of DoFs: 2
 * DoF Label: U1, U2
+* Does Not Support Body Force
 
 ## Background
 
@@ -62,3 +63,4 @@ If finite deformation, such as rigid body dynamics, is involved, analysts shall 
 2. The element axis is taken from the initial coordinates and is not updated during the analysis.
 3. The two nodes must not coincide, otherwise the direction cosine cannot be normalised.
 4. See [`Spring02`](Spring02.md) for the strain-based variant and [`Joint`](Joint.md) for a coincident-node connection with several DoFs.
+5. The element assembles neither mass nor body force.

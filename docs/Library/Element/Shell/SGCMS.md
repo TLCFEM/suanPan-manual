@@ -8,9 +8,9 @@ A planar shell element uses SGCMQ for membrane action and the DKT4 element for p
 * Number of DoFs: 6 (Translation, Translation, Translation, Rotation, Rotation, Rotation)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
-* Integration Membrane: Five-Point Irons Scheme
-* Integration Plate: 3rd Gauss Scheme
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
+* Integration Membrane: 3rd Order Gauss Scheme
+* Integration Plate: 3rd Order Gauss Scheme In-Plane and Through Thickness
 
 ![encoding](../PIC/Q4.svg)
 
@@ -18,15 +18,15 @@ A planar shell element uses SGCMQ for membrane action and the DKT4 element for p
 
 SGCMS is a four-node flat shell assembled by [ShellBase](ShellBase.md) from the simplified generalized conforming membrane [SGCMQ](../Membrane/Drilling/GCMQ.md) and the discrete Kirchhoff plate [DKT4](../Plate/DKT4.md).
 
-The membrane part uses a twelve-parameter local stress expansion and a five-point Irons rule, as described on the [GCMQ](../Membrane/Drilling/GCMQ.md) page, and supplies the drilling rotation $$UR_3$$.
+The membrane part uses a twelve-parameter local stress expansion and a fixed 3-by-3 Gauss rule, as described on the [GCMQ](../Membrane/Drilling/GCMQ.md) page, and supplies the drilling rotation $$UR_3$$.
 
-The plate part imposes the Kirchhoff condition at the four edge midpoints and uses 2-by-2 Gauss points in the plane with three Gauss layers through the thickness.
+The plate part imposes the Kirchhoff condition at the four edge midpoints and uses 3-by-3 Gauss points in the plane with three Gauss layers through the thickness.
 
 At a fibre of coordinate $$z$$ the strain is $$\mathbf\varepsilon=\mathbf B_m\mathbf d_m+z\,\mathbf B_p\mathbf d_p$$, which produces the coupled membrane--bending stiffness blocks described on [ShellBase](ShellBase.md).
 
 Unlike [S4](S4.md), no transverse shear strain is retained, so the plate is a thin-plate model that is free of shear locking.
 
-The consistent mass matrix combines a membrane block with the SGCMQ drilling interpolation and a plate block with translational and rotary inertia, and the body force is transformed from the local to the global frame.
+The consistent mass matrix and body force use the same 3-by-3 Gauss rule; the mass matrix combines a membrane block with the SGCMQ drilling interpolation and a plate block with translational and rotary inertia, and the body force is transformed from the local to the global frame.
 
 !!! info "deviation from theory"
     The plate part enforces the Kirchhoff condition only at the four midpoints and has no transverse shear energy.
@@ -55,7 +55,7 @@ element SGCMS (1) (2...5) (6) [7] [8]
     A plane-strain material changes the synthesized bending stiffness, and the uniform drilling mode has no explicit stabilization.
 
 !!! note "developer note"
-    The five-point Irons membrane rule and the three-layer plate rule are hard-coded.
+    The 3-by-3 Gauss in-plane rule and the three-layer plate rule are hard-coded.
 
 * The membrane and plate integrations are fixed by the formulation and are not command-line arguments.
 * The drilling rotation comes from the SGCMQ interpolation and can still lack stiffness in a uniform drilling mode, as noted on [Allman](../Membrane/Drilling/Allman.md).

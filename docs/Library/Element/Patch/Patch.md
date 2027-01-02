@@ -27,7 +27,8 @@ The isoparametric geometry and displacement fields are $$\mathbf x=\sum_a R_a\ma
 The strain is $$\mathbf\varepsilon=\mathbf B\mathbf u_e$$ with $$\mathbf B$$ assembled from the physical derivatives $$\partial R_a/\partial x_i$$, which follow from the Jacobian $$\mathbf J=\partial\mathbf x/\partial\mathbf\xi$$.
 
 Each nonzero knot span between two distinct knots is treated as one integration cell.
-A $$2\times2$$ Gauss rule is used for surface patches and a $$2\times2\times2$$ rule for volume patches, with the sampling points mapped from $$[-1,1]$$ onto each span.
+For each knot vector the polynomial degree is the number of repeated end knots minus one, and the number of Gauss points per axis is the maximum of two and one plus the highest degree among the knot vectors.
+The same tensor-product Gauss rule is applied to every knot span and is shared by the stiffness, mass and body force, with the sampling points mapped from $$[-1,1]$$ onto each span.
 Because a basis function has support over several spans, one patch element couples a larger stencil of control nodes than a Lagrange finite element.
 Refinement by knot insertion or degree elevation can change the approximation without changing the geometry, which is the central idea of the isogeometric concept.
 

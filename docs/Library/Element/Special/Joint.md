@@ -6,6 +6,7 @@ The `Joint` is a joint element that uses **displacement** as inputs.
 
 * Number of Nodes: 2
 * Number of DoFs: varies
+* Does Not Support Body Force
 
 ## Background
 
@@ -67,3 +68,5 @@ element Joint 5 1 2 3 3 3 3
 The material models must use a displacement--force law, because the input is a relative displacement rather than a strain.
 For a single connected direction with a defined axis, prefer [`Spring01`](Spring01.md), which projects onto the element direction instead of using global components.
 To impose a constraint instead of a force--deformation relation, use [`Tie`](Tie.md).
+
+The element assembles neither mass nor body force.

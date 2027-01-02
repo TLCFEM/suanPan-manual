@@ -7,7 +7,7 @@ Quadratic Triangle
 * DoF Label: U1, U2
 * Integration Scheme: 3-Point Mid-edge
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 6-Point Triangle Integration
 
 ![encoding](../../PIC/T6.svg)
 
@@ -20,7 +20,7 @@ The implementation inverts the $$6\times6$$ matrix built from the six nodal coor
 Three integration points are placed at the three midside nodes with weights $$A\,t/3$$ each, which integrates the quadratic strain energy exactly.
 The stiffness is $$\mathbf K^e=\sum_{q=1}^{3}\tfrac{1}{3}A\,t\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q$$.
 
-The consistent mass matrix is integrated with a six-point degree-4 triangle rule, so the quartic products of the quadratic shape functions are integrated exactly, whereas the stiffness uses the three mid-edge points.
+The consistent mass matrix and body force are integrated with a six-point degree-4 triangle rule, so the quartic products of the quadratic shape functions are integrated exactly, whereas the stiffness uses the three mid-edge points.
 
 Compared with the constant-strain triangle [`CP3`](CP3.md), the linear strain field captures bending with far fewer elements, at the cost of three material evaluations per element.
 

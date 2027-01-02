@@ -6,7 +6,7 @@ Quadratic Quadrilateral With Pore Pressure (Drained)
 * Number of DoFs: 4 (Solid Translation, Solid Translation, Fluid Translation, Fluid Translation)
 * DoF Label: U1, U2, FU1, FU2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ![encoding](../../PIC/Q8.svg)
 
@@ -20,7 +20,7 @@ It uses the same $$u$$--$$U$$ formulation, the same pressure coefficient $$q=K_s
     As in the bilinear variant, pore pressure is not a nodal unknown and drainage is represented by a velocity-proportional Darcy damping matrix.
     A static analysis therefore cannot dissipate pore pressure.
 
-The differences are the quadratic eight-node interpolation and the five-point Irons integration rule instead of the four-point Gauss rule.
+The differences are the quadratic eight-node interpolation and the $$3\times3$$ Gauss integration rule instead of the four-point Gauss rule.
 
 The characteristic length is taken from the area of the quadrilateral formed by the first four corner nodes.
 
@@ -29,7 +29,7 @@ The characteristic length is taken from the area of the quadrilateral formed by 
     The permeability is a single scalar, so anisotropy and tensor permeability cannot be represented.
 
 !!! note "developer note"
-    The quadratic element uses a fixed five-point Irons integration rule.
+    The quadratic element uses a fixed $$3\times3$$ Gauss integration rule.
     The characteristic length is computed from the four corner nodes and ignores the four midside nodes.
 
 ## Syntax
@@ -66,7 +66,7 @@ Interactions with other elements (with different arrangements of DoFs) can only 
 
 * The eight nodes are ordered with four corners first and four midside nodes afterwards, as indicated by the element encoding figure.
 * The quadratic interpolation gives a better approximation of curved boundaries and stress gradients than [PCPE4DC](PCPE4DC.md).
-* The pressure coefficient, damping and mass are assembled with five Irons points, and `PP` is recorded at those points.
+* The stiffness, pressure coefficient, damping, mass and body force are assembled with the $$3\times3$$ Gauss rule, and `PP` is recorded at those points.
 * As for the bilinear variant, a transient or dynamic step is required for the permeability-driven damping to dissipate pore pressure.
 * The undrained quadratic counterpart is [PCPE8UC](PCPE8UC.md).
 

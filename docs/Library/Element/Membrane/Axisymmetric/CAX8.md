@@ -5,6 +5,8 @@ Axisymmetric Quadratic Quadrilateral
 * Number of Nodes: 8
 * Number of DoFs: 2
 * DoF Label: RADIAL, AXIAL
+* Does Not Support Body Force
+* Constant Consistent Mass Matrix With 5×5 Gauss Integration
 
 ## Background
 
@@ -13,7 +15,8 @@ The four corner nodes are ordered counter-clockwise from $$(\xi,\eta)=(-1,-1)$$,
 The isoparametric interpolation uses the serendipity shape functions also used by [`CP8`](../Plane/CP8.md), so curved meridian boundaries can be represented.
 The strain vector is $$\mathbf\varepsilon=[\varepsilon_{rr},\varepsilon_{zz},\varepsilon_{\theta\theta},\gamma_{rz}]^\mathrm T$$, with the hoop strain $$\varepsilon_{\theta\theta}=u_r/r$$ evaluated at each integration point.
 The radius is interpolated with the eight-term quadratic monomial vector $$[1,\xi,\eta,\xi^2,\xi\eta,\eta^2,\xi^2\eta,\xi\eta^2]$$, and the quadrature weight is $$2\pi r_qJ_qw_q$$.
-The default rule is $$3\times3$$ Gauss; the parser currently constructs the element with reduced integration disabled.
+The stiffness uses a $$3\times3$$ Gauss rule, and the parser currently constructs the element with reduced integration disabled.
+The consistent mass matrix uses a $$5\times5$$ Gauss rule when the material supplies a nonzero density, and the element assembles no body-force vector.
 
 !!! warning "implementation limitation"
     Reduced integration and nonlinear geometry cannot be selected from an `element CAX8` command.
@@ -38,7 +41,7 @@ element CAX8 (1) (2...9) (10)
 * The assigned material must declare an axisymmetric plane type or initialisation fails.
 * Boundary conditions use the `RADIAL` and `AXIAL` DoF labels.
 * Mid-edge nodes must be placed at the true geometric midpoint of a straight edge, or at the appropriate point on a curved edge, to avoid a distorted Jacobian.
-* The quadratic interpolation gives accurate hoop stresses with far fewer elements than [`CAX4`](CAX4.md) or [`CAX3`](CAX3.md), at the cost of a $$3\times3$$ quadrature loop.
+* The quadratic interpolation gives accurate hoop stresses with far fewer elements than [`CAX4`](CAX4.md) or [`CAX3`](CAX3.md), at the cost of a $$3\times3$$ stiffness quadrature loop and a $$5\times5$$ mass quadrature loop.
 * The nonlinear-geometry path is not reachable from the current element parser.
 
 ## References

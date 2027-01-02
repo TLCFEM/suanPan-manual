@@ -27,7 +27,7 @@ The damping ratio actually applied to an element is the product of that referenc
 
 !!! note "developer note"
     The modifier does not assemble a separate damping matrix.
-    It overwrites the element mass and stiffness containers, which the companion integrator then interprets as damping contributions.
+    It overwrites the element mass and stiffness containers when the corresponding current matrices are nonempty, and the companion integrator interprets those containers as damping contributions.
 
 ## Syntax
 
@@ -40,10 +40,11 @@ modifier ElementalLee (1) [2] [(3)...]
 
 ## Remarks
 
-1. If no element tag is provided, this modifier applies to all active elements.
-   In this case, it is equivalent to a global damping model such as [`LeeNewmark`](../../Integrator/Implicit/Newmark/LeeNewmark.md) or [`LeeNewmarkFull`](../../Integrator/Implicit/Newmark/LeeNewmarkFull.md).
-2. Unlike the above global damping models, damping ratio is applied to each element individually.
-   In case of an invalid number assigned, a default one $$0.02$$ is used.
+1. If no element tag is provided, this modifier applies to all local elements; explicitly listed elements are included only if they are active and local.
+2. Unlike the global damping models, the damping ratio is applied to each element individually.
+   If the ratio is omitted, the parser uses $$0.02$$; an unparsable value prevents the modifier from being created.
 3. The input value is converted to its absolute value, so a negative ratio has the same effect as a positive one.
 4. Only elements that require a viscous update and permit modification of their viscous data are affected; an element such as [`Damper01`](../Special/Damper01.md) sets `modify_viscous` to false and is skipped.
-5. Because the modified matrices are interpreted as damping by the special integrator, using this modifier with a standard Newmark integrator does not produce the intended damping.
+5. When the current mass is empty, the mass container is not written; when the current stiffness is empty, the stiffness container is not written.
+   The geometric stiffness is added to the stiffness container only inside the nonempty current stiffness branch, and only when `nlgeom` is active and the current geometric matrix is nonempty.
+6. Because the modified matrices are interpreted as damping by the special integrator, using this modifier with a standard Newmark integrator does not produce the intended damping.

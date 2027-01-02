@@ -5,6 +5,8 @@
 * Number of Nodes: 2
 * Number of DoFs: 3 (Translation, Translation, Translation)
 * DoF Label: U1, U2, U3
+* Supports Mass
+* Does Not Support Body Force
 
 ## Background
 
@@ -42,3 +44,4 @@ element T3D2S (1) (2) (3) (4) [5] [6]
 3. The `S` suffix denotes the section-based formulation, not a simplified or small-displacement variant.
 4. Use [T3D2](T3D2.md) when a constant-volume area update is required.
 5. The section must be one-dimensional, and its initial stiffness must represent the axial rigidity $$EA$$.
+6. When the section reports positive linear density, the element forms its mass matrix from that linear density and the transformation, and it assembles no body-force vector.

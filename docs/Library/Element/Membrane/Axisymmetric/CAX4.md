@@ -6,7 +6,7 @@ Axisymmetric Linear Quadrilateral
 * Number of DoFs: 2
 * DoF Label: RADIAL, AXIAL
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ## Background
 

@@ -4,7 +4,7 @@
 * Number of DoFs: 4 (Translation, Translation, Translation, Damage)
 * DoF Label: U1, U2, U3, DAMAGE
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With Exact Simplex Coefficients
 
 ## Theory
 

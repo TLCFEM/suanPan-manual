@@ -5,6 +5,8 @@
 * Number of Nodes: 2
 * Number of DoFs: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, Warping)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3, WARP
+* Does Not Support Mass
+* Does Not Support Body Force
 
 ## Background
 
@@ -39,13 +41,14 @@ element B31OS (1) (2) (3) (4) (5) [6] [7]
 ## Remarks
 
 1. The Lobatto integration is used by default.
-   The number of integration points ranges from 3 to 20.
+   The number of integration points ranges from 4 to 20.
 2. Please check [`orientation`](Orientation.md) for its definition.
 3. To use the corotational formulation for nonlinearity, please attach a corotational transformation [`B3DOSC`](Orientation.md).
 4. The reference also introduced a circumvention of membrane locking.
    It _**is**_ implemented in this element.
    The Hermite shape function is used for the interpolation of $$\phi$$.
 5. A 3D OS section is required for this element.
+6. When the section reports positive linear density, the element calls the transformation mass routine, but both `B3DOSL` and `B3DOSC` return an all-zero $$14\times14$$ matrix, so no nonzero inertia is assembled.
 
 Alemdar's thesis contains a few typos.
 The following expressions are confirmed to be correct and used in the implementation.

@@ -10,6 +10,7 @@ The element defines no stiffness of its own; it contributes a constant diagonal 
 * DoF Label: U1, U2, optionally UR3
 * Element Type: DEM
 * Constant Mass Matrix, No Stiffness
+* Does Not Support Body Force
 
 ## Background
 
@@ -23,8 +24,8 @@ $$
 \delta=R_i+R_j-d .
 $$
 
-A contact exists only for $$\delta>0$$.
-The implementation uses a Hertzian normal law, with pair properties
+A contact exists only for $$\delta>0$.
+The implementation uses a Hertzian normal law with pair properties
 
 $$
 E^*=\left[\dfrac{1-\nu_i^2}{E_i}+\dfrac{1-\nu_j^2}{E_j}\right]^{-1},
@@ -34,8 +35,23 @@ R^*=\left[\dfrac1{R_i}+\dfrac1{R_j}\right]^{-1},
 \eta^*=\dfrac{\eta_i+\eta_j}{2}.
 $$
 
-The elastic normal force magnitude is $$\frac43 E^*\sqrt{R^*\,\delta}\,\delta$$, and a viscous contribution proportional to the relative normal velocity is superposed, so the contact force is repulsive along the line of centres and the damping opposes the relative approach.
-The contact force is distributed to the two nodes with equal magnitude and opposite sign, and its linearisation contributes to the global stiffness and damping matrices.
+The unit chord is $$\hat{\mathbf r}_{ij}=(\mathbf x_i-\mathbf x_j)/d$$, directed from $$j$$ to $$i$$, and the relative normal velocity is $$v_n=(\mathbf v_i-\mathbf v_j)\cdot\hat{\mathbf r}_{ij}$$.
+With
+
+$$
+k_n=\dfrac43 E^*\sqrt{R^*\,\delta},\qquad
+c_n=k_n\,\eta^*,\qquad
+F_n=c_n\,v_n-k_n\,\delta ,
+$$
+
+the interaction contributes the resistance $$F_n\hat{\mathbf r}_{ij}$$ to particle $$i$$ and $$-F_n\hat{\mathbf r}_{ij}$$ to particle $$j$.
+The interaction is unilateral: it returns immediately when $$\delta\le0$$ and also skips the pair when $$F_n>0$$.
+When assembled with `full=true` in an implicit integrator, the consistent tangent of $$F_n\hat{\mathbf r}_{ij}$$ is added to the global stiffness and $$c_n\hat{\mathbf r}_{ij}\hat{\mathbf r}_{ij}^{\mathrm T}$$ is added to the global damping with the same opposing nodal pattern.
+Explicit integration skips tangent and damping assembly.
+
+!!! warning "source sign convention"
+    The source evaluates $$F_n=c_n v_n-k_n\delta$$ and skips the pair when $$F_n>0$$.
+    At zero relative velocity a compressed pair therefore gives $$F_n<0$$, so the assembled force points opposite to the conventional repulsive Hertz direction.
 
 General DEM formulations often add a tangential spring and Coulomb friction, but the current `Hertzian` interaction is frictionless and acts only along the line of centres.
 Neighbour search is performed with a cell list whose cell size is twice the largest particle radius.

@@ -2,10 +2,16 @@
 
 The `MassPoint` element is used to represent a mass point with translational mass and optional rotational inertia.
 
+* Number of Nodes: 1
+* Number of DoFs: 2 or 3 (2D), 3 or 6 (3D)
+* Supports Mass
+* Does Not Support Body Force
+
 ## Background
 
 `MassPoint2D` and `MassPoint3D` are convenience wrappers around the general [`Mass`](Mass.md) element that predefine the DoF set of a point mass.
 They contribute a constant diagonal mass matrix and no stiffness, so they only enter the inertia term $$\mathbf M\ddot{\mathbf u}$$ of a dynamic analysis.
+The element assembles no body-force vector.
 
 The translational magnitude $$m$$ is placed on all translation DoFs and the optional rotational magnitude $$I$$ is placed on all rotation DoFs, giving
 

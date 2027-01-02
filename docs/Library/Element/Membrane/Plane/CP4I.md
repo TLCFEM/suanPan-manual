@@ -6,7 +6,8 @@ Bilinear Incompatible Quadrilateral
 * Number of DoFs: 2 (Translation, Translation)
 * DoF Label: U1, U2
 * Integration Scheme: 2nd Order Gauss
-* Constant Consistent Mass Matrix With Same Order Integration
+* Does Not Support Body Force
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 
 ![encoding](../../PIC/Q4.svg)
 
@@ -37,7 +38,7 @@ $$
 $$
 
 The same condensation is repeated with the current tangent at every iteration, so the formulation works with nonlinear materials.
-A $$2\times2$$ Gauss rule is used, and the extra modes relieve the shear locking of the fully integrated bilinear quad.
+A $$2\times2$$ Gauss rule is used for both the stiffness and the consistent mass matrix, the extra modes relieve the shear locking of the fully integrated bilinear quad, and no body-force vector is assembled.
 The assumed-stress alternatives [`PS`](../Mixed/PS.md) and [`QE2`](../Mixed/QE2.md) achieve a similar improvement without incompatible displacements.
 
 ## Syntax

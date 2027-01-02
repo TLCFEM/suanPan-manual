@@ -2,6 +2,8 @@
 
 Viscous/Nonviscous Damper
 
+* Does Not Support Body Force
+
 This damper uses **displacement** and **velocity** as inputs, not strain and strain rate, which means element length is not used to compute strain or strain rate.
 
 ## Damper01
@@ -33,7 +35,9 @@ $$
 \dot\epsilon=\mathbf c\cdot\Delta\mathbf v
 $$
 
-to the associated one-dimensional material, which returns a force $$N$$ and a tangent damping coefficient $$c_t=\partial N/\partial\dot\epsilon$$.
+to the associated one-dimensional material.
+The material returns a trial stress, damping coefficient and, optionally, stiffness.
+The element assembles the trial resistance from the material stress, the viscous matrix from the material damping coefficient, and the stiffness matrix only when the material returns a nonempty stiffness.
 The element length does not enter these expressions, so $$\epsilon$$ is a displacement rather than a strain and the material must use a displacement--force or displacement--velocity law.
 
 !!! info "deviation from theory"
@@ -47,8 +51,8 @@ $$
 \mathbf C_e=\begin{bmatrix}\mathbf c\\-\mathbf c\end{bmatrix}c_t\begin{bmatrix}\mathbf c&-\mathbf c\end{bmatrix}^{\mathrm T}.
 $$
 
-If the material also returns a tangent stiffness, the same rank-one projection is applied to form $$\mathbf K_e$$.
-Since the damping matrix is built at element level, the element-level modifiers described on the [`Modifier`](../Modifier/Modifier.md) page can be used to inspect or replace it.
+In the expressions above, $$N$$ is the material trial stress projected through $$\mathbf c$$ and $$c_t$$ is its trial damping projected in the same way; if the material also returns a tangent stiffness, the same rank-one projection forms $$\mathbf K_e$$.
+The element keeps `modify_viscous` disabled.
 
 !!! warning "implementation limitation"
     Element damping modifiers such as `LinearViscosity` and `ElementalLee` skip this element, so its damping must come from the assigned material.
@@ -74,9 +78,12 @@ Both viscous and nonviscous materials can be used for this element, see [Viscosi
 1. The material sees the projected relative displacement and velocity, so its stiffness has units of force per length and its damping coefficient has units of force per velocity.
 2. The direction $$\mathbf c$$ is fixed at initialisation from the initial node coordinates, so a large rigid rotation of the damper is not followed.
 3. A material that defines only a viscous force, such as a power-law dashpot, is sufficient; a separate spring can be added with [`Spring01`](Spring01.md) or with the Maxwell model in [`Damper02`](Damper02.md).
-4. `Damper05` and `Damper06` feed only the relative velocity and contribute a pure viscous force, whereas `Damper01` and `Damper03` feed both displacement and velocity and may also return a stiffness.
+4. `Damper05` and `Damper06` call the material with zero displacement and only the projected relative velocity, and assemble only the viscous force `trial_viscous_force` and viscous matrix `trial_viscous`.
+   They do not assemble `trial_resistance` or update `trial_stiffness` in `update_status()`, even if the assigned material returns stress or stiffness; inherited initialisation can still set an initial stiffness when the material supplies one.
 
 ## Variants
 
-`Damper05` is the revised 2D damper: `element Damper05 (1) (2) (3) (4)` takes only the two nodes and one damper material tag, and feeds the material the relative velocity alone instead of both displacement and velocity, so the element length is not used.
+`Damper05` is the revised 2D damper: `element Damper05 (1) (2) (3) (4)` takes only the two nodes and one damper material tag, and calls the material with zero displacement and the projected relative velocity alone, so the element length is not used.
 `Damper06` is the 3D counterpart with the same four arguments and three translational DoFs per node.
+Both inherit `Damper01` and override only `update_status()`, so they assemble `trial_viscous_force` and `trial_viscous` and leave the material resistance and stiffness contributions unset in `update_status()`.
+The element assembles no mass matrix.

@@ -6,7 +6,7 @@ Mindlin Plate Element
 * Number of DoFs: 3 (Translation, Rotation, Rotation)
 * DoF Label: U3, UR1, UR2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 
 ![encoding](../PIC/Q4.svg)
 
@@ -26,25 +26,24 @@ The internal energy therefore contains a bending part of order $$t^3$$ and a she
 
 As the thickness tends to zero, the shear energy enforces $$\mathbf\gamma\approx 0$$ pointwise, and a displacement element that interpolates $$w$$ and $$\mathbf\theta$$ with the same order becomes over-constrained and locks, giving a response that is far too stiff.
 
-The implementation avoids this shear locking by evaluating the shear contribution with a single reduced-integration point at the element centre.
+The implementation avoids this shear locking by using the MITC4 covariant transverse shear interpolation from the edge midpoints, evaluated with $$2\times2$$ Gauss points and scaled by $$5/6$$.
 
 The shear stiffness is assembled as
 
 $$
-\mathbf K_s=\dfrac{10}{3}\,G\,t\,\det\mathbf J\;\mathbf B_\gamma^{\mathsf T}\mathbf B_\gamma,
+\mathbf K_s=\dfrac{5}{6}\,G\,t\,\mathbf K_{\mathrm{MITC4}},
 $$
 
-where $$G$$ is the shear modulus supplied by the material, $$\det\mathbf J$$ is the Jacobian determinant at the centre, and $$\mathbf B_\gamma$$ contains the centre values of the bilinear shape functions and their derivatives.
+where $$G$$ is the shear modulus supplied by the material and $$\mathbf K_{\mathrm{MITC4}}$$ is the MITC4 transverse shear stiffness obtained from edge-midpoint covariant shear interpolation integrated with $$2\times2$$ Gauss points.
 
-This one-point rule is equivalent to an assumed-shear-strain or mixed formulation of the type analysed by Malkus and Hughes.
+This assumed-shear interpolation is of the type analysed by Malkus and Hughes.
 
 !!! info "deviation from theory"
-    The shear energy is not integrated with the 2-by-2 rule used for bending, but is replaced by a single-point penalty with a fixed factor of $$10/3$$ multiplying $$Gt\det\mathbf J$$.
-    No separate shear correction factor is computed from the section shape, so that factor is absorbed into the penalty coefficient.
+    The transverse shear strain is interpolated from edge midpoints rather than evaluated directly from the bilinear rotations and deflection, and the shear stiffness carries a fixed factor of $$5/6$$.
+    No separate shear correction factor is computed from the section shape, so $$5/6$$ is fixed in the implementation.
 
 The bending part is integrated with 2-by-2 Gauss points in the plane and with the chosen number of Gauss layers through the thickness.
-
-The consistent mass matrix uses the same 2-by-2 in-plane rule and contains the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force acts only on the transverse displacement $$U_3$$.
+The consistent mass matrix uses the same 2-by-2 in-plane rule and contains the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force uses the same 2-by-2 in-plane rule and acts only on the transverse displacement $$U_3$$.
 
 ## Syntax
 
@@ -59,18 +58,18 @@ element Mindlin (1) (2...5) (6) (7) [8]
 
 ## Remarks
 
-* A zero shear modulus reported by the material causes initialization to fail, since the reduced-integration shear penalty cannot be formed.
+* A zero shear modulus reported by the material causes initialization to fail, since the MITC4 transverse shear stiffness cannot be formed.
 
 !!! warning "implementation limitation"
     The element is restricted to four-node quadrilaterals and requires a material that reports a nonzero shear modulus.
     The through-thickness integration is the only adjustable rule.
 
 !!! note "developer note"
-    The one-point shear penalty is hard-coded.
+    The MITC4 shear stiffness with its fixed $$5/6$$ factor is hard-coded.
 
 * The thickness is required and scales both the shear penalty and the through-thickness fibre coordinates.
 * The optional argument selects the through-thickness Gauss rule and defaults to five points, while the in-plane rule for bending is a fixed 2-by-2 Gauss rule.
-* Only the shear term uses reduced integration, so the bending part is still fully integrated and the element does not introduce an in-plane hourglass mechanism from that rule.
+* The shear term uses assumed covariant shear interpolation, while the bending part is integrated with the fixed 2-by-2 in-plane rule and the selected through-thickness rule.
 * Use a plane-stress two-dimensional material such as [`Elastic2D`](../../Material/Material2D/Elastic2D.md) so that the integrated bending stiffness has the correct $$Et^3/[12(1-\nu^2)]$$ coefficient.
 * This is a plate-only element with three DoFs per node; for a six-DoF flat shell use [S4](../Shell/S4.md), which combines it with the [GQ12](../Membrane/Drilling/GQ12.md) membrane.
 * For thin plates where transverse shear is negligible, [DKT4](DKT4.md) gives a locking-free Kirchhoff alternative.

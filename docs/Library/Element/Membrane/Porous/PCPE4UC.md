@@ -6,7 +6,7 @@ Bilinear Quadrilateral With Pore Pressure (Undrained)
 * Number of DoFs: 2 (Solid Translation, Solid Translation)
 * DoF Label: U1, U2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 
 ![encoding](../../PIC/Q4.svg)
 
@@ -36,7 +36,8 @@ $$
 
 which is exactly the `meta_k` matrix of the implementation, with $$\mathbf m=(1,1,0)^{\mathsf T}$$.
 
-The element has no permeability argument and no viscous Darcy matrix, and its mass uses the mixture density $$(1-n)\rho_s+n\rho_f$$.
+The element has no permeability argument and no viscous Darcy matrix, and its consistent mass matrix and body force are integrated with the same $$2\times2$$ Gauss rule as the stiffness.
+The mass matrix uses the mixture density $$(1-n)\rho_s+n\rho_f$$.
 
 The recorded pore pressure `PP` is $$-\alpha q$$ times the volumetric strain at each of the four Gauss points.
 
