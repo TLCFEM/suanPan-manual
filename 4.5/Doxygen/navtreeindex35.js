@@ -1,5 +1,7 @@
 var NAVTREEINDEX35 =
 {
+"de/d65/class_logic_converger.html#a612c4e4df2e958a0e0bafb9fa46951ce":[4,3,10,1],
+"de/d65/class_logic_converger.html#a7f035472899143d120ba990527304dd1":[4,3,10,4],
 "de/d66/_c_p5_8h.html":[8,0,6,2,7,7],
 "de/d66/_c_p5_8h_source.html":[8,0,6,2,7,7],
 "de/d66/class_node_recorder.html":[4,16,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX35 =
 "de/d90/class_amplitude.html":[4,13,0],
 "de/d90/class_amplitude.html#a073090c2dc25c2e3b88e8d2006cc11ad":[4,13,0,5],
 "de/d90/class_amplitude.html#a289315492b0ed2a174619d43ddcf5c82":[4,13,0,9],
-"de/d90/class_amplitude.html#a84c13ffcb23dbc17b2020406ea372d77":[4,13,0,8],
-"de/d90/class_amplitude.html#a85a65e28ad34ffb1bbd0242661feb40c":[4,13,0,7],
-"de/d90/class_amplitude.html#a8af101a244a1e108ea95e973862aebeb":[4,13,0,3]
+"de/d90/class_amplitude.html#a84c13ffcb23dbc17b2020406ea372d77":[4,13,0,8]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX18 =
 {
+"d7/d21/class_nonlocal_isotropic_elastic3_d.html#a2197e2aa478e6af1332761c887c435e0":[4,15,2,43,4],
+"d7/d21/class_nonlocal_isotropic_elastic3_d.html#a4953407f6897283819d58152b5fd809a":[4,15,2,43,3],
+"d7/d21/class_nonlocal_isotropic_elastic3_d.html#a611c880a953428cfc89774badf427f95":[4,15,2,43,2],
+"d7/d21/class_nonlocal_isotropic_elastic3_d.html#aa025508d044ab04dd7cd09727e8c749c":[4,15,2,43,0],
 "d7/d21/class_nonlocal_isotropic_elastic3_d.html#aa025508d044ab04dd7cd09727e8c749ca3af22b59f4641bc5501998297f9ac70d":[4,15,2,43,0,0],
 "d7/d21/class_nonlocal_isotropic_elastic3_d.html#aa025508d044ab04dd7cd09727e8c749ca46c2bbc1dffdb2f8087dcf9431066bbe":[4,15,2,43,0,1],
 "d7/d21/class_nonlocal_isotropic_elastic3_d.html#aa025508d044ab04dd7cd09727e8c749caab058c560f2d6458ef2940fb0f30ef6e":[4,15,2,43,0,2],
@@ -104,7 +108,7 @@ var NAVTREEINDEX18 =
 "d7/d5e/struct_data_nonlinear_cam_clay.html#ade34c87317c2dd5484a7bd728f34a1be":[4,15,2,5,4],
 "d7/d5e/struct_data_nonlinear_cam_clay.html#afc3731a7516cf63ae7bc03b97dad5f0b":[4,15,2,5,2],
 "d7/d5f/misc_8cpp.html":[8,0,16,30],
-"d7/d62/_test_duncan_selig_8cpp.html":[8,0,17,11],
+"d7/d62/_test_duncan_selig_8cpp.html":[8,0,17,12],
 "d7/d69/struct_data_b_w_b_n.html":[4,15,0,43],
 "d7/d69/struct_data_b_w_b_n.html#a28fdb6e8a00f233bc676ed8a3eca3868":[4,15,0,43,0],
 "d7/d6a/class_rigid_wall_multiplier2_d.html":[4,0,30],
@@ -245,9 +249,5 @@ var NAVTREEINDEX18 =
 "d7/da6/class_stress_wrapper.html#a4f72f96f826d63d411f9545aa807e248":[4,15,2,103,11],
 "d7/da6/class_stress_wrapper.html#a51fa1d6e8340bc1a802c2c6df69a6251":[4,15,2,103,5],
 "d7/da6/class_stress_wrapper.html#a66182b7243a1e21eff7f0917bbdeb835":[4,15,2,103,6],
-"d7/da6/class_stress_wrapper.html#a709aecccdad95c44801d3f53cec827a6":[4,15,2,103,10],
-"d7/da6/class_stress_wrapper.html#a79fea8f0a398f7940db2cee336e12357":[4,15,2,103,1],
-"d7/da6/class_stress_wrapper.html#a82f4882d8dd8d45c1656735371057a03":[4,15,2,103,8],
-"d7/da6/class_stress_wrapper.html#aa44bdd568079bec2a12abae53c680557":[4,15,2,103,7],
-"d7/da6/class_stress_wrapper.html#abcb591723ba7a969dbc0966a747c3149":[4,15,2,103,4]
+"d7/da6/class_stress_wrapper.html#a709aecccdad95c44801d3f53cec827a6":[4,15,2,103,10]
 };
