@@ -107,10 +107,15 @@ $(function(){initNavTree('d9/d88/_test_element_mass_8cpp.html','../../',''); });
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="../../d1/d62/_catch_header_8h_source.html">CatchHeader.h</a>&quot;</code><br />
 <code>#include &lt;<a class="el" href="../../d4/d8e/_domain_8h_source.html">Domain/Domain.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="../../d1/d02/_node_8h_source.html">Domain/Node.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../dc/da3/_m_v_l_e_m_8h_source.html">Element/Beam/MVLEM.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../de/d67/_c3_d20_8h_source.html">Element/Cube/C3D20.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d4/de0/_c3_d8_8h_source.html">Element/Cube/C3D8.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d0/df7/_nonlocal_c3_d8_8h_source.html">Element/Cube/Nonlocal/NonlocalC3D8.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../df/ddd/_d_c3_d4_8h_source.html">Element/Cube/PFM/DC3D4.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../dc/d84/_d_c3_d8_8h_source.html">Element/Cube/PFM/DC3D8.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../dd/d6f/_c_a_x3_8h_source.html">Element/Membrane/Axisymmetric/CAX3.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../dd/d04/_c_a_x4_8h_source.html">Element/Membrane/Axisymmetric/CAX4.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d8/d70/_c_a_x8_8h_source.html">Element/Membrane/Axisymmetric/CAX8.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../db/dce/_c_s_m_q_8h_source.html">Element/Membrane/CSM/CSMQ.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d7/de7/_c_s_m_q4_8h_source.html">Element/Membrane/CSM/CSMQ4.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d2/d62/_c_s_m_q8_8h_source.html">Element/Membrane/CSM/CSMQ8.h</a>&gt;</code><br />
@@ -118,23 +123,26 @@ $(function(){initNavTree('d9/d88/_test_element_mass_8cpp.html','../../',''); });
 <code>#include &lt;<a class="el" href="../../dc/dc1/_c_s_m_t6_8h_source.html">Element/Membrane/CSM/CSMT6.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../de/df5/_g_c_m_q_8h_source.html">Element/Membrane/Drilling/GCMQ.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../da/d2b/_g_q12_8h_source.html">Element/Membrane/Drilling/GQ12.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="../../d9/da2/_s_g_c_m_q_8h_source.html">Element/Membrane/Drilling/SGCMQ.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d7/dd6/_nonlocal_c_p4_8h_source.html">Element/Membrane/Nonlocal/NonlocalCP4.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d4/d5b/_d_c_p3_8h_source.html">Element/Membrane/PFM/DCP3.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d0/d9c/_d_c_p4_8h_source.html">Element/Membrane/PFM/DCP4.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d2/d6f/_c_p4_8h_source.html">Element/Membrane/Plane/CP4.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../de/d45/_c_p6_8h_source.html">Element/Membrane/Plane/CP6.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d5/d9c/_c_p8_8h_source.html">Element/Membrane/Plane/CP8.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d6/de4/_d_k_t3_8h_source.html">Element/Plate/DKT3.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d6/d9a/_d_k_t4_8h_source.html">Element/Plate/DKT4.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../df/d58/_mindlin_8h_source.html">Element/Plate/Mindlin.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../de/d39/_d_k_t_s3_8h_source.html">Element/Shell/DKTS3.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../da/d69/_s4_8h_source.html">Element/Shell/S4.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d4/d9d/_s_g_c_m_s_8h_source.html">Element/Shell/SGCMS.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d5/d8a/_elastic1_d_8h_source.html">Material/Material1D/Elastic/Elastic1D.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../dd/da9/_axisymmetric_elastic_8h_source.html">Material/Material2D/Elastic/AxisymmetricElastic.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../dc/d36/_elastic2_d_8h_source.html">Material/Material2D/Elastic/Elastic2D.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../df/db7/_plane_stress_8h_source.html">Material/Material2D/Wrapper/PlaneStress.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d9/d9c/_isotropic_elastic3_d_8h_source.html">Material/Material3D/Elastic/IsotropicElastic3D.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d8/d10/_nonlocal_isotropic_elastic3_d_8h_source.html">Material/Material3D/Nonlocal/NonlocalIsotropicElastic3D.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d7/dab/_integration_plan_8h_source.html">Toolbox/IntegrationPlan.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../da/d18/shape_8h_source.html">Toolbox/shape.h</a>&gt;</code><br />
-<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for TestElementMass.cpp:</div>
@@ -144,6 +152,8 @@ Include dependency graph for TestElementMass.cpp:</div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:ga3653641a263c391eb9ed0821e0e81c0e" id="r_ga3653641a263c391eb9ed0821e0e81c0e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga3653641a263c391eb9ed0821e0e81c0e">TEST_CASE</a> (&quot;Reduced stiffness preserves consistent mass and body force&quot;, &quot;[Element][Element.Mass]&quot;)</td></tr>
+<tr class="memitem:ga9b0e95230511d4d84981dd9627a56ee5" id="r_ga9b0e95230511d4d84981dd9627a56ee5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga9b0e95230511d4d84981dd9627a56ee5">TEST_CASE</a> (&quot;CP6 body force with nonuniform edge nodes&quot;, &quot;[Element][Element.Mass]&quot;)</td></tr>
 <tr class="memitem:ga780473173baf164726237ec3470cf4b5" id="r_ga780473173baf164726237ec3470cf4b5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga780473173baf164726237ec3470cf4b5">TEST_CASE</a> (&quot;Plate consistent mass and body force&quot;, &quot;[Element][Element.Plate]&quot;)</td></tr>
 <tr class="memitem:ga9e1af47d04f91753e1e088a1a4d4ee91" id="r_ga9e1af47d04f91753e1e088a1a4d4ee91"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga9e1af47d04f91753e1e088a1a4d4ee91">TEST_CASE</a> (&quot;Shell consistent mass and body force&quot;, &quot;[Element][Element.Shell]&quot;)</td></tr>
 <tr class="memitem:ga3e8a1d1de9c17bf0d2b823f253f2d338" id="r_ga3e8a1d1de9c17bf0d2b823f253f2d338"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga3e8a1d1de9c17bf0d2b823f253f2d338">TEST_CASE</a> (&quot;Plate and shell zero density&quot;, &quot;[Element][Element.Mass]&quot;)</td></tr>
@@ -154,6 +164,8 @@ Functions</h2></td></tr>
 <tr class="memitem:ga37a8e68d7302208b60a265bc8c3ac93d" id="r_ga37a8e68d7302208b60a265bc8c3ac93d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga37a8e68d7302208b60a265bc8c3ac93d">TEST_CASE</a> (&quot;CSM mass and body force&quot;, &quot;[Element][Element.Membrane]&quot;)</td></tr>
 <tr class="memitem:ga30fbe171bf4dba8cd74d28579b19392c" id="r_ga30fbe171bf4dba8cd74d28579b19392c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga30fbe171bf4dba8cd74d28579b19392c">TEST_CASE</a> (&quot;SGCMQ and <a class="el" href="../../d7/d86/class_g_c_m_q.html">GCMQ</a> mass and body force&quot;, &quot;[Element][Element.Membrane]&quot;)</td></tr>
 <tr class="memitem:gaf498db7fd21fb4a357d486bb2e976302" id="r_gaf498db7fd21fb4a357d486bb2e976302"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#gaf498db7fd21fb4a357d486bb2e976302">TEST_CASE</a> (&quot;Membrane zero density&quot;, &quot;[Element][Element.Mass]&quot;)</td></tr>
+<tr class="memitem:ga1911ba90a9cbe703da2eb756b00913bb" id="r_ga1911ba90a9cbe703da2eb756b00913bb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga1911ba90a9cbe703da2eb756b00913bb">TEST_CASE</a> (&quot;Axisymmetric consistent mass&quot;, &quot;[Element][Element.Axisymmetric]&quot;)</td></tr>
+<tr class="memitem:ga0007c3bc7d4084b992842e4b59932182" id="r_ga0007c3bc7d4084b992842e4b59932182"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d56/group___unit_test.html#ga0007c3bc7d4084b992842e4b59932182">TEST_CASE</a> (&quot;MVLEM consistent mass&quot;, &quot;[Element][Element.Beam][Element.Mass]&quot;)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Tests for the consistent mass and body force of plate, shell and membrane elements. </p>

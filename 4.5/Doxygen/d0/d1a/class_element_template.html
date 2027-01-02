@@ -121,13 +121,9 @@ Collaboration diagram for ElementTemplate:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a46d2c8a285dd7ac9eda9167004d5b46e" id="r_a46d2c8a285dd7ac9eda9167004d5b46e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46d2c8a285dd7ac9eda9167004d5b46e">ElementTemplate</a> (unsigned, <a class="el" href="../../dd/d59/classuvec.html">uvec</a> &amp;&amp;, unsigned, <a class="el" href="../../df/de6/classdouble.html">double</a>=1.)</td></tr>
-<tr class="memdesc:a46d2c8a285dd7ac9eda9167004d5b46e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Here we target our <a class="el" href="../../d0/d1a/class_element_template.html" title="The ElementTemplate class illustrates the basic formulation a typical Element class used in FEM analy...">ElementTemplate</a> class to fulfill the functionality of a constant stress triangular element, viz., CPS3, in Abaqus notation.  <br /></td></tr>
 <tr class="memitem:a79b4e2543d48cf0faed300190c98076d" id="r_a79b4e2543d48cf0faed300190c98076d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79b4e2543d48cf0faed300190c98076d">initialize</a> (const shared_ptr&lt; <a class="el" href="../../d4/d83/class_domain_base.html">DomainBase</a> &gt; &amp;) override</td></tr>
-<tr class="memdesc:a79b4e2543d48cf0faed300190c98076d"><td class="mdescLeft">&#160;</td><td class="mdescRight">As explained before, this method get all necessary information, which includes getting copies of <a class="el" href="../../dc/dee/class_material.html" title="A Material abstract base class.">Material</a> objects and other operations, from the <a class="el" href="../../d4/df4/class_domain.html" title="A Domain class holds all FE model components.">Domain</a> object.  <br /></td></tr>
 <tr class="memitem:a6b91174bc2271830d8f234f30cbd5f03" id="r_a6b91174bc2271830d8f234f30cbd5f03"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b91174bc2271830d8f234f30cbd5f03">update_status</a> () override</td></tr>
-<tr class="memdesc:a6b91174bc2271830d8f234f30cbd5f03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Now we handle the status update method. We get trial displacement via build-in method and pass trial strain to the material model. Then get updated stiffness and stress back to form element stiffness and resistance.  <br /></td></tr>
 <tr class="memitem:a70c2a32aba2acd869548aaa8daa09110" id="r_a70c2a32aba2acd869548aaa8daa09110"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70c2a32aba2acd869548aaa8daa09110">commit_status</a> () override</td></tr>
-<tr class="memdesc:a70c2a32aba2acd869548aaa8daa09110"><td class="mdescLeft">&#160;</td><td class="mdescRight">Simply call corresponding methods in material objects. If the element itself has history variables, they should also be updated/modified in following methods.  <br /></td></tr>
 <tr class="memitem:ab418479f1938f862a76b44443565122b" id="r_ab418479f1938f862a76b44443565122b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab418479f1938f862a76b44443565122b">clear_status</a> () override</td></tr>
 <tr class="memitem:ab877e384c2f049025d15e5c68cf25ff4" id="r_ab877e384c2f049025d15e5c68cf25ff4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab877e384c2f049025d15e5c68cf25ff4">reset_status</a> () override</td></tr>
 <tr class="inherit_header pub_methods_class_material_element2_d"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_class_material_element2_d')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="../../d8/df9/class_material_element2_d.html">MaterialElement2D</a></td></tr>
@@ -418,18 +414,6 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Here we target our <a class="el" href="../../d0/d1a/class_element_template.html" title="The ElementTemplate class illustrates the basic formulation a typical Element class used in FEM analy...">ElementTemplate</a> class to fulfill the functionality of a constant stress triangular element, viz., CPS3, in Abaqus notation. </p>
-<p>The example element is derived from the <span class="tt"><a class="el" href="../../d8/df9/class_material_element2_d.html">MaterialElement2D</a></span> class, hence it is a 2D element using material models (instead of sections).</p>
-<p>The constructor of <span class="tt"><a class="el" href="../../d8/df9/class_material_element2_d.html">MaterialElement2D</a></span> class asks for six parameters:</p><ul>
-<li>Unique <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> Object <a class="el" href="../../d0/d57/class_tag.html" title="A base Tag class.">Tag</a> (T)</li>
-<li>Number of Nodes (NN)</li>
-<li>Number of DoFs (ND)</li>
-<li><a class="el" href="../../dc/d8f/class_node.html" title="The Node class holds the number of DoFs, coordinate, displacement, velocity and acceleration.">Node</a> Encoding Tags (NT)</li>
-<li><a class="el" href="../../dc/dee/class_material.html" title="A Material abstract base class.">Material</a> <a class="el" href="../../d0/d57/class_tag.html" title="A base Tag class.">Tag</a> (MT)</li>
-<li>Nonlinear Switch (F)</li>
-</ul>
-<p>In our example, CT and F will be constants, NN is 3 and ND is 2. So we have three parameters plus thickness for our derived element. Except for initializing private member variables, we do not have to do anything. All other initializations will be handled by the <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> and <a class="el" href="../../d4/df4/class_domain.html" title="A Domain class holds all FE model components.">Domain</a> class. As simple as this. </p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -489,8 +473,6 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Simply call corresponding methods in material objects. If the element itself has history variables, they should also be updated/modified in following methods. </p>
-
 <p>Implements <a class="el" href="../../d5/d50/class_element.html#ae6ed68a69a1f746d1cb40fc0e6499d31">Element</a>.</p>
 
 </div>
@@ -518,24 +500,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>As explained before, this method get all necessary information, which includes getting copies of <a class="el" href="../../dc/dee/class_material.html" title="A Material abstract base class.">Material</a> objects and other operations, from the <a class="el" href="../../d4/df4/class_domain.html" title="A Domain class holds all FE model components.">Domain</a> object. </p>
-<p>Please note that <b>we do not have to check the existence of any objects</b> which are used in the element. The validity of the connected node objects and the material models is checked in the base initialisation before calling this method. The execution of this <span class="tt"><a class="el" href="#a79b4e2543d48cf0faed300190c98076d" title="As explained before, this method get all necessary information, which includes getting copies of Mate...">initialize()</a></span> method automatically implies that this is a valid <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> object with valid material model.</p>
-<p>The displacement mode is </p><p class="formulaDsp">
-\begin{gather}\phi=\begin{bmatrix}1&amp;x&amp;y\end{bmatrix}.\end{gather}
-</p>
-<p>The strain matrix is calculated as </p><p class="formulaDsp">
-\begin{gather}B=\partial{}N=\partial{}\left(\phi{}C^{-1}\right),\end{gather}
-</p>
-<p> where </p><p class="formulaDsp">
-\begin{gather}C=\begin{bmatrix}1&amp;x_i&amp;y_i\\1&amp;x_j&amp;y_j\\1&amp;x_k&amp;y_k\end{bmatrix}.\end{gather}
-</p>
-<p>One can also initialize stiffness matrix and/or other build-in matrices from <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> class (check the definition for details) in the <span class="tt"><a class="el" href="#a79b4e2543d48cf0faed300190c98076d" title="As explained before, this method get all necessary information, which includes getting copies of Mate...">initialize()</a></span> method. However, this it not necessary, as the <a class="el" href="../../d6/d8d/class_solver.html" title="A Solver class defines solvers used in analysis.">Solver</a> will always call <a class="el" href="#a6b91174bc2271830d8f234f30cbd5f03" title="Now we handle the status update method. We get trial displacement via build-in method and pass trial ...">update_status()</a> method with a zero trial displacement to update current stiffness and resistance before running iterations. </p>
-<p>As CPS3 is a constant stress/strain element, one integration point at the center of the element is enough. Hence we only have one material model defined. First we get a reference of the <a class="el" href="../../dc/dee/class_material.html" title="A Material abstract base class.">Material</a> object from the <a class="el" href="../../d4/df4/class_domain.html" title="A Domain class holds all FE model components.">Domain</a> and then call the <span class="tt">unique_copy()</span> method to get a local copy. Direct assignment is allowed, the move semantics will automatically be invoked. There is no need to check if the material model is a 2D one. The validation is done in base <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> class initialisation.</p>
-<p>The node pointers are handled in the base <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> class, we do not have to set it manually. Now we could fill in the <span class="tt">ele_coor</span> matrix. The area/natural coordinate is another version of implementation. Please refer to FEM textbooks for theories. This will be used for the computation of the shape function.</p>
-<p>The area is half of the determinant of the above matrix. The area of 2D polygons can also be computed by the <span class="tt">shoelace</span> function.</p>
-<p>A standard way to construct the strain mat is to derive from the partial derivative of the shape function N. For <a class="el" href="../../dd/d49/class_c_p3.html" title="The CP3 class defines CPS3 CPE3 elements.">CP3</a>, as it is a constant stress/strain element, the derivatives are constants which can be directly obtained from above matrix.</p>
-
 <p>Implements <a class="el" href="../../d4/d6b/class_element_base.html#a2f18a54dfa4e41656aed9b7f73cf3da6">ElementBase</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d0/d1a/class_element_template_a79b4e2543d48cf0faed300190c98076d_cgraph.svg" width="552" height="134"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -588,9 +558,6 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p>Now we handle the status update method. We get trial displacement via build-in method and pass trial strain to the material model. Then get updated stiffness and stress back to form element stiffness and resistance. </p>
-<p>For a static analysis, <b>stiffness</b> and <b>resistance</b> have to be formulated. Apart from this, there is nothing you have to do. They will be send to global assembler by methods in base <a class="el" href="../../d5/d50/class_element.html" title="The base class for all elements.">Element</a> class, which can also be overridden to be customized. </p>
 
 <p>Implements <a class="el" href="../../d4/d6b/class_element_base.html#a9a037c973f0c5ca0c7d23677b06635e4">ElementBase</a>.</p>
 <div class="dynheader">

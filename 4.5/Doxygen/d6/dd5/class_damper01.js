@@ -8,9 +8,6 @@ var class_damper01 =
     [ "record", "d6/dd5/class_damper01.html#aac7982014b13ebb471c7a1d8b5c8a70a", null ],
     [ "reset_status", "d6/dd5/class_damper01.html#a7ac655315489b3791d030faab4dad87f", null ],
     [ "update_status", "d6/dd5/class_damper01.html#a79dc00c35c1f34b9cfd997b10953941b", null ],
-    [ "d_size", "d6/dd5/class_damper01.html#a29dcd720f3a6424b15ee9f90ae1bf2d0", null ],
     [ "damper", "d6/dd5/class_damper01.html#adbc8886f6ec3b319eab655f9652cbf4d", null ],
-    [ "direction_cosine", "d6/dd5/class_damper01.html#ae6ff8e134991385ae20df8e1a82346dd", null ],
-    [ "IS", "d6/dd5/class_damper01.html#afec4288421678733d8f46f2dedcff186", null ],
-    [ "JS", "d6/dd5/class_damper01.html#afcbb58d8fdf8a6b39336e2f4ea904f70", null ]
+    [ "direction_cosine", "d6/dd5/class_damper01.html#a2dbef57c4a29af14ec1523e281ece758", null ]
 ];

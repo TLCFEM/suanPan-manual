@@ -1,7 +1,7 @@
 var group___cube =
 [
     [ "C3D20", "de/dba/class_c3_d20.html", [
-      [ "C3D20", "de/dba/class_c3_d20.html#a2bbdb2dac296f7bb0aa62b9073fac730", null ],
+      [ "C3D20", "de/dba/class_c3_d20.html#ad8ce572e027185d1b166e562822ba427", null ],
       [ "clear_status", "de/dba/class_c3_d20.html#abd5f6314096786018fe206295c2651fd", null ],
       [ "commit_status", "de/dba/class_c3_d20.html#a633d4b103b912e1c1d1418be1a705d44", null ],
       [ "compute_shape_function", "de/dba/class_c3_d20.html#aef9731b1975169416dba35520b146037", null ],

@@ -45,20 +45,7 @@ var namespacesuanpan =
     ] ],
     [ "spike_detail", "db/d8b/namespacesuanpan_1_1spike__detail.html", "db/d8b/namespacesuanpan_1_1spike__detail" ],
     [ "detail", "d2/dce/namespacesuanpan_1_1detail.html", "d2/dce/namespacesuanpan_1_1detail" ],
-    [ "element", "de/d34/namespacesuanpan_1_1element.html", [
-      [ "accumulate_quad_stiffness", "da/d46/group___utility.html#ga2f4c1f9668230e60bea6db74320cecf2", null ],
-      [ "accumulate_quad_stiffness", "da/d46/group___utility.html#gadf98997ab899808a04b18e974cebbe11", null ],
-      [ "form_drilling_b_matrix", "da/d46/group___utility.html#gae979df2604f0ff878b70954228e1a946", null ],
-      [ "form_drilling_shape_derivative", "da/d46/group___utility.html#ga4e9ea5376b266ec2dc278f6e1b810cfe", null ],
-      [ "form_drilling_shape_function", "da/d46/group___utility.html#gaaedf21440271ae6d5191ee070f213e06", null ],
-      [ "form_quad_plate_interpolation", "da/d46/group___utility.html#gaa8a0e03c647cdf7a179db13870fba6c8", null ],
-      [ "form_strain_transformation", "da/d46/group___utility.html#gafcfddaa49e2fb72f4e4373e8123203ba", null ],
-      [ "form_stress_mode", "da/d46/group___utility.html#ga3c1329d9b357ac32e448f59bb22e8b32", null ],
-      [ "form_triangle_coordinate_matrix", "da/d46/group___utility.html#ga25c8d89916b97c406c1f88b26f6b9e7f", null ],
-      [ "form_triangle_membrane_interpolation", "da/d46/group___utility.html#ga5ceecd666df9644ea5145e9355e4271c", null ],
-      [ "form_triangle_plate_interpolation", "da/d46/group___utility.html#gaaaf0801e9b0aa12af1e7b6edcd94121a", null ],
-      [ "quad_isoparametric_mapping", "da/d46/group___utility.html#gafc453428b23f5a7a324bd050a4bda9e3", null ]
-    ] ],
+    [ "element", "de/d34/namespacesuanpan_1_1element.html", "de/d34/namespacesuanpan_1_1element" ],
     [ "body_force", "d6/d1c/namespacesuanpan_1_1body__force.html", [
       [ "assemble", "da/d46/group___utility.html#ga8279f9aad466aae34dacbfaa15ee1792", null ]
     ] ],

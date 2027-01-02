@@ -1,127 +1,125 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" id="main" onload="init(evt)"><style>.edge,.node,[data-mouse-over-selected=false]{opacity:.7}.edge.selected,.node.selected,[data-mouse-over-selected=true]{opacity:1}.edge:hover path{stroke:red}.edge:hover polygon{stroke:red;fill:red}</style><defs><g id="zoomPlus"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomplus.mouseover" end="zoomplus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8M0-4v8" pointer-events="none"/></g><g id="zoomMin"><use xlink:href="#rim" fill="#404040"><set attributeName="fill" begin="zoomminus.mouseover" end="zoomminus.mouseout" to="#808080"/></use><path fill="none" stroke="#fff" stroke-width="1.5" d="M-4 0h8" pointer-events="none"/></g><g id="arrowUp" transform="translate(30 24)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowRight" transform="rotate(90 3.5 39.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowDown" transform="matrix(-1 0 0 -1 30 48)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><g id="arrowLeft" transform="rotate(-90 26.5 9.5)"><use xlink:href="#rim"/><path fill="none" stroke="#fff" stroke-width="1.5" d="M0-3v7M-2.5-.5 0-3 2.5-.5" pointer-events="none"/></g><circle id="rim" cx="0" cy="0" r="7"/><circle id="rim2" cx="0" cy="0" r="3.5"/><use xlink:href="#rim2" id="resetDef" fill="#404040"><set attributeName="fill" begin="reset.mouseover" end="reset.mouseout" to="#808080"/></use></defs><script type="application/ecmascript">var viewWidth = 655;
-var viewHeight = 694;
+var viewHeight = 676;
 var sectionId = &apos;dynsection-1&apos;;</script><script xlink:href="../../svg.min.js" type="application/ecmascript"/><svg id="graph" class="graph"><g id="viewport"><title>B3DC</title><g id="Node000001" class="node"><title>Node1</title><a xlink:title="A B3DC class." id="a_Node000001">
-<path fill="#999" d="M408.12-468.5h-174V0h174z"/>
-<text xml:space="preserve" x="307.62" y="-454.05" font-family="Consolas" font-size="11">B3DC</text>
-<text xml:space="preserve" x="317.75" y="-436.55" font-family="Consolas" font-size="11"> </text>
-<text xml:space="preserve" x="238.12" y="-419.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-419.05" font-family="Consolas" font-size="11">is_nlgeom()</text>
+<path fill="#999" d="M408.12-451h-174V0h174z"/>
+<text xml:space="preserve" x="307.62" y="-436.55" font-family="Consolas" font-size="11">B3DC</text>
+<text xml:space="preserve" x="317.75" y="-419.05" font-family="Consolas" font-size="11"> </text>
 <text xml:space="preserve" x="238.12" y="-401.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-401.55" font-family="Consolas" font-size="11">commit_status()</text>
+<text xml:space="preserve" x="248.88" y="-401.55" font-family="Consolas" font-size="11">is_nlgeom()</text>
 <text xml:space="preserve" x="238.12" y="-384.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-384.05" font-family="Consolas" font-size="11">reset_status()</text>
+<text xml:space="preserve" x="248.88" y="-384.05" font-family="Consolas" font-size="11">commit_status()</text>
 <text xml:space="preserve" x="238.12" y="-366.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-366.55" font-family="Consolas" font-size="11">clear_status()</text>
+<text xml:space="preserve" x="248.88" y="-366.55" font-family="Consolas" font-size="11">reset_status()</text>
 <text xml:space="preserve" x="238.12" y="-349.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-349.05" font-family="Consolas" font-size="11">to_local_vec()</text>
+<text xml:space="preserve" x="248.88" y="-349.05" font-family="Consolas" font-size="11">clear_status()</text>
 <text xml:space="preserve" x="238.12" y="-331.55" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-331.55" font-family="Consolas" font-size="11">to_global_vec()</text>
+<text xml:space="preserve" x="248.88" y="-331.55" font-family="Consolas" font-size="11">to_local_vec()</text>
 <text xml:space="preserve" x="238.12" y="-314.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-314.05" font-family="Consolas" font-size="11">to_global_geometry</text>
-<text xml:space="preserve" x="248.88" y="-300.55" font-family="Consolas" font-size="11">_mat()</text>
-<text xml:space="preserve" x="238.12" y="-283.05" font-family="Consolas" font-size="11">+</text>
-<text xml:space="preserve" x="248.88" y="-283.05" font-family="Consolas" font-size="11">to_global_stiffness</text>
-<text xml:space="preserve" x="248.88" y="-269.55" font-family="Consolas" font-size="11">_mat()</text>
-<text xml:space="preserve" x="238.12" y="-252.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-252.05" font-family="Consolas" font-size="11">compute_a()</text>
+<text xml:space="preserve" x="248.88" y="-314.05" font-family="Consolas" font-size="11">to_global_vec()</text>
+<text xml:space="preserve" x="238.12" y="-296.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="248.88" y="-296.55" font-family="Consolas" font-size="11">to_global_geometry</text>
+<text xml:space="preserve" x="248.88" y="-283.05" font-family="Consolas" font-size="11">_mat()</text>
+<text xml:space="preserve" x="238.12" y="-265.55" font-family="Consolas" font-size="11">+</text>
+<text xml:space="preserve" x="248.88" y="-265.55" font-family="Consolas" font-size="11">to_global_stiffness</text>
+<text xml:space="preserve" x="248.88" y="-252.05" font-family="Consolas" font-size="11">_mat()</text>
 <text xml:space="preserve" x="238.12" y="-234.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-234.55" font-family="Consolas" font-size="11">compute_l()</text>
+<text xml:space="preserve" x="248.88" y="-234.55" font-family="Consolas" font-size="11">compute_a()</text>
 <text xml:space="preserve" x="238.12" y="-217.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-217.05" font-family="Consolas" font-size="11">compute_m()</text>
+<text xml:space="preserve" x="248.88" y="-217.05" font-family="Consolas" font-size="11">compute_l()</text>
 <text xml:space="preserve" x="238.12" y="-199.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-199.55" font-family="Consolas" font-size="11">compute_g()</text>
+<text xml:space="preserve" x="248.88" y="-199.55" font-family="Consolas" font-size="11">compute_m()</text>
 <text xml:space="preserve" x="238.12" y="-182.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-182.05" font-family="Consolas" font-size="11">e()</text>
+<text xml:space="preserve" x="248.88" y="-182.05" font-family="Consolas" font-size="11">compute_g()</text>
 <text xml:space="preserve" x="238.12" y="-164.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-164.55" font-family="Consolas" font-size="11">r()</text>
+<text xml:space="preserve" x="248.88" y="-164.55" font-family="Consolas" font-size="11">e()</text>
 <text xml:space="preserve" x="238.12" y="-147.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-147.05" font-family="Consolas" font-size="11">ni()</text>
+<text xml:space="preserve" x="248.88" y="-147.05" font-family="Consolas" font-size="11">r()</text>
 <text xml:space="preserve" x="238.12" y="-129.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-129.55" font-family="Consolas" font-size="11">nj()</text>
+<text xml:space="preserve" x="248.88" y="-129.55" font-family="Consolas" font-size="11">ni()</text>
 <text xml:space="preserve" x="238.12" y="-112.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-112.05" font-family="Consolas" font-size="11">sni()</text>
+<text xml:space="preserve" x="248.88" y="-112.05" font-family="Consolas" font-size="11">nj()</text>
 <text xml:space="preserve" x="238.12" y="-94.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-94.55" font-family="Consolas" font-size="11">snj()</text>
+<text xml:space="preserve" x="248.88" y="-94.55" font-family="Consolas" font-size="11">sni()</text>
 <text xml:space="preserve" x="238.12" y="-77.05" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-77.05" font-family="Consolas" font-size="11">update_direct_cosine()</text>
+<text xml:space="preserve" x="248.88" y="-77.05" font-family="Consolas" font-size="11">snj()</text>
 <text xml:space="preserve" x="238.12" y="-59.55" font-family="Consolas" font-size="11">#</text>
-<text xml:space="preserve" x="248.88" y="-59.55" font-family="Consolas" font-size="11">update_e()</text>
+<text xml:space="preserve" x="248.88" y="-59.55" font-family="Consolas" font-size="11">update_frame()</text>
 <text xml:space="preserve" x="238.12" y="-42.05" font-family="Consolas" font-size="11">#</text>
 <text xml:space="preserve" x="248.88" y="-42.05" font-family="Consolas" font-size="11">update_theta()</text>
 <text xml:space="preserve" x="238.12" y="-24.55" font-family="Consolas" font-size="11">#</text>
 <text xml:space="preserve" x="248.88" y="-24.55" font-family="Consolas" font-size="11">update_transformation()</text>
 <text xml:space="preserve" x="238.12" y="-7.05" font-family="Consolas" font-size="11">#</text>
 <text xml:space="preserve" x="248.88" y="-7.05" font-family="Consolas" font-size="11">nodal_size()</text>
-<path fill="#666" stroke="#666" d="M234.12-449h174z"/>
 <path fill="#666" stroke="#666" d="M234.12-431.5h174z"/>
-<path fill="none" stroke="#666" d="M234.12 0v-468.5h174V0z"/>
+<path fill="#666" stroke="#666" d="M234.12-414h174z"/>
+<path fill="none" stroke="#666" d="M234.12 0v-451h174V0z"/>
 </a></g><g id="Node000002" class="node"><title>Node2</title><a id="a_Node000002">
-<path fill="#fff" d="M136.25-685.5H0v56.5h136.25z"/>
-<text xml:space="preserve" x="4" y="-671.05" font-family="Consolas" font-size="11">B3DL::Clone&lt; B3DC &gt;</text>
-<text xml:space="preserve" x="64.75" y="-653.55" font-family="Consolas" font-size="11"> </text>
+<path fill="#fff" d="M136.25-668H0v56.5h136.25z"/>
+<text xml:space="preserve" x="4" y="-653.55" font-family="Consolas" font-size="11">B3DL::Clone&lt; B3DC &gt;</text>
 <text xml:space="preserve" x="64.75" y="-636.05" font-family="Consolas" font-size="11"> </text>
-<path fill="#666" stroke="#666" d="M0-666h136.25z"/>
+<text xml:space="preserve" x="64.75" y="-618.55" font-family="Consolas" font-size="11"> </text>
 <path fill="#666" stroke="#666" d="M0-648.5h136.25z"/>
-<path fill="none" stroke="#666" d="M0-629v-56.5h136.25v56.5z"/>
+<path fill="#666" stroke="#666" d="M0-631h136.25z"/>
+<path fill="none" stroke="#666" d="M0-611.5V-668h136.25v56.5z"/>
 </a></g><g id="edge1_Node000001_Node000002" class="edge"><title>Node2-&gt;Node1</title><a id="a_edge1_Node000001_Node000002">
-<path fill="none" stroke="#63b8ff" d="M90.14-619.62C122.06-566.5 183-465.1 234.27-379.78"/>
-<path fill="none" stroke="#63b8ff" d="m87.27-617.6-2.15-10.38 8.15 6.77z"/>
+<path fill="none" stroke="#63b8ff" d="M90.55-602.2c32.04 52.2 92.69 151.03 143.75 234.22"/>
+<path fill="none" stroke="#63b8ff" d="m87.76-600.06-2.24-10.35 8.21 6.69z"/>
 </a></g><g id="Node000003" class="node"><title>Node3</title><a id="a_Node000003">
-<path fill="#fff" d="M229.88-685.5h-75.5v56.5h75.5z"/>
-<text xml:space="preserve" x="158.38" y="-671.05" font-family="Consolas" font-size="11">const span</text>
-<text xml:space="preserve" x="188.75" y="-653.55" font-family="Consolas" font-size="11"> </text>
+<path fill="#fff" d="M229.88-668h-75.5v56.5h75.5z"/>
+<text xml:space="preserve" x="158.38" y="-653.55" font-family="Consolas" font-size="11">const span</text>
 <text xml:space="preserve" x="188.75" y="-636.05" font-family="Consolas" font-size="11"> </text>
-<path fill="#666" stroke="#666" d="M154.38-666h75.5z"/>
+<text xml:space="preserve" x="188.75" y="-618.55" font-family="Consolas" font-size="11"> </text>
 <path fill="#666" stroke="#666" d="M154.38-648.5h75.5z"/>
-<path fill="none" stroke="#666" d="M154.38-629v-56.5h75.5v56.5z"/>
+<path fill="#666" stroke="#666" d="M154.38-631h75.5z"/>
+<path fill="none" stroke="#666" d="M154.38-611.5V-668h75.5v56.5z"/>
 </a></g><g id="edge2_Node000001_Node000003" class="edge"><title>Node3-&gt;Node1</title><a id="a_edge2_Node000001_Node000003">
-<path fill="none" stroke="#63b8ff" d="M194.93-629.11c3.89 33.85 12.09 93.26 25.95 142.61 2.85 10.16 5.97 20.46 9.29 30.82"/>
-<path fill="none" stroke="#63b8ff" d="m230.14-455.77-1.93 6.95 5.67 4.45 1.94-6.94z"/>
-</a><text xml:space="preserve" x="223.88" y="-571.3" fill="gray" font-family="Consolas" font-size="11">#sa</text><text xml:space="preserve" x="223.88" y="-553.8" fill="gray" font-family="Consolas" font-size="11">#sb</text><text xml:space="preserve" x="223.88" y="-536.3" fill="gray" font-family="Consolas" font-size="11">#sc</text><text xml:space="preserve" x="223.88" y="-518.8" fill="gray" font-family="Consolas" font-size="11">#sd</text></g><g id="Node000004" class="node"><title>Node4</title><a xlink:href="../../df/de6/classdouble.html" id="a_Node000004" target="_top">
-<path fill="#fff" d="M296.38-685.5h-48.5v56.5h48.5z"/>
-<text xml:space="preserve" x="251.88" y="-671.05" font-family="Consolas" font-size="11">double</text>
-<text xml:space="preserve" x="268.75" y="-653.55" font-family="Consolas" font-size="11"> </text>
+<path fill="none" stroke="#63b8ff" d="M194.83-611.58c3.79 33.87 11.88 93.31 26.05 142.58 2.81 9.81 5.91 19.75 9.2 29.74"/>
+<path fill="none" stroke="#63b8ff" d="m230.07-439.29-1.87 6.96 5.71 4.41 1.87-6.97z"/>
+</a><text xml:space="preserve" x="223.88" y="-553.8" fill="gray" font-family="Consolas" font-size="11">#sa</text><text xml:space="preserve" x="223.88" y="-536.3" fill="gray" font-family="Consolas" font-size="11">#sb</text><text xml:space="preserve" x="223.88" y="-518.8" fill="gray" font-family="Consolas" font-size="11">#sc</text><text xml:space="preserve" x="223.88" y="-501.3" fill="gray" font-family="Consolas" font-size="11">#sd</text></g><g id="Node000004" class="node"><title>Node4</title><a xlink:href="../../df/de6/classdouble.html" id="a_Node000004" target="_top">
+<path fill="#fff" d="M296.38-668h-48.5v56.5h48.5z"/>
+<text xml:space="preserve" x="251.88" y="-653.55" font-family="Consolas" font-size="11">double</text>
 <text xml:space="preserve" x="268.75" y="-636.05" font-family="Consolas" font-size="11"> </text>
-<path fill="#666" stroke="#666" d="M247.88-666h48.5z"/>
+<text xml:space="preserve" x="268.75" y="-618.55" font-family="Consolas" font-size="11"> </text>
 <path fill="#666" stroke="#666" d="M247.88-648.5h48.5z"/>
-<path fill="none" stroke="#666" d="M247.88-629v-56.5h48.5v56.5z"/>
+<path fill="#666" stroke="#666" d="M247.88-631h48.5z"/>
+<path fill="none" stroke="#666" d="M247.88-611.5V-668h48.5v56.5z"/>
 </a></g><g id="edge3_Node000001_Node000004" class="edge"><title>Node4-&gt;Node1</title><a id="a_edge3_Node000001_Node000004">
-<path fill="none" stroke="#63b8ff" d="M261.47-629.34c-1.91 5.95-3.6 12.29-4.59 18.34-8.96 54.6-6.91 69.6 0 124.5.22 1.79.45 3.59.7 5.39"/>
-<path fill="none" stroke="#63b8ff" d="m257.59-481.01-3.1 6.51 4.82 5.36 3.1-6.51z"/>
-</a><text xml:space="preserve" x="259.88" y="-553.8" fill="gray" font-family="Consolas" font-size="11">#elongation</text><text xml:space="preserve" x="259.88" y="-536.3" fill="gray" font-family="Consolas" font-size="11">#initial_length</text></g><g id="Node000005" class="node"><title>Node5</title><a id="a_Node000005">
-<path fill="#fff" d="M400.25-685.5H372v56.5h28.25z"/>
-<text xml:space="preserve" x="376" y="-671.05" font-family="Consolas" font-size="11">mat</text>
-<text xml:space="preserve" x="382.75" y="-653.55" font-family="Consolas" font-size="11"> </text>
+<path fill="none" stroke="#63b8ff" d="M261.47-611.84c-1.91 5.95-3.6 12.29-4.59 18.34-8.96 54.6-7.15 69.63 0 124.5q.345 2.7.72 5.4"/>
+<path fill="none" stroke="#63b8ff" d="m257.63-463.45-3.07 6.52 4.85 5.34 3.06-6.52z"/>
+</a><text xml:space="preserve" x="259.88" y="-536.3" fill="gray" font-family="Consolas" font-size="11">#elongation</text><text xml:space="preserve" x="259.88" y="-518.8" fill="gray" font-family="Consolas" font-size="11">#initial_length</text></g><g id="Node000005" class="node"><title>Node5</title><a id="a_Node000005">
+<path fill="#fff" d="M400.25-668H372v56.5h28.25z"/>
+<text xml:space="preserve" x="376" y="-653.55" font-family="Consolas" font-size="11">mat</text>
 <text xml:space="preserve" x="382.75" y="-636.05" font-family="Consolas" font-size="11"> </text>
-<path fill="#666" stroke="#666" d="M372-666h28.25z"/>
+<text xml:space="preserve" x="382.75" y="-618.55" font-family="Consolas" font-size="11"> </text>
 <path fill="#666" stroke="#666" d="M372-648.5h28.25z"/>
-<path fill="none" stroke="#666" d="M372-629v-56.5h28.25v56.5z"/>
+<path fill="#666" stroke="#666" d="M372-631h28.25z"/>
+<path fill="none" stroke="#666" d="M372-611.5V-668h28.25v56.5z"/>
 </a></g><g id="edge4_Node000001_Node000005" class="edge"><title>Node5-&gt;Node1</title><a id="a_edge4_Node000001_Node000005">
-<path fill="none" stroke="#63b8ff" d="M382.96-629.16c-4 33.55-11.28 92.41-18.84 142.66-.26 1.79-.53 3.58-.81 5.38"/>
-<path fill="none" stroke="#63b8ff" d="m363.29-480.99-4.86 5.32 3.04 6.54 4.87-5.32z"/>
-</a><text xml:space="preserve" x="383.32" y="-597.55" fill="gray" font-family="Consolas" font-size="11">#current_n</text><text xml:space="preserve" x="383.32" y="-580.05" fill="gray" font-family="Consolas" font-size="11">#current_ref</text><text xml:space="preserve" x="383.32" y="-562.55" fill="gray" font-family="Consolas" font-size="11">#current_rotation</text><text xml:space="preserve" x="383.32" y="-545.05" fill="gray" font-family="Consolas" font-size="11">#transformation</text><text xml:space="preserve" x="383.32" y="-527.55" fill="gray" font-family="Consolas" font-size="11">#trial_n</text><text xml:space="preserve" x="383.32" y="-510.05" fill="gray" font-family="Consolas" font-size="11">#trial_ref</text><text xml:space="preserve" x="383.32" y="-492.55" fill="gray" font-family="Consolas" font-size="11">#trial_rotation</text></g><g id="Node000006" class="node"><title>Node6</title><a id="a_Node000006">
-<path fill="#fff" d="M574.62-685.5h-89v56.5h89z"/>
-<text xml:space="preserve" x="489.62" y="-671.05" font-family="Consolas" font-size="11">field&lt; mat &gt;</text>
-<text xml:space="preserve" x="526.75" y="-653.55" font-family="Consolas" font-size="11"> </text>
+<path fill="none" stroke="#63b8ff" d="M383.01-611.65c-3.95 33.56-11.18 92.42-18.89 142.65-.28 1.88-.58 3.77-.87 5.67"/>
+<path fill="none" stroke="#63b8ff" d="m363.27-463.46-4.88 5.3 3.02 6.55 4.88-5.3z"/>
+</a><text xml:space="preserve" x="383.4" y="-580.05" fill="gray" font-family="Consolas" font-size="11">#current_n</text><text xml:space="preserve" x="383.4" y="-562.55" fill="gray" font-family="Consolas" font-size="11">#current_ref</text><text xml:space="preserve" x="383.4" y="-545.05" fill="gray" font-family="Consolas" font-size="11">#current_rotation</text><text xml:space="preserve" x="383.4" y="-527.55" fill="gray" font-family="Consolas" font-size="11">#transformation</text><text xml:space="preserve" x="383.4" y="-510.05" fill="gray" font-family="Consolas" font-size="11">#trial_n</text><text xml:space="preserve" x="383.4" y="-492.55" fill="gray" font-family="Consolas" font-size="11">#trial_ref</text><text xml:space="preserve" x="383.4" y="-475.05" fill="gray" font-family="Consolas" font-size="11">#trial_rotation</text></g><g id="Node000006" class="node"><title>Node6</title><a id="a_Node000006">
+<path fill="#fff" d="M574.62-668h-89v56.5h89z"/>
+<text xml:space="preserve" x="489.62" y="-653.55" font-family="Consolas" font-size="11">field&lt; mat &gt;</text>
 <text xml:space="preserve" x="526.75" y="-636.05" font-family="Consolas" font-size="11"> </text>
-<path fill="#666" stroke="#666" d="M485.62-666h89z"/>
+<text xml:space="preserve" x="526.75" y="-618.55" font-family="Consolas" font-size="11"> </text>
 <path fill="#666" stroke="#666" d="M485.62-648.5h89z"/>
-<path fill="none" stroke="#666" d="M485.62-629v-56.5h89v56.5z"/>
+<path fill="#666" stroke="#666" d="M485.62-631h89z"/>
+<path fill="none" stroke="#666" d="M485.62-611.5V-668h89v56.5z"/>
 </a></g><g id="edge5_Node000001_Node000006" class="edge"><title>Node6-&gt;Node1</title><a id="a_edge5_Node000001_Node000006">
-<path fill="none" stroke="#63b8ff" d="M530.1-629.03c-.91 34.44-5.48 94.99-24.98 142.53-21.36 52.1-55.8 103.39-89.13 145.91"/>
-<path fill="none" stroke="#63b8ff" d="m416.03-340.63-6.87 2.2-.6 7.19 6.87-2.21z"/>
-</a><text xml:space="preserve" x="532.27" y="-553.8" fill="gray" font-family="Consolas" font-size="11">#se</text><text xml:space="preserve" x="532.27" y="-536.3" fill="gray" font-family="Consolas" font-size="11">#sn</text></g><g id="Node000007" class="node"><title>Node7</title><a id="a_Node000007">
-<path fill="#fff" d="M621.25-685.5H593v56.5h28.25z"/>
-<text xml:space="preserve" x="597" y="-671.05" font-family="Consolas" font-size="11">vec</text>
-<text xml:space="preserve" x="603.75" y="-653.55" font-family="Consolas" font-size="11"> </text>
+<path fill="none" stroke="#63b8ff" d="M530.24-611.77c-.76 34.44-5.16 95.26-25.12 142.77-21.27 50.64-55.59 100.13-88.87 141.06"/>
+<path fill="none" stroke="#63b8ff" d="m416.26-327.95-6.9 2.09-.74 7.17 6.91-2.09z"/>
+</a><text xml:space="preserve" x="532.47" y="-536.3" fill="gray" font-family="Consolas" font-size="11">#se</text><text xml:space="preserve" x="532.47" y="-518.8" fill="gray" font-family="Consolas" font-size="11">#sn</text></g><g id="Node000007" class="node"><title>Node7</title><a id="a_Node000007">
+<path fill="#fff" d="M621.25-668H593v56.5h28.25z"/>
+<text xml:space="preserve" x="597" y="-653.55" font-family="Consolas" font-size="11">vec</text>
 <text xml:space="preserve" x="603.75" y="-636.05" font-family="Consolas" font-size="11"> </text>
-<path fill="#666" stroke="#666" d="M593-666h28.25z"/>
+<text xml:space="preserve" x="603.75" y="-618.55" font-family="Consolas" font-size="11"> </text>
 <path fill="#666" stroke="#666" d="M593-648.5h28.25z"/>
-<path fill="none" stroke="#666" d="M593-629v-56.5h28.25v56.5z"/>
+<path fill="#666" stroke="#666" d="M593-631h28.25z"/>
+<path fill="none" stroke="#666" d="M593-611.5V-668h28.25v56.5z"/>
 </a></g><g id="edge6_Node000001_Node000007" class="edge"><title>Node7-&gt;Node1</title><a id="a_edge6_Node000001_Node000007">
-<path fill="none" stroke="#63b8ff" d="M603.57-629.12c-5.47 34.88-18.18 96.43-44.45 142.62-36.54 64.28-92.95 124.82-141.68 170.37"/>
-<path fill="none" stroke="#63b8ff" d="m417.59-316.28-7.12 1.14-1.69 7.01 7.12-1.14z"/>
-</a><text xml:space="preserve" x="603.03" y="-545.05" fill="gray" font-family="Consolas" font-size="11">#theta</text></g></g></svg><g id="navigator" fill="#404254"><path fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width=".5" d="M0 0h60v60H0z"/><use xlink:href="#zoomPlus" id="zoomplus" x="17" y="9" onmousedown="handleZoom(evt,'in')"/><use xlink:href="#zoomMin" id="zoomminus" x="42" y="9" onmousedown="handleZoom(evt,'out')"/><use xlink:href="#resetDef" id="reset" x="30" y="36" onmousedown="handleReset()"/><use xlink:href="#arrowUp" id="arrowup" x="0" y="0" onmousedown="handlePan(0,-1)"/><use xlink:href="#arrowRight" id="arrowright" x="0" y="0" onmousedown="handlePan(1,0)"/><use xlink:href="#arrowDown" id="arrowdown" x="0" y="0" onmousedown="handlePan(0,1)"/><use xlink:href="#arrowLeft" id="arrowleft" x="0" y="0" onmousedown="handlePan(-1,0)"/></g><svg height="30" preserveAspectRatio="xMaxYMin meet" viewBox="0 0 15 15"><a xlink:href="class_b3_d_c__coll__graph_org.svg" id="arrow_out" target="_base" transform="scale(.3)">
+<path fill="none" stroke="#63b8ff" d="M603.9-611.54c-5.07 34.96-17.22 96.61-43.78 142.54-36.46 63.09-93.23 121.65-142.3 165.42"/>
+<path fill="none" stroke="#63b8ff" d="m417.8-303.56-7.15.97-1.85 6.97 7.15-.97z"/>
+</a><text xml:space="preserve" x="603.58" y="-527.55" fill="gray" font-family="Consolas" font-size="11">#theta</text></g></g></svg><g id="navigator" fill="#404254"><path fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width=".5" d="M0 0h60v60H0z"/><use xlink:href="#zoomPlus" id="zoomplus" x="17" y="9" onmousedown="handleZoom(evt,'in')"/><use xlink:href="#zoomMin" id="zoomminus" x="42" y="9" onmousedown="handleZoom(evt,'out')"/><use xlink:href="#resetDef" id="reset" x="30" y="36" onmousedown="handleReset()"/><use xlink:href="#arrowUp" id="arrowup" x="0" y="0" onmousedown="handlePan(0,-1)"/><use xlink:href="#arrowRight" id="arrowright" x="0" y="0" onmousedown="handlePan(1,0)"/><use xlink:href="#arrowDown" id="arrowdown" x="0" y="0" onmousedown="handlePan(0,1)"/><use xlink:href="#arrowLeft" id="arrowleft" x="0" y="0" onmousedown="handlePan(-1,0)"/></g><svg height="30" preserveAspectRatio="xMaxYMin meet" viewBox="0 0 15 15"><a xlink:href="class_b3_d_c__coll__graph_org.svg" id="arrow_out" target="_base" transform="scale(.3)">
    <rect id="button" width="38" height="38" x="6" y="6" fill="#f2f5e9" fill-opacity=".5" stroke="#606060" stroke-width="1" rx="5" ry="5"/>
    <path id="arrow" d="M11.5 31.437c.44-11.34 10.543-20.114 20.659-9.458l4.91-4.733.02 14.754-14.929-.022 4.838-4.838c-8.47-8.876-13.706-1.91-15.498 4.297" style="fill:#404040"/>
   </a></svg><script type="application/ecmascript"><![CDATA[

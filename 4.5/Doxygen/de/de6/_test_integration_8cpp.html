@@ -104,6 +104,7 @@ $(function(){initNavTree('de/de6/_test_integration_8cpp.html','../../',''); });
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../d1/d62/_catch_header_8h_source.html">CatchHeader.h</a>&quot;</code><br />
 <code>#include &lt;<a class="el" href="../../d7/dab/_integration_plan_8h_source.html">Toolbox/IntegrationPlan.h</a>&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for TestIntegration.cpp:</div>
 <div class="dyncontent">
@@ -112,16 +113,22 @@ Include dependency graph for TestIntegration.cpp:</div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a9c28e3586bf6fe9827db5fb79ce2e345" id="r_a9c28e3586bf6fe9827db5fb79ce2e345"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c28e3586bf6fe9827db5fb79ce2e345">TEST_CASE</a> (&quot;Integration Plan Data Access&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 <tr class="memitem:a5bb697d7bdda1e1428d3d9dfe6633087" id="r_a5bb697d7bdda1e1428d3d9dfe6633087"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5bb697d7bdda1e1428d3d9dfe6633087">TEST_CASE</a> (&quot;Radau Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 <tr class="memitem:ab9f9f9e290353237ad93b45f5a931048" id="r_ab9f9f9e290353237ad93b45f5a931048"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9f9f9e290353237ad93b45f5a931048">TEST_CASE</a> (&quot;Lobatto Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 <tr class="memitem:a52f56bb81090f037aea06dee20cbdcbf" id="r_a52f56bb81090f037aea06dee20cbdcbf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52f56bb81090f037aea06dee20cbdcbf">TEST_CASE</a> (&quot;Gauss Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 <tr class="memitem:a716c1b97d3113bd48c2b0f73efccb838" id="r_a716c1b97d3113bd48c2b0f73efccb838"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a716c1b97d3113bd48c2b0f73efccb838">TEST_CASE</a> (&quot;Chebyshev Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 <tr class="memitem:a7c603234b737bbbff4231cb1d1ec85e6" id="r_a7c603234b737bbbff4231cb1d1ec85e6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c603234b737bbbff4231cb1d1ec85e6">TEST_CASE</a> (&quot;Hermite Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 <tr class="memitem:afb6273ca976a724da1643f6185d56396" id="r_afb6273ca976a724da1643f6185d56396"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb6273ca976a724da1643f6185d56396">TEST_CASE</a> (&quot;Laguerre Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
+<tr class="memitem:a0a03461faa93fc755142fa8704d98552" id="r_a0a03461faa93fc755142fa8704d98552"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a03461faa93fc755142fa8704d98552">TEST_CASE</a> (&quot;Irons Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
+<tr class="memitem:a27ec7b2aeba24b2d435167d9c82f5754" id="r_a27ec7b2aeba24b2d435167d9c82f5754"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a27ec7b2aeba24b2d435167d9c82f5754">TEST_CASE</a> (&quot;Triangle Integration Plan&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
+<tr class="memitem:a971e4bd59e7e4fe9d44877d4c8eba4da" id="r_a971e4bd59e7e4fe9d44877d4c8eba4da"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a971e4bd59e7e4fe9d44877d4c8eba4da">TEST_CASE</a> (&quot;Tensor Product Integration Plans&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
+<tr class="memitem:a003da346da973944f08abf78e97d73b2" id="r_a003da346da973944f08abf78e97d73b2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a003da346da973944f08abf78e97d73b2">TEST_CASE</a> (&quot;Integration Plan <a class="el" href="../../da/d46/group___utility.html#ga62868cc7ddcd4a6713e97d9df5d74e79">Order</a> Clamping&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
+<tr class="memitem:a4b97c152009dd75d73be31ca56f40265" id="r_a4b97c152009dd75d73be31ca56f40265"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b97c152009dd75d73be31ca56f40265">TEST_CASE</a> (&quot;Invalid Integration Plans&quot;, &quot;[Utility][Utility.Integration]&quot;)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a716c1b97d3113bd48c2b0f73efccb838" name="a716c1b97d3113bd48c2b0f73efccb838"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a716c1b97d3113bd48c2b0f73efccb838">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a716c1b97d3113bd48c2b0f73efccb838">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[1/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -138,11 +145,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../de/de6/_test_integration_8cpp_a716c1b97d3113bd48c2b0f73efccb838_cgraph.svg" width="390" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
 <a id="a52f56bb81090f037aea06dee20cbdcbf" name="a52f56bb81090f037aea06dee20cbdcbf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a52f56bb81090f037aea06dee20cbdcbf">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a52f56bb81090f037aea06dee20cbdcbf">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[2/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -163,7 +175,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a7c603234b737bbbff4231cb1d1ec85e6" name="a7c603234b737bbbff4231cb1d1ec85e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c603234b737bbbff4231cb1d1ec85e6">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c603234b737bbbff4231cb1d1ec85e6">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[3/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -183,8 +195,97 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a9c28e3586bf6fe9827db5fb79ce2e345" name="a9c28e3586bf6fe9827db5fb79ce2e345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c28e3586bf6fe9827db5fb79ce2e345">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[4/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Integration Plan Data Access&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Integration]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../de/de6/_test_integration_8cpp_a9c28e3586bf6fe9827db5fb79ce2e345_cgraph.svg" width="390" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a003da346da973944f08abf78e97d73b2" name="a003da346da973944f08abf78e97d73b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a003da346da973944f08abf78e97d73b2">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[5/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Integration Plan <a class="el" href="../../da/d46/group___utility.html#ga62868cc7ddcd4a6713e97d9df5d74e79">Order</a> Clamping&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Integration]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4b97c152009dd75d73be31ca56f40265" name="a4b97c152009dd75d73be31ca56f40265"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b97c152009dd75d73be31ca56f40265">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[6/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Invalid Integration Plans&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Integration]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0a03461faa93fc755142fa8704d98552" name="a0a03461faa93fc755142fa8704d98552"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a03461faa93fc755142fa8704d98552">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[7/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Irons Integration Plan&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Integration]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="afb6273ca976a724da1643f6185d56396" name="afb6273ca976a724da1643f6185d56396"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afb6273ca976a724da1643f6185d56396">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afb6273ca976a724da1643f6185d56396">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[8/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -205,7 +306,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ab9f9f9e290353237ad93b45f5a931048" name="ab9f9f9e290353237ad93b45f5a931048"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab9f9f9e290353237ad93b45f5a931048">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9f9f9e290353237ad93b45f5a931048">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[9/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -226,7 +327,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a5bb697d7bdda1e1428d3d9dfe6633087" name="a5bb697d7bdda1e1428d3d9dfe6633087"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5bb697d7bdda1e1428d3d9dfe6633087">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bb697d7bdda1e1428d3d9dfe6633087">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[10/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -235,6 +336,48 @@ Functions</h2></td></tr>
           <td class="memname">TEST_CASE </td>
           <td>(</td>
           <td class="paramtype">&quot;Radau Integration Plan&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Integration]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a971e4bd59e7e4fe9d44877d4c8eba4da" name="a971e4bd59e7e4fe9d44877d4c8eba4da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a971e4bd59e7e4fe9d44877d4c8eba4da">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[11/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Tensor Product Integration Plans&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">&quot;&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>[Utility][Utility.Integration]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a27ec7b2aeba24b2d435167d9c82f5754" name="a27ec7b2aeba24b2d435167d9c82f5754"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27ec7b2aeba24b2d435167d9c82f5754">&#9670;&#160;</a></span>TEST_CASE() <span class="overload">[12/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_CASE </td>
+          <td>(</td>
+          <td class="paramtype">&quot;Triangle Integration Plan&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

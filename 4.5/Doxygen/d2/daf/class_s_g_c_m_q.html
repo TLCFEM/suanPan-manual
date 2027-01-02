@@ -253,9 +253,9 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:aea77ce20527c3d05e55db130ea1b5956" id="r_aea77ce20527c3d05e55db130ea1b5956"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/d31/class_integration_plan.html">IntegrationPlan</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea77ce20527c3d05e55db130ea1b5956">integration_plan</a> () const</td></tr>
 <tr class="memitem:aae2729beb5f5268f2b5e9820ffdf0acb" id="r_aae2729beb5f5268f2b5e9820ffdf0acb"><td class="memItemLeft" align="right" valign="top">vec&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae2729beb5f5268f2b5e9820ffdf0acb">form_diff_coor</a> (const mat &amp;) const</td></tr>
-<tr class="memitem:a1dcd5e440f1795282f35f91bca1009c6" id="r_a1dcd5e440f1795282f35f91bca1009c6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1dcd5e440f1795282f35f91bca1009c6">form_mass</a> (<a class="el" href="../../df/de6/classdouble.html">double</a>, const mat &amp;, const mat &amp;)</td></tr>
-<tr class="memitem:a1481740e74df9714993cc48887df5c1d" id="r_a1481740e74df9714993cc48887df5c1d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1481740e74df9714993cc48887df5c1d">form_body_force</a> (const mat &amp;, const mat &amp;)</td></tr>
+<tr class="memitem:a9328287244480088c39a81bf68fdbedd" id="r_a9328287244480088c39a81bf68fdbedd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9328287244480088c39a81bf68fdbedd">form_mass_and_body_force</a> (<a class="el" href="../../df/de6/classdouble.html">double</a>, const mat &amp;, const mat &amp;)</td></tr>
 <tr class="inherit_header pro_methods_class_element"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_class_element')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="../../d5/d50/class_element.html">Element</a></td></tr>
 <tr class="memitem:ad99e1a477b4474c4995b99a088306121 inherit pro_methods_class_element" id="r_ad99e1a477b4474c4995b99a088306121"><td class="memItemLeft" align="right" valign="top">vec&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d50/class_element.html#ad99e1a477b4474c4995b99a088306121">get_node_incre_resistance</a> () const override</td></tr>
 <tr class="memitem:ac4302bed70824af9ba335ffbde604a11 inherit pro_methods_class_element" id="r_ac4302bed70824af9ba335ffbde604a11"><td class="memItemLeft" align="right" valign="top">vec&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d50/class_element.html#ac4302bed70824af9ba335ffbde604a11">get_node_trial_resistance</a> () const override</td></tr>
@@ -479,6 +479,11 @@ Here is the call graph for this function:</div>
 
 <p>Implements <a class="el" href="../../d5/d50/class_element.html#ab850846dc96ea6cd7c738fba35d29374">Element</a>.</p>
 <div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a9662c2baafda22210e17b90b183490b7_cgraph.svg" width="480" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a9662c2baafda22210e17b90b183490b7_icgraph.svg" width="435" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
@@ -510,6 +515,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../d5/d50/class_element.html#ae6ed68a69a1f746d1cb40fc0e6499d31">Element</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_ab7abbefbdae63556c445d60ddbc6280e_cgraph.svg" width="498" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -554,46 +564,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_aed3cc5c6ed4e6c7007d910deea45af0c_icgraph.svg" width="100%" height="370"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-
-</div>
-</div>
-<a id="a1481740e74df9714993cc48887df5c1d" name="a1481740e74df9714993cc48887df5c1d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1481740e74df9714993cc48887df5c1d">&#9670;&#160;</a></span>form_body_force()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void SGCMQ::form_body_force </td>
-          <td>(</td>
-          <td class="paramtype">const mat &amp;</td>          <td class="paramname"><span class="paramname"><em>ele_coor</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const mat &amp;</td>          <td class="paramname"><span class="paramname"><em>diff_coor</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a1481740e74df9714993cc48887df5c1d_cgraph.svg" width="100%" height="527"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a1481740e74df9714993cc48887df5c1d_icgraph.svg" width="452" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_aed3cc5c6ed4e6c7007d910deea45af0c_icgraph.svg" width="435" height="58"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -628,8 +599,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a1dcd5e440f1795282f35f91bca1009c6" name="a1dcd5e440f1795282f35f91bca1009c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1dcd5e440f1795282f35f91bca1009c6">&#9670;&#160;</a></span>form_mass()</h2>
+<a id="a9328287244480088c39a81bf68fdbedd" name="a9328287244480088c39a81bf68fdbedd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9328287244480088c39a81bf68fdbedd">&#9670;&#160;</a></span>form_mass_and_body_force()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -638,9 +609,9 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void SGCMQ::form_mass </td>
+          <td class="memname">void SGCMQ::form_mass_and_body_force </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="../../df/de6/classdouble.html">double</a></td>          <td class="paramname"><span class="paramname"><em>t_density</em></span>, </td>
+          <td class="paramtype"><a class="el" href="../../df/de6/classdouble.html">double</a></td>          <td class="paramname"><span class="paramname"><em>density</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -660,14 +631,9 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a1dcd5e440f1795282f35f91bca1009c6_cgraph.svg" width="435" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a1dcd5e440f1795282f35f91bca1009c6_icgraph.svg" width="399" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a9328287244480088c39a81bf68fdbedd_icgraph.svg" width="435" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -700,6 +666,36 @@ Here is the caller graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a1e825b476464981e70daf3aa2c1dedc7_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aea77ce20527c3d05e55db130ea1b5956" name="aea77ce20527c3d05e55db130ea1b5956"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea77ce20527c3d05e55db130ea1b5956">&#9670;&#160;</a></span>integration_plan()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dd/d31/class_integration_plan.html">IntegrationPlan</a> SGCMQ::integration_plan </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_aea77ce20527c3d05e55db130ea1b5956_icgraph.svg" width="462" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -763,7 +759,12 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_ab6d9dced01ca6c674a2ac859b89b7782_cgraph.svg" width="380" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_ab6d9dced01ca6c674a2ac859b89b7782_cgraph.svg" width="666" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_ab6d9dced01ca6c674a2ac859b89b7782_icgraph.svg" width="327" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -792,6 +793,11 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="../../d5/d50/class_element.html#a95c85b30884b33b2d1c804fc69ddddda">Element</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/daf/class_s_g_c_m_q_a1e7a4f1d16e4e306eb20a8f829cf2c3c_cgraph.svg" width="480" height="40"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">

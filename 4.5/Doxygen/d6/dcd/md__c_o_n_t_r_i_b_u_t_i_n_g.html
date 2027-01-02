@@ -112,6 +112,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li>Coding style</li>
 <li>Discouraged styles</li>
 <li>Project layout</li>
+<li>Changelog</li>
 <li>Release procedure</li>
 </ul>
 <h2>Before you contribute</h2>
@@ -304,6 +305,18 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <li><span class="tt">Solver/</span>, <span class="tt">Converger/</span>, <span class="tt">Constraint/</span>, <span class="tt">Element/</span>, <span class="tt">Material/</span>, <span class="tt">Section/</span>, <span class="tt">Checker/</span>, <span class="tt">Recorder/</span>, <span class="tt">Toolbox/</span>, <span class="tt">Step/</span>, <span class="tt">Load/</span>, <span class="tt">Database/</span> — core modules grouped by functionality.</li>
 </ul>
 <p>When contributing, add or modify code in the appropriate module directory, update <span class="tt">CMakeLists.txt</span> as needed, and include tests or example models that demonstrate the behaviour. For large changes, open an issue first to discuss the design.</p>
+<h2>Changelog</h2>
+<p><span class="tt"><a class="el" href="../../da/d00/_c_h_a_n_g_e_l_o_g_8md.html">CHANGELOG.md</a></span> is written for users. It has one section per release, newest first, with a numbered list of entries and links to the relevant pull requests.</p>
+<p>Include only changes a user can notice:</p>
+<ul>
+<li>new model objects, commands, options, solvers and integrations;</li>
+<li>breaking changes to input syntax or behaviour, marked <span class="tt">(**breaking**)</span> at the start of the entry;</li>
+<li>fixes that change analysis results or resolve crashes for supported inputs;</li>
+<li>notable dependency updates and new platform or packaging support.</li>
+</ul>
+<p>Leave out internal work: refactoring, code cleanups, test-only changes, logging or naming changes, and CI or build tweaks that do not affect users.</p>
+<p>Keep each entry to one line in imperative mood ("add ...", "fix ...", "improve ..."), use backticks for commands, tokens and object names, and group related changes into a single entry instead of listing every commit or small fix.</p>
+<p>While the release is unreleased, revise the section as a whole: rewrite, merge or remove entries so that it reads as a summary of user-facing changes rather than a commit log.</p>
 <h2>Release procedure</h2>
 <p>The release procedure is for maintainers. It assumes write access to the code repository, the documentation repository, the Fedora rpkg/COPR project, the Snapcraft project and the Flathub repository.</p>
 <p>Release tags in the code repository use the form <span class="tt">suanPan-vX.Y.Z</span>. Documentation tags use the version without the prefix, for example <span class="tt">4.3.1</span>.</p>
@@ -311,7 +324,7 @@ $(function(){initNavTree('d6/dcd/md__c_o_n_t_r_i_b_u_t_i_n_g.html','../../','');
 <p>Run the version script from the repository root:</p>
 <div class="fragment"><div class="line">./Script/Version.sh 4 3 2</div>
 </div><!-- fragment --><p>Then edit <span class="tt">CITATION.cff</span> and set <span class="tt">date-released</span> to the release date. Confirm that <span class="tt">version</span> in <span class="tt">CITATION.cff</span> matches the new version.</p>
-<p>Add a new section at the top of <span class="tt"><a class="el" href="../../da/d00/_c_h_a_n_g_e_l_o_g_8md.html">CHANGELOG.md</a></span> for the release. Describe user-visible changes, fixes and breaking changes, and link the relevant pull requests. Commit these changes on <span class="tt">dev</span>.</p>
+<p>Add a new section at the top of <span class="tt"><a class="el" href="../../da/d00/_c_h_a_n_g_e_l_o_g_8md.html">CHANGELOG.md</a></span> for the release. Follow the changelog rules: describe only major, user-aware changes and fixes, mark breaking changes, and link the relevant pull requests. Commit these changes on <span class="tt">dev</span>.</p>
 <p><span class="tt">Script/Version.sh</span> updates the version in the build files, packaging files and CI workflows. Review the diff to make sure every version reference is consistent.</p>
 <h3>2. Merge the release to <span class="tt">master</span></h3>
 <p>Open a pull request from <span class="tt">dev</span> to <span class="tt">master</span> and merge it after CI passes. Merging to <span class="tt">master</span> triggers the <span class="tt">Build: Stable</span> CI/CD workflow.</p>

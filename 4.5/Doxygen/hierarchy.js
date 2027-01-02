@@ -922,12 +922,7 @@ var hierarchy =
     [ "suanpan::damping::rayleigh", "d0/db7/structsuanpan_1_1damping_1_1rayleigh.html", null ],
     [ "ResourceHolder&lt; T &gt;", "de/d24/class_resource_holder.html", null ],
     [ "DataYLD0418P::Saturation", "d9/d66/struct_data_y_l_d0418_p_1_1_saturation.html", null ],
-    [ "DKT3::IntegrationPoint::SectionIntegrationPoint", "d0/d8c/struct_d_k_t3_1_1_integration_point_1_1_section_integration_point.html", null ],
-    [ "DKT4::IntegrationPoint::SectionIntegrationPoint", "dd/df1/struct_d_k_t4_1_1_integration_point_1_1_section_integration_point.html", null ],
-    [ "DKTS3::IntegrationPoint::SectionIntegrationPoint", "da/da4/struct_d_k_t_s3_1_1_integration_point_1_1_section_integration_point.html", null ],
-    [ "Mindlin::IntegrationPoint::SectionIntegrationPoint", "d5/d67/struct_mindlin_1_1_integration_point_1_1_section_integration_point.html", null ],
-    [ "S4::IntegrationPoint::SectionIntegrationPoint", "df/d96/struct_s4_1_1_integration_point_1_1_section_integration_point.html", null ],
-    [ "SGCMS::IntegrationPoint::SectionIntegrationPoint", "df/dfd/struct_s_g_c_m_s_1_1_integration_point_1_1_section_integration_point.html", null ],
+    [ "suanpan::element::SectionIntegrationPoint", "d0/df5/structsuanpan_1_1element_1_1_section_integration_point.html", null ],
     [ "SectionShellData", "d6/d2d/struct_section_shell_data.html", [
       [ "SectionShell", "d6/d85/class_section_shell.html", [
         [ "SectionShell::Cloneable< Derived, SectionShell >", "db/d98/class_section_shell_1_1_cloneable.html", [

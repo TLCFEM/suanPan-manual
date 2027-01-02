@@ -16,6 +16,9 @@ var annotated_dup =
           [ "pack&lt; float &gt;", "d0/d44/structsuanpan_1_1detail_1_1magma_1_1pack_3_01float_01_4.html", "d0/d44/structsuanpan_1_1detail_1_1magma_1_1pack_3_01float_01_4" ]
         ] ]
       ] ],
+      [ "element", "de/d34/namespacesuanpan_1_1element.html", [
+        [ "SectionIntegrationPoint", "d0/df5/structsuanpan_1_1element_1_1_section_integration_point.html", "d0/df5/structsuanpan_1_1element_1_1_section_integration_point" ]
+      ] ],
       [ "mass", "df/d90/namespacesuanpan_1_1mass.html", [
         [ "lumped_simple", "d0/d67/structsuanpan_1_1mass_1_1lumped__simple.html", null ],
         [ "lumped_scale", "d8/db4/structsuanpan_1_1mass_1_1lumped__scale.html", null ]

@@ -21,7 +21,7 @@ var group___membrane =
       [ "update_status", "d8/d0a/class_c_a_x4.html#a425b89d37140b0b07e1c5211a1b031be", null ]
     ] ],
     [ "CAX8", "d3/d72/class_c_a_x8.html", [
-      [ "CAX8", "d3/d72/class_c_a_x8.html#ac2f4ad724a0dd34a8f0dcbfb5fa31391", null ],
+      [ "CAX8", "d3/d72/class_c_a_x8.html#aafc95aebbbccd4680d1ca0e31b843ccd", null ],
       [ "clear_status", "d3/d72/class_c_a_x8.html#aa52750bb56b3acc17e34d9d046118a7b", null ],
       [ "commit_status", "d3/d72/class_c_a_x8.html#aaa7234e8a375f707e16435fbe79f0c50", null ],
       [ "initialize", "d3/d72/class_c_a_x8.html#ac57d0a220e88f2d292de721d50222061", null ],
@@ -129,10 +129,10 @@ var group___membrane =
       [ "clear_status", "d2/daf/class_s_g_c_m_q.html#a9662c2baafda22210e17b90b183490b7", null ],
       [ "commit_status", "d2/daf/class_s_g_c_m_q.html#ab7abbefbdae63556c445d60ddbc6280e", null ],
       [ "compute_shape_function", "d2/daf/class_s_g_c_m_q.html#aed3cc5c6ed4e6c7007d910deea45af0c", null ],
-      [ "form_body_force", "d2/daf/class_s_g_c_m_q.html#a1481740e74df9714993cc48887df5c1d", null ],
       [ "form_diff_coor", "d2/daf/class_s_g_c_m_q.html#aae2729beb5f5268f2b5e9820ffdf0acb", null ],
-      [ "form_mass", "d2/daf/class_s_g_c_m_q.html#a1dcd5e440f1795282f35f91bca1009c6", null ],
+      [ "form_mass_and_body_force", "d2/daf/class_s_g_c_m_q.html#a9328287244480088c39a81bf68fdbedd", null ],
       [ "initialize", "d2/daf/class_s_g_c_m_q.html#a1e825b476464981e70daf3aa2c1dedc7", null ],
+      [ "integration_plan", "d2/daf/class_s_g_c_m_q.html#aea77ce20527c3d05e55db130ea1b5956", null ],
       [ "print", "d2/daf/class_s_g_c_m_q.html#a4bf7184302bce10326412fbaea6ae8c3", null ],
       [ "record", "d2/daf/class_s_g_c_m_q.html#ab6d9dced01ca6c674a2ac859b89b7782", null ],
       [ "reset_status", "d2/daf/class_s_g_c_m_q.html#a1e7a4f1d16e4e306eb20a8f829cf2c3c", null ],

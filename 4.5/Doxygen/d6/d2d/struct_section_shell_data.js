@@ -8,7 +8,6 @@ var struct_section_shell_data =
     [ "current_plate_strain", "d6/d2d/struct_section_shell_data.html#a577e145721d1bf21d311014363b9a80f", null ],
     [ "current_plate_strain_rate", "d6/d2d/struct_section_shell_data.html#ac7c62475eebf4afb098356def5a8b2ec", null ],
     [ "current_plate_stress", "d6/d2d/struct_section_shell_data.html#a98ee435cc490939575a3587a5f30b32d", null ],
-    [ "eccentricity", "d6/d2d/struct_section_shell_data.html#a6a338e53455254a37917c2af577d375f", null ],
     [ "initial_membrane_stiffness", "d6/d2d/struct_section_shell_data.html#a99143a19ad85c31b47cef6d103e0d32f", null ],
     [ "initial_plate_stiffness", "d6/d2d/struct_section_shell_data.html#a4293ad3ac32b6b4445d75f085e2b7429", null ],
     [ "material_tag", "d6/d2d/struct_section_shell_data.html#a18daaf10d428f90ef55a25ea732d6a6e", null ],

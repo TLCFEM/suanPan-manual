@@ -1,6 +1,7 @@
 var class_shell_base =
 [
     [ "direction_cosine", "d7/d11/class_shell_base.html#a40b3034fd8c6713dc066bb2f5671d256", null ],
+    [ "form_quad_mass_and_body_force", "d7/d11/class_shell_base.html#adbc2f3ccbdab2a0e65f873c929bac487", null ],
     [ "get_local_coordinate", "d7/d11/class_shell_base.html#a9ab75105a1e00aa67515fcc9f899cbf5", null ],
     [ "MaterialElement2D", "d7/d11/class_shell_base.html#a8431e5b4595e0df14e880f882e358dd7", null ],
     [ "transform_body_force_from_local_to_global", "d7/d11/class_shell_base.html#ab58d7135c6b718e4f0107e0477afe189", null ],
