@@ -57,6 +57,8 @@ For arbitrarily large rotations the difference is evaluated robustly via $$\tan\
 The global resistance and consistent tangent follow from $$\mathbf f=\mathbf B_l^\mathrm T\mathbf f_l$$ and $$\mathbf K=\mathbf B_l^\mathrm T\mathbf K_l\mathbf B_l+\sum_i f_{l,i}\,\partial^2\Theta_i/\partial\mathbf v^2$$, where $$\mathbf B_l$$ maps global nodal displacements to local deformations and the second term is the geometric stiffness contribution.
 The two- and three-dimensional corotational transformations in suanPan follow Crisfield's work with the modifications of de Souza, as summarised on the [`Orientation`](Orientation.md) page.
 The mass matrix is deliberately not corotated, so it remains constant during the analysis.
+The section-based beams [`B21`](B21.md), [`B21E`](B21E.md), [`B21H`](B21H.md), [`B31`](B31.md), [`F21`](F21.md), [`F21H`](F21H.md), [`F31`](F31.md), [`NMB21`](NMB21.md), [`NMB21E`](NMB21E.md) and [`NMB31`](NMB31.md) form a consistent mass matrix from the positive section linear density; [`EB21`](EB21.md) uses material density times area instead.
+No beam element assembles a body-force vector, and [`B31OS`](B31OS.md) and [`EB31OS`](EB31OS.md) provide no effective mass matrix.
 
 !!! warning "implementation limitation"
     Because the mass matrix is not transformed with the corotational frame, the formulation is not energy preserving for large rotations and is mainly intended for earthquake-engineering applications.

@@ -4,6 +4,7 @@ Multipoint Constraint Implemented As Element
 
 * Number of Nodes: varies
 * Number of DoFs: varies
+* Does Not Support Body Force
 
 ## Background
 
@@ -68,3 +69,5 @@ To tie a node to a line, consider the [`TranslationConnector`](TranslationConnec
 The penalty should be large relative to the stiffness of the connected structure but not so large that the global matrix loses conditioning.
 Because the tangent is rank one, a `Tie` element adds only one constrained mode and does not change the rank of the remaining system.
 Setting the right-hand side to zero gives a homogeneous constraint, which is the usual choice for connecting coincident nodes.
+
+The element assembles neither mass nor body force.

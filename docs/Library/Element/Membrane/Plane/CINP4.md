@@ -5,6 +5,7 @@ Bilinear Infinite Quadrilateral
 * Number of Nodes: 4
 * Number of DoFs: 2 (Translation, Translation)
 * DoF Label: U1, U2
+* Does Not Support Body Force
 
 ## Background
 
@@ -23,7 +24,7 @@ The stiffness integral over the semi-infinite domain is evaluated on the finite 
 A $$2\times2$$ Gauss rule in the parent domain is used, and the thickness is applied as in [`CP4`](CP4.md).
 
 !!! warning "implementation limitation"
-    The element assembles only a static stiffness and has no mass or damping matrix.
+    The element assembles only a static stiffness and has no mass, damping or body-force vector.
     It is therefore restricted to static and quasi-static unbounded-domain problems, as in the reference paper, and cannot absorb outgoing waves in a dynamic analysis.
 
 ## References

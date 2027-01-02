@@ -7,7 +7,7 @@ Pian-Sumihara Quadrilateral Element
 * DoF Label: U1, U2
 * Supports Body Force
 * Integration Scheme: 2nd Order Gauss
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 
 ![encoding](../../PIC/Q4.svg)
 

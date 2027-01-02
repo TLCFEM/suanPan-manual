@@ -5,6 +5,8 @@ Elastic 3D Beam With Open Section
 * Number of Nodes: 2
 * Number of DoFs: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, WARPING)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3, WARP
+* Does Not Support Mass
+* Does Not Support Body Force
 
 ## Theory
 
@@ -41,3 +43,4 @@ element EB31OS (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) [12]
 3. The seven property values in arguments `(4)` to `(10)` are $$E$$, $$G$$, $$A$$, $$I_z$$, $$I_y$$, $$J$$ and $$I_w$$, and they must be given in a consistent unit system.
 4. During initialisation the element rejects an orientation whose type is not `B3DOS` or whose nonlinear-geometry flag disagrees with argument `[12]`.
 5. See [`B31OS`](B31OS.md) for the section-based inelastic version and the [Beam Element Overview](Beam.md) for the meaning of the local deformations.
+6. The element does not initialize a mass matrix and assembles no body-force vector.

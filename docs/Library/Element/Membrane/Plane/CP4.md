@@ -7,7 +7,7 @@ Bilinear Quadrilateral
 * DoF Label: U1, U2
 * Integration Scheme: 2nd Order Gaussian (Full) or 1st Order Gaussian (Reduced)
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 
 ![encoding](../../PIC/Q4.svg)
 
@@ -33,6 +33,7 @@ N_{1,y}&N_{1,x}&N_{2,y}&N_{2,x}&N_{3,y}&N_{3,x}&N_{4,y}&N_{4,x}
 $$
 
 The stiffness and internal force are assembled as $$\mathbf K^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q$$ and $$\mathbf f^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf\sigma_q$$.
+The consistent mass matrix and body force always use the $$2\times2$$ Gauss rule, including when the stiffness uses the reduced one-point scheme.
 
 Full integration uses a $$2\times2$$ Gauss rule, which is exact for the bilinear stiffness of a parallelogram.
 Reduced integration uses one point at the element centre, where the strain sampled is the mean strain of the element.
@@ -77,6 +78,7 @@ element CP4 (1) (2...5) (6) [7] [8] [9] [10]
     The class documentation mentions CPS4, CPE4, CPS4R and CPE4R, but the element parser registers only the tokens `CP4` and `CP4R`.
 
 * The full integration scheme uses 2-by-2 Gaussian scheme and the reduced integration uses a single integration point at the center of the element.
+* The consistent mass matrix and body force always use the full 2-by-2 Gauss rule for both stiffness schemes.
 * The reduced integration scheme also imports anti-hourglassing technique.
 * The thickness `(7)` is ignored and forced to unity when the material uses plane strain.
 * The characteristic length used by nonlocal or damage materials is $$\sqrt{A}$$, with $$A$$ the element area computed by the shoelace formula.

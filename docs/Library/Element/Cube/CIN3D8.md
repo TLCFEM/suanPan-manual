@@ -5,6 +5,7 @@ Linear Infinite Cube/Brick
 * Number of Nodes: 8
 * Number of DoFs: 3 (All Translation)
 * DoF Label: U1, U2, U3
+* Does Not Support Body Force
 
 ## Theory
 

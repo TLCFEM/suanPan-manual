@@ -36,6 +36,7 @@ Because the damping is defined at element level, each element can record its own
 This differs from [`RayleighNewmark`](../../Integrator/Implicit/Newmark/RayleighNewmark.md), which applies Rayleigh damping after global assembly; with that global model the dissipated energy can only be recovered from global quantities, as discussed in [`Recorder`](../../Recorder/Recorder.md).
 
 1. The same value $$\mu$$ is placed on every diagonal entry, so the parameter has units of force per velocity and is not scaled by element size.
-2. If no element tag is given, the modifier applies to all active elements in the domain.
+   The modifier sets `trial_viscous` to $$\mu\mathbf I_n$$ and `trial_damping_force` to $$\mu\dot{\mathbf u}_e$$.
+2. If no element tag is given, the modifier applies to all local elements in the domain; explicitly listed elements are included only if they are active and local.
 3. Elements that disable viscous modification, such as [`Damper01`](../Special/Damper01.md), are skipped and keep their own material damping.
 4. For frequency-dependent damping use [`ElementalLee`](ElementalLee.md) or [`ElementalNonviscous`](ElementalNonviscous.md) instead.

@@ -2,6 +2,8 @@
 
 Maxwell Model
 
+* Does Not Support Body Force
+
 The `Damper02` and `Damper04` are Maxwell models that use **displacement** and **velocity** as inputs, that is, element length is not used to compute strain or strain rate.
 
 ## References
@@ -41,7 +43,7 @@ Eliminating $$\epsilon_d$$ gives a scalar evolution equation for the internal sp
 The implementation uses the Newton--Raphson based state-determination algorithm of Chang and Lee, so the spring may be a rate-independent nonlinear model and the dashpot coefficient may depend on both displacement and velocity.
 
 The element projects the end displacements and velocities onto the initial axis $$\mathbf c$$ and passes $$u=\mathbf c\cdot(\mathbf u_j-\mathbf u_i)$$ and $$v=\mathbf c\cdot(\mathbf v_j-\mathbf v_i)$$ to the Maxwell material, so the element length is again not used.
-With $$\beta$$ the local time-integration parameter and $$\Delta t$$ the time increment, the factor $$\beta\Delta t$$ controls how the spring strain is interpolated over the increment; $$\beta=0.5$$ corresponds to a linear spring strain history.
+With $$\beta$$ the local time-integration parameter and $$\Delta t$$ the time increment, the factor $$\beta\Delta t$$ controls how the spring strain is interpolated over the increment; the source takes $$|\beta|$$ and clamps it to $$[0,1]$, with default $$0.5$$.
 The element assembles the resulting force as $$\mathbf R_j=\mathbf c\,N$$, $$\mathbf R_i=-\mathbf R_j$$, and forms both a trial tangent stiffness and a trial damping matrix from the Maxwell material.
 
 !!! info "deviation from theory"
@@ -67,22 +69,20 @@ element Damper04 (1) (2) (3) (4) (5) [6] [7] [8]
 
 ## Remarks
 
-1. Parameter `[7]` indicates whether to stack diverged increments into next iteration.
-   If $$0$$ is assigned, the material returns a failure flag as long as local iteration fails to converge.
-   If $$n>0$$, a maximum $$n$$ increments are allowed to be stacked before exit due to divergence.
-2. The `[8]` parameter controls the local time integration, $$\beta\in[0,1]$$ shall be defined.
-   The default value $$0.5$$ implies a constant acceleration rule for the spring component in the Maxwell model.
+1. Parameter `[7]` is the maximum consecutive local-failure count.
+   With `[7]` equal to $$0$$ or $$1$$, any failed local iteration returns failure immediately.
+   With `[7]=n>1`, the first $$n-1$$ consecutive failures reset the trial state to the converged state and return success, while the $$n$$-th consecutive failure returns failure.
+   A successful local iteration resets the consecutive-failure count.
+2. The `[8]` parameter controls the local time integration.
+   It is stored as $$|\beta|$$ clamped to $$[0,1]$$; the default is $$0.5$$.
 3. The parameter `[6]` selects the local solver, with `true` giving a three-by-three matrix Newton iteration and `false` a scalar iteration; the matrix form is more robust but costs more per iteration.
-4. When `[7]=n>1`, a failed local iteration resets the trial state and is counted against the limit, so up to $$n-1$$ consecutive failures are tolerated before the state determination is declared divergent.
-
-!!! note "developer note"
-    The wording that diverged increments are stacked into the next iteration does not reflect the implementation.
-    On a tolerated local failure the code resets the trial state to the converged state and continues the analysis.
-
-5. Both a tangent stiffness and a damping matrix are returned by the Maxwell material, in contrast to [`Damper01`](Damper01.md) where the spring is optional.
-6. This element sets `modify_viscous` to false, so element damping modifiers such as [`LinearViscosity`](../Modifier/LinearViscosity.md) skip it.
+4. Both a tangent stiffness and a damping matrix are returned by the Maxwell material, in contrast to [`Damper01`](Damper01.md) where the spring is optional.
+5. This element sets `modify_viscous` to false, so element damping modifiers such as [`LinearViscosity`](../Modifier/LinearViscosity.md) skip it.
+6. The element assembles no mass matrix.
 
 ## Variants
 
-`Damper05` is the revised 2D damper: `element Damper05 (1) (2) (3) (4)` takes two nodes and a damper material tag only, unlike `Damper02` it has no spring, delay or beta arguments, and it updates the material from the relative velocity alone.
+`Damper05` is the revised 2D damper: `element Damper05 (1) (2) (3) (4)` takes two nodes and a damper material tag only.
+It is not a Maxwell model: it inherits from `Damper01` rather than `Damper02` and has no spring, delay or beta arguments.
+Its update calls the material with zero displacement and the projected relative velocity alone, and assembles only `trial_viscous_force` and `trial_viscous`; material stress resistance and trial stiffness are not assembled in `update_status()`.
 `Damper06` is the same revised update in 3D, with three translational DoFs per node; see [Damper01](Damper01.md).

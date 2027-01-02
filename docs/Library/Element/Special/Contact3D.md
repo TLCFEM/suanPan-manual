@@ -4,6 +4,7 @@
 
 * Number of DoFs: 3
 * DoF Label: U1, U2, U3
+* Does Not Support Body Force
 
 ## Background
 
@@ -15,9 +16,10 @@ Three consecutive master nodes $$(\mathbf r_i,\mathbf r_j,\mathbf r_k)$$ define 
 For a slave node at $$\mathbf r_s$$, the signed normal gap is
 
 $$
-g=\mathbf n_f\cdot(\mathbf r_s-\mathbf r_i)\le 0.
+g=\mathbf n_f\cdot(\mathbf r_s-\mathbf r_i),
 $$
 
+and the pair is active only when $$g\le\epsilon_{\mathrm{mach}}$$, where $$\epsilon_{\mathrm{mach}}$$ is `datum::eps` (approximately $$2.22\times10^{-16}$$).
 The projection is accepted only when it falls inside the triangle, which the implementation tests with three edge-based quantities $$h_i$$, $$h_j$$ and $$h_k$$ formed from the edge normals.
 If any $$h$$ is positive, the closest point lies outside the facet and the pair is skipped.
 The nodal weights are the barycentric coordinates $$n_i=h_i/A_f$$, $$n_j=h_j/A_f$$ and $$n_k=h_k/A_f$$.
@@ -30,7 +32,7 @@ $$
 \mathbf F_k=\alpha\,n_k\,g\,\mathbf n_f.
 $$
 
-The consistent tangent contains the derivatives of $$\mathbf n_f$$ with respect to all three master nodes as well as the derivatives of the barycentric weights.
+The consistent tangent contains the derivatives of $$\mathbf n_f$$ with respect to all three master nodes as well as the derivatives of the barycentric weights and edge-normal projection quantities; it is generally not symmetric.
 All facets and slave positions are updated from the current trial configuration before the contact check.
 
 !!! warning "implementation limitation"
@@ -63,6 +65,8 @@ element Contact3D (1) (2) (3) [4]
 4. If `[4]` is omitted, the parser uses a default penalty of $$1E6$$.
 5. Master facets are flat triangles and the contact is frictionless, so only a normal penalty force is transferred.
 6. This is a one-pass scheme, hence master nodes can penetrate slave facets; define a second element with the groups swapped to detect that case, as described on the [`Contact2D`](Contact2D.md) page.
+7. The active test uses `pen <= datum::eps`, so a small positive gap within that tolerance is also treated as contact.
+8. The element assembles neither mass nor body force.
 
 ## References
 

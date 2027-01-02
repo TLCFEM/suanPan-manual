@@ -6,7 +6,7 @@ DKT Quadrilateral Plate
 * Number of DoFs: 3 (Translation, Rotation, Rotation)
 * DoF Label: U3, UR1, UR2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ![encoding](../PIC/Q4.svg)
 
@@ -20,11 +20,11 @@ The implementation therefore works with eight sampling points, the four corners 
 
 The curvature matrix has the same form $$\mathbf\kappa=(\beta_{x,x},\,\beta_{y,y},\,\beta_{x,y}+\beta_{y,x})^{\mathsf T}$$, and a fibre at thickness coordinate $$z$$ contributes $$z^2\mathbf B^{\mathsf T}\mathbf D\mathbf B$$ to the stiffness.
 
-The in-plane integration uses 2-by-2 Gauss points, and the thickness integration uses the selected number of Gauss points with a default of three.
+The in-plane integration uses 3-by-3 Gauss points, and the thickness integration uses the selected number of Gauss points with a default of three.
 
 No transverse shear energy is included, so the element is a thin-plate element that is free of shear locking but cannot represent thick-plate shear deformation.
 
-The consistent mass matrix uses the same 2-by-2 in-plane rule as the bending stiffness and contains the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force acts only on the transverse displacement $$U_3$$.
+The consistent mass matrix uses the same 3-by-3 in-plane rule as the bending stiffness and contains the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force uses the same rule and acts only on the transverse displacement $$U_3$$.
 
 !!! info "deviation from theory"
     The discrete Kirchhoff condition is satisfied only at the four edge midpoints and not pointwise.
@@ -53,10 +53,10 @@ element DKT4 (1) (2...5) (6) (7) [8]
     Only the thickness Gauss rule is configurable.
 
 !!! note "developer note"
-    The in-plane rule is fixed.
+    The in-plane 3-by-3 Gauss rule is fixed for stiffness, mass and body force.
 
 * The thickness must be supplied explicitly and sets both the fibre coordinates $$z=\xi t/2$$ and the layer weights.
-* The optional argument controls only the through-thickness Gauss rule; the in-plane 2-by-2 rule is fixed.
+* The optional argument controls only the through-thickness Gauss rule; the in-plane 3-by-3 Gauss rule is fixed.
 * For moderately thick plates use [Mindlin](Mindlin.md), which retains transverse shear deformation with reduced integration to avoid locking.
 
 ## References

@@ -10,6 +10,7 @@ The element defines no stiffness of its own; it contributes a constant diagonal 
 * DoF Label: U1, U2, U3, optionally UR1, UR2, UR3
 * Element Type: DEM
 * Constant Mass Matrix, No Stiffness
+* Does Not Support Body Force
 
 ## Background
 
@@ -17,14 +18,18 @@ The element defines no stiffness of its own; it contributes a constant diagonal 
 It attaches a sphere of radius $$R$$ to one node and carries the elastic modulus, Poisson ratio, damping and mass used by the pairwise DEM contact law.
 The element has no stiffness of its own and contributes $$\mathrm{diag}(m,m,m)$$ or $$\mathrm{diag}(m,m,m,I,I,I)$$ if inertia is supplied.
 
-For a pair with centre distance $$d$$, the overlap $$\delta=R_i+R_j-d$$ activates a frictionless Hertzian force along the line of centres,
+For a pair with centre distance $$d$$ and overlap $$\delta=R_i+R_j-d$$, a contact exists only for $$\delta>0$$.
+With $$\hat{\mathbf r}_{ij}=(\mathbf x_i-\mathbf x_j)/d$$ directed from $$j$$ to $$i$$, relative normal velocity $$v_n=(\mathbf v_i-\mathbf v_j)\cdot\hat{\mathbf r}_{ij}$$ and pair properties $$E^*$$, $$R^*$$, $$\eta^*$$ defined on the [`SphericalParticle2D`](SphericalParticle2D.md) page, the scalar force is
 
 $$
-\mathbf F_i=\left[\dfrac43 E^*\sqrt{R^*\,\delta}\,\delta + \eta^*\dot\delta\right]\hat{\mathbf r}_{ij},
+F_n=c_n\,v_n-k_n\,\delta,\qquad
+k_n=\dfrac43 E^*\sqrt{R^*\,\delta},\qquad
+c_n=k_n\,\eta^* .
 $$
 
-where $$\hat{\mathbf r}_{ij}$$ points from particle $$j$$ to particle $$i$$, $$\dot\delta$$ is the relative normal approach velocity and the pair properties $$E^*$$, $$R^*$$ and $$\eta^*$$ are defined on the [`SphericalParticle2D`](SphericalParticle2D.md) page.
-The equal and opposite force acts on particle $$j$$, and the consistent linearisation supplies tangent stiffness and damping terms for implicit integration.
+The pair contributes $$F_n\hat{\mathbf r}_{ij}$$ to particle $$i$$ and $$-F_n\hat{\mathbf r}_{ij}$$ to particle $$j$, and the interaction returns without contribution when $$\delta\le0$$ or $$F_n>0$$.
+For implicit integration with `full=true`, the consistent tangent supplies stiffness and damping matrix contributions; explicit integration skips them.
+The same source sign convention applies: at zero relative velocity a compressed pair gives $$F_n<0$$, which points opposite to the conventional repulsive Hertz direction.
 Contact is normal only; no tangential spring or friction law is implemented in the current interaction.
 
 !!! warning "implementation limitation"

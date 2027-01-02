@@ -4,6 +4,7 @@
 
 * Number of DoFs: 2
 * DoF Label: U1, U2
+* Does Not Support Body Force
 
 ## Background
 
@@ -20,12 +21,14 @@ $$
 $$
 
 Define $$\mathbf s=\mathbf r_3-\mathbf r_1$$.
-Contact is active only when the penetration and the parametric coordinate satisfy
+Contact is active only when the signed normal distance and the parametric coordinate satisfy
 
 $$
-u=\mathbf s\cdot\mathbf n\le 0,\qquad
-t=\dfrac{\mathbf s\cdot\mathbf l}{\mathbf l\cdot\mathbf l}\in[0,1].
+u=\mathbf s\cdot\mathbf n<\epsilon_{\mathrm{mach}},\qquad
+t=\dfrac{\mathbf s\cdot\mathbf l}{\mathbf l\cdot\mathbf l}\in[0,1],
 $$
+
+where $$\epsilon_{\mathrm{mach}}$$ is `datum::eps` (approximately $$2.22\times10^{-16}$$).
 
 The parameter $$t$$ is the closest-point projection of the slave node onto the segment, and the condition $$0\le t\le 1$$ excludes the extensions beyond the two end nodes.
 
@@ -49,13 +52,14 @@ $$
 
 The distribution $$(1-t):t$$ is the linear interpolation of the contact force to the segment end nodes, which is the classical 2D node-to-segment weighting.
 The tangent stiffness is the consistent linearisation $$\mathbf K_e=-\partial\mathbf F/\partial\mathbf r$$ of the three nodal resistance vectors.
-Because $$\mathbf n$$ depends on the orientation of the segment, its derivative
+Because $$\mathbf n$$ and $$t$$ depend on the segment geometry and the slave position, the tangent retains their derivatives, including
 
 $$
-\dfrac{\partial\mathbf n}{\partial\mathbf l}=\dfrac{1}{l}\left(\mathbf T-\mathbf n\otimes\dfrac{\mathbf l}{l}\right)
+\dfrac{\partial\mathbf n}{\partial\mathbf l}=\dfrac{1}{l}\left(\mathbf T-\mathbf n\otimes\dfrac{\mathbf l}{l}\right),
 $$
 
-is retained, so the tangent remains symmetric and quadratic convergence of the Newton iteration is preserved.
+as well as the derivatives of $$t$$ with respect to the master and slave coordinates.
+The resulting consistent tangent is generally not symmetric, although it is assembled block-by-block from those derivatives.
 A positive $$\alpha$$ gives a repulsive force opposite to $$\mathbf n$$ for $$u<0$$.
 The gap is not enforced exactly: the residual penetration is of order $$1/\alpha$$, so increasing $$\alpha$$ reduces penetration at the cost of conditioning.
 No tangential traction is included, so the contact is frictionless.
@@ -87,7 +91,9 @@ element Contact2D (1) (2) (3) [4]
 6. If `[4]` is omitted, the parser uses a default penalty of $$1E6$$.
 7. The penalty acts only on the normal gap; there is no friction or tangential penalty, and a shear transfer must be modelled with a separate element such as [`Tie`](Tie.md).
 8. Contact detection always uses current trial positions, so geometric nonlinearity is active even when the connected elements use a linear formulation.
-9. For the spatial counterpart based on triangular facets, see [`Contact3D`](Contact3D.md).
+9. The consistent tangent is not generally symmetric because it includes the derivatives of both the normal and the parametric coordinate.
+10. The element assembles neither mass nor body force.
+11. For the spatial counterpart based on triangular facets, see [`Contact3D`](Contact3D.md).
 
 ## References
 

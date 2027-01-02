@@ -44,7 +44,9 @@ Only matrix--vector products are needed, so the cost per step is low and no velo
     The tangent uses only the real part of the summed coefficients.
     The convolution history is advanced with a trapezoidal combination of the current and previous velocities.
 
-The parser requires the coefficients to form conjugate pairs and checks that the kernel decays to zero; a kernel that does not satisfy these conditions is rejected.
+The parser reads repeated four-value groups and performs only two aggregate checks.
+It rejects inputs if the signed sum of all imaginary parts of `m` and `s` exceeds $$10^{-10}$$, or if the squared magnitude $$|\sum_i m_i\exp(-10^8 s_i)|^2>10^{-10}$$.
+It does not validate each conjugate pair individually and does not reject negative imaginary sums within that threshold.
 
 ## Syntax
 
@@ -80,8 +82,9 @@ $$
 
 ## Remarks
 
-1. The four coefficients are supplied in the order real and imaginary parts of $$m_i$$, then real and imaginary parts of $$s_i$$, and this group is repeated for each exponential term.
-2. The imaginary parts must form conjugate pairs, and the kernel must decay to zero, otherwise the parser rejects the modifier.
+1. The four coefficients are supplied in the order real and imaginary parts of $$m_i$$, then real and imaginary parts of $$s_i$$; the parser accepts repeated four-value groups for additional exponential terms.
+2. The parser only checks that the signed sum of the imaginary parts does not exceed $$10^{-10}$$ and that the squared kernel sum $$|\sum_i m_i\exp(-10^8 s_i)|^2$$ does not exceed $$10^{-10}$$; individual conjugate pairing is not strictly enforced.
 3. `ElementalNonviscousGroup` takes an element group tag instead of a single element tag and applies the same kernel to all elements in that group.
-4. Repeated element tags are detected at initialisation and disable the modifier, since each element can carry only one such history.
-5. The modifier applies only in a dynamic analysis and only to elements that permit modification of their nonviscous force and tangent.
+4. During initialisation each targeted element receives a zero history matrix with $$n$$ columns, one per exponential term; if any targeted element already has a nonempty nonviscous history force, the modifier is disabled.
+5. During update, elements failing the viscous-update or modification flags are skipped, and elements whose history column count does not match the number of terms are skipped.
+6. The modifier applies only in a dynamic analysis and only to elements that permit modification of their nonviscous force and tangent.

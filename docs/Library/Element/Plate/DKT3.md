@@ -6,7 +6,7 @@ DKT Triangle Plate
 * Number of DoFs: 3 (Translation, Rotation, Rotation)
 * DoF Label: U3, UR1, UR2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3-Point Triangle Integration
 
 ![encoding](../PIC/T3.svg)
 
@@ -68,7 +68,7 @@ which expresses the midside rotation in terms of the nodal transverse displaceme
 The rotation values at the three corners and three midpoints are then used to fit the polynomial field in $$\{1,x,y,xy,x^2,y^2\}$$, and differentiation yields the curvature matrix $$\mathbf B$$.
 
 The element stiffness is assembled from the three midside integration points and from the selected number of Gauss points through the thickness.
-The consistent mass matrix uses a four-point third-order triangle rule and contains both the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes; the body force acts only on the transverse displacement $$U_3$$.
+The consistent mass matrix and body force use the same three-point midside triangle rule in the plane; the mass matrix contains both the translational mass $$\rho t$$ and the rotary inertia $$\rho t^3/12$$ about the two in-plane axes, while the body force acts only on the transverse displacement $$U_3$$.
 
 ## Syntax
 
@@ -94,7 +94,7 @@ element DKT3 (1) (2...4) (5) (6) [7]
     The element has no transverse shear strain, so thick-plate behaviour cannot be represented.
 
 !!! note "developer note"
-    The in-plane integration is fixed at the three edge midpoints.
+    The in-plane integration for stiffness, mass and body force is fixed at the three edge midpoints.
 
 * The formulation has no transverse shear strain, so it does not suffer from shear locking in the thin-plate limit, but it is not intended for thick plates where shear deformation is important.
 * For a shear-deformable quadrilateral plate use [Mindlin](Mindlin.md), and for the quadrilateral Kirchhoff plate use [DKT4](DKT4.md).

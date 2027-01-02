@@ -7,7 +7,7 @@ Bilinear Quadrilateral With Crack Phase
 * DoF Label: U1, U2, DAMAGE
 * Integration Scheme: 2nd Order Gauss
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 2×2 Gauss Integration
 * Zero Mass Entries On Damage DoFs
 
 ![encoding](../../PIC/Q4.svg)

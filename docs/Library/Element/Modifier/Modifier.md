@@ -63,15 +63,18 @@ A related approach forms a bell-shaped frequency-dependent damping ratio from ma
 
 ## Remarks
 
-1. For all the following modifiers presented, if no element tag is provided, the modifier would be applied to **all** active elements in the domain.
+1. For all the following modifiers presented, if no element tag is provided, the modifier applies to all local elements in the domain; an explicitly listed element is included only when it is active and local.
 2. All modifiers would be applied in the order of how they are defined.
    This is because the modified data would be used in another modifier, for example, it is possible to apply a lumped mass modifier and then use the modified mass matrix to form a Rayleigh damping matrix.
 3. The lumped mass modifiers operate on element mass matrices; the lumped point masses themselves are defined by [`Mass`](../Special/Mass.md) and [`MassPoint2D`](../Special/MassPoint.md).
-4. The elemental damping modifiers [`ElementalLee`](ElementalLee.md), [`ElementalNonviscous`](ElementalNonviscous.md) and [`LinearViscosity`](LinearViscosity.md) work on element matrices, so each element can record its own dissipated energy.
+4. The elemental damping modifiers [`ElementalLee`](ElementalLee.md), [`ElementalNonviscous`](ElementalNonviscous.md), [`LinearViscosity`](LinearViscosity.md) and [`ElementalModal`](#elemental-modal-damping) work on element matrices, so each element can record its own dissipated energy.
    In a global model such as [`RayleighNewmark`](../../Integrator/Implicit/Newmark/RayleighNewmark.md) the dissipated energy can only be recovered from global quantities.
 5. Dynamic modifiers are applied only in a dynamic analysis and only to elements that allow the corresponding matrix to be modified.
 
 ## Simple Lumped Mass
+
+The `LumpedSimple` modifier replaces each nonempty targeted trial mass matrix by a diagonal matrix whose diagonal entries are the column sums of the matrix; for a symmetric mass matrix these equal the row sums.
+It skips elements that disallow mass modification, including the [`Mass`](../Special/Mass.md) elements.
 
 ```
 modifier LumpedSimple (1) (2...)
@@ -80,6 +83,9 @@ modifier LumpedSimple (1) (2...)
 ```
 
 ## Scale Lumped Mass
+
+For each local DoF index, the `LumpedScale` modifier sums the corresponding column masses and diagonal entries over all nodes of the element, computes the ratio of the two sums, and scales the diagonal entries of that index by the ratio.
+All off-diagonal entries are then set to zero, a zero diagonal sum leaves that DoF index at zero, and elements with an empty trial mass or that disallow mass modification are skipped.
 
 ```
 modifier LumpedScale (1) (2...)
@@ -96,6 +102,7 @@ C=aM+bK_C+cK_I+dK_T,
 $$
 
 where $$M$$ is the mass matrix, $$K_C$$ is the current tangent stiffness matrix (converged from the last step), $$K_I$$ is the initial stiffness and $$K_T$$ is the trial stiffness of current iteration.
+When `nlgeom` is active, the current geometric stiffness is added only to the $$bK_C$$ term and the trial geometric stiffness only to the $$dK_T$$ term; the $$cK_I$$ term has no geometric contribution.
 To retain quadratic convergence rate, one shall only use $$K_I$$ and $$K_C$$.
 But $$K_I$$ also leads to unwanted response.
 
@@ -111,10 +118,10 @@ modifier Rayleigh (1) (2) (3) (4) (5) (6...)
 
 ## Elemental Modal Damping
 
-The rigid body modes are assumed to be undamped.
-The modes whose frequencies are higher than the cut-off frequency are ignored.
-The Wilson-Penzien approach is applied for each element.
-Currently, only consistent mass matrix is supported.
+The rigid body modes are assumed to be undamped, and modes whose absolute eigenvalue is at least the squared cut-off frequency are ignored.
+For each targeted element that allows viscous modification and has nonempty current mass and stiffness matrices, the generalised eigenproblem is solved; no consistency requirement is imposed on the mass matrix.
+With eigenvector $$\phi_i$$ and eigenvalue $$\lambda_i$$, the damping matrix adds $$2D\sqrt{\lambda_i}\,\theta_i\theta_i^{\mathrm T}/(\theta_i^{\mathrm T}M\theta_i)$$ for $$|\lambda_i|<f_c^2$$, where $$\theta_i=M\phi_i$$ and $$f_c$$ is the cut-off frequency.
+The assembled matrix is replaced by its element-wise modulus, stored as `trial_viscous`, and multiplied by the trial velocity to form `trial_damping_force`.
 
 ```
 modifier ElementalModal (1) (2) (3) (4...)

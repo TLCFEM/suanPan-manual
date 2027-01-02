@@ -5,9 +5,9 @@ Five-Point Quadrilateral
 * Number of Nodes: 5
 * Number of DoFs: 2 (Translation, Translation)
 * DoF Label: U1, U2
-* Integration Scheme: 2nd Order Irons
+* Integration Scheme: 3rd Order Gauss
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ![encoding](../../PIC/Q5.svg)
 
@@ -18,7 +18,7 @@ The shape functions are $$N_5=\tfrac14(1-\xi^2)(1-\eta)$$ and $$N_a=\tfrac14(1\p
 The added function is a quadratic bubble that vanishes on three edges and is symmetric about $$\xi=0$$, so the interpolated displacement is quadratic along the bottom edge and linear elsewhere.
 This makes [`CP5`](CP5.md) a transition element: it can share the midside node with a quadratic [`CP8`](CP8.md) on one edge and a plain [`CP4`](CP4.md) on the others.
 The nodes are ordered counter-clockwise from $$(\xi,\eta)=(-1,-1)$$ and node 5 lies at $$(0,-1)$$.
-A five-point Irons rule is used, with one point at the centre and four points at $$(\pm1,0)$$ and $$(0,\pm1)$$, which is exact to polynomial degree five.
+A $$3\times3$$ Gauss rule is used for the stiffness, consistent mass matrix and body force.
 The stiffness is assembled as $$\mathbf K^e=\sum_q t\,J_qw_q\,\mathbf B_q^\mathrm T\mathbf D_q\mathbf B_q$$, exactly as in [`CP4`](CP4.md).
 Adding the further midside nodes gives [`CP6`](CP6.md) and [`CP7`](CP7.md).
 

@@ -43,6 +43,7 @@ This isolates sectional behaviour from any spatial discretisation, so the elemen
 
 !!! note "developer note"
     The section is copied when the element is initialized.
+    The element assembles neither mass nor body force.
 
 ## Syntax
 

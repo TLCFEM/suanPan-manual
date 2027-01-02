@@ -4,6 +4,8 @@ Point Mass
 
 * Number of Nodes: 1
 * Number of DoFs: varies
+* Supports Mass
+* Does Not Support Body Force
 
 ## Background
 
@@ -72,3 +74,4 @@ Thus, a `Mass` object shares the same tag pool with the other elements.
 2. A DoF tag larger than three in 2D or six in 3D is rejected by the parser.
 3. The mass matrix is constant and the lumped mass modifiers skip these elements, as discussed on the [`Modifier`](../Modifier/Modifier.md) page.
 4. For a consistent mass matrix use a continuum element with a density-bearing material; `Mass` only supplies a lumped diagonal contribution.
+5. No stiffness or body-force vector is assembled; the element supplies only the constant diagonal mass matrix.

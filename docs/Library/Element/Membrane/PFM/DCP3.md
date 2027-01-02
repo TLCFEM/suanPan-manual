@@ -7,7 +7,7 @@ Constant Strain Triangle With Crack Phase
 * DoF Label: U1, U2, DAMAGE
 * Integration Scheme: Single Point Centre
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With Exact Simplex Coefficients
 * Zero Mass Entries On Damage DoFs
 
 ![encoding](../../PIC/T3.svg)

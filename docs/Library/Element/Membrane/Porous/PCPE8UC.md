@@ -6,7 +6,7 @@ Quadratic Quadrilateral With Pore Pressure (Undrained)
 * Number of DoFs: 2 (Solid Translation, Solid Translation)
 * DoF Label: U1, U2
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ![encoding](../../PIC/Q8.svg)
 
@@ -22,7 +22,7 @@ It imposes the same undrained constraint $$\mathbf u_f=\mathbf u_s$$, giving the
 
 The derivation is given on [PCPE4DC](PCPE4DC.md) and the undrained reduction on [PCPE4UC](PCPE4UC.md).
 
-The only differences are the quadratic eight-node shape functions and the five-point Irons integration rule used in place of four-point Gauss integration.
+The only differences are the quadratic eight-node shape functions and the $$3\times3$$ Gauss integration rule used in place of four-point Gauss integration.
 
 The characteristic length is computed from the first four corner nodes.
 
@@ -31,7 +31,7 @@ The characteristic length is computed from the first four corner nodes.
     Partial drainage and transient pore pressure dissipation are outside the scope of this undrained element.
 
 !!! note "developer note"
-    The five-point Irons integration rule is fixed.
+    The $$3\times3$$ Gauss integration rule is fixed.
 
 ## Syntax
 
@@ -66,7 +66,7 @@ Interactions with other elements (with different arrangements of DoFs) can only 
 
 * The eight nodes are ordered with four corners first and four midside nodes afterwards, as indicated by the element encoding figure.
 * No permeability argument is taken, and no Darcy damping matrix is assembled, because relative fluid motion is suppressed.
-* The mixture density $$(1-n)\rho_s+n\rho_f$$ is used for the consistent mass matrix.
+* The consistent mass matrix and body force are integrated with the $$3\times3$$ Gauss rule; the mass matrix uses the mixture density $$(1-n)\rho_s+n\rho_f$$.
 * Use [PCPE8DC](PCPE8DC.md) if drainage and consolidation over time are required.
 
 ## Recording

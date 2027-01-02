@@ -6,7 +6,8 @@ Generalised Conforming Mixed Quadrilateral With Drilling DoFs
 * Number of DoFs: 3 (Translation, Translation, Rotation)
 * DoF Label: U1, U2, UR3
 * Supports Body Force
-* Constant Consistent Mass Matrix With Same Order Integration
+* Integration Scheme: Five-Point Irons (I), 3rd Order Lobatto (L), 3rd Order Gauss (G)
+* Constant Consistent Mass Matrix With 3×3 Gauss Integration
 
 ![encoding](../../PIC/Q4.svg)
 
@@ -78,7 +79,7 @@ To prevent this, providing a positive objective length [8] triggers an alternati
     Initialization fails and the element is disabled if the local projection matrices are singular.
     The thickness argument is silently overwritten to 1.0 for a plane-strain material.
 
-* The parser also accepts `GCMQ` without a suffix, followed by an optional thickness and an optional scheme character that defaults to `I`.
+* The parser also accepts `GCMQ` without a suffix, followed by an optional thickness and an optional scheme character that defaults to `G`.
 * A non-singular local projection matrix is required, so an element whose initialization solve fails is disabled with an error message.
 * The thickness argument is overridden to 1.0 for a plane-strain material, as in [GQ12](GQ12.md).
 * The simplified variant is used as the membrane part of [SGCMS](../../Shell/SGCMS.md), which combines it with the [DKT4](../../Plate/DKT4.md) plate.

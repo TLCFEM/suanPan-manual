@@ -6,8 +6,8 @@ Linear Cube/Brick With Incompatible Modes
 * Number of DoFs: 3 (All Translation)
 * DoF Label: U1, U2, U3
 * Supports Body Force
-* Integration Scheme: Irons Six-Point
-* Constant Consistent Mass Matrix With Same Order Integration
+* Integration Scheme: Eight-Point Gauss
+* Constant Consistent Mass Matrix With Eight-Point Gauss Integration
 
 ## Theory
 
@@ -37,7 +37,7 @@ The residual is condensed in the same way, with the internal amplitudes recovere
 
 The formulation is the three-dimensional analogue of the Wilson incompatible-mode element and belongs to the enhanced-strain family of Taylor and Simo.
 The static condensation enforces orthogonality of the incompatible strains to the stress field, which recovers the patch test on regular shapes.
-The element is integrated with the Irons six-point rule, and no geometric nonlinearity is implemented.
+The element uses the eight-point $$2\times2\times2$$ Gauss rule for stiffness, consistent mass and body force, and no geometric nonlinearity is implemented.
 
 ## Syntax
 
@@ -55,7 +55,7 @@ element C3D8I (1) (2...9) (10)
 
 There are no optional arguments beyond the element tag, the eight node tags and a 3D material tag.
 The nine internal modes are eliminated at element level, so the global system retains only the twenty-four translational DoFs of the eight nodes.
-The element uses the same six-point Irons rule as the default scheme of [C3D8](C3D8.md), but it does not require hourglass control.
+The element uses an eight-point Gauss rule for stiffness, mass and body force, and it does not require hourglass control.
 Strongly distorted elements degrade the patch-test correction, so reasonably regular bricks are recommended.
 For finite-strain analysis use [C3D8](C3D8.md) with the nonlinear-geometry switch or the quadratic [C3D20](C3D20.md), because `C3D8I` has no total-Lagrangian formulation.
 
