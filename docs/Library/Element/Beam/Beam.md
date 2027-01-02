@@ -58,17 +58,19 @@ The global resistance and consistent tangent follow from $$\mathbf f=\mathbf B_l
 The two- and three-dimensional corotational transformations in suanPan follow Crisfield's work with the modifications of de Souza, as summarised on the [`Orientation`](Orientation.md) page.
 The mass matrix is deliberately not corotated, so it remains constant during the analysis.
 The section-based beams [`B21`](B21.md), [`B21E`](B21E.md), [`B21H`](B21H.md), [`B31`](B31.md), [`F21`](F21.md), [`F21H`](F21H.md), [`F31`](F31.md), [`NMB21`](NMB21.md), [`NMB21E`](NMB21E.md) and [`NMB31`](NMB31.md) form a consistent mass matrix from the positive section linear density; [`EB21`](EB21.md) uses material density times area instead.
-No beam element assembles a body-force vector, and [`B31OS`](B31OS.md) and [`EB31OS`](EB31OS.md) provide no effective mass matrix.
+[B31OS](B31OS.md) also uses positive section linear density, with zero inertia for warping and local twist.
+[EB31OS](EB31OS.md) has no mass matrix.
+No beam element assembles a body-force vector.
 
 !!! warning "implementation limitation"
     Because the mass matrix is not transformed with the corotational frame, the formulation is not energy preserving for large rotations and is mainly intended for earthquake-engineering applications.
 
-### Membrane locking and warping of open sections
+### Warping of open sections
 
-Thin-walled open sections such as I, channel and angle sections warp under torsion, so that the torsional response involves the St. Venant torque $$T_{sv}=GJ\phi'$$ together with the warping contribution $$B=-EI_w\phi''$$, where $$\phi$$ is the twist, $$J$$ is the torsional constant and $$I_w$$ is the warping constant.
-The conjugates are the bimoment $$B$$ and the Wagner stress resultant, and the coupled torsion–warping stiffness is implemented in [`B31OS`](B31OS.md) and [`EB31OS`](EB31OS.md).
-Interpolating the warping displacement with a low-order polynomial can introduce spurious constraints in thin-walled members and cause membrane locking.
-The interpolation used by [`B31OS`](B31OS.md) adopts Hermite functions for the twist $$\phi$$, which removes this locking as reported by Alemdar.
+[B31OS](B31OS.md) and [EB31OS](EB31OS.md) interpolate twist from the end angles and twist rates.
+The seventh DoF at each node is the twist rate.
+[EB31OS](EB31OS.md) uses the elastic torsional and warping rigidities $$GJ$$ and $$EI_w$$.
+[B31OS](B31OS.md) integrates cell stresses to obtain the St. Venant torque, bimoment and Wagner stress resultant in addition to axial force and bending moments.
 
 ## Local CS
 

@@ -3,20 +3,35 @@
 Elastic 3D Beam With Open Section
 
 * Number of Nodes: 2
-* Number of DoFs: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, WARPING)
+* Number of DoFs per node: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, Warping)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3, WARP
 * Does Not Support Mass
 * Does Not Support Body Force
 
 ## Theory
 
-[`EB31OS`](EB31OS.md) is the elastic three-dimensional open-section beam element and is the closed-form counterpart of [`B31OS`](B31OS.md).
-It uses Vlasov thin-walled beam theory, in which torsion of an open section couples the twist $$\phi$$ with an axial warping displacement so that the cross-section has an additional warping degree of freedom.
-The seven nodal DoFs are $$(U_1,U_2,U_3,UR_1,UR_2,UR_3,WARP)$$, and the `B3DOSL` or `B3DOSC` [orientation](Orientation.md) maps them to the nine local deformations $$\begin{bmatrix}u&\theta_{zi}&\theta_{zj}&\theta_{yi}&\theta_{yj}&\phi_i&\phi_j&\phi_i'&\phi_j'\end{bmatrix}$$.
-The axial and bending parts are the usual $$EA/L$$, $$4EI_z/L$$, $$2EI_z/L$$, $$4EI_y/L$$ and $$2EI_y/L$$ terms.
-The coupled torsion–warping stiffness is formed from the St. Venant torsional constant $$J$$ and the warping constant $$I_w$$, with the end-twist terms equal to $$\left(12EI_w/L^2+1.2GJ\right)/L$$ and the warping-rate terms equal to $$4EI_w/L+2GJL/15$$.
-Here $$E$$ is the elastic modulus, $$G$$ is the shear modulus, $$A$$ is the area, $$I_z$$ and $$I_y$$ are the strong- and weak-axis moments of inertia, and $$L$$ is the element length.
-The stiffness is assembled once and held constant by the `ConstantStiffness` mechanism, so no section definition or integration points are required.
+`EB31OS` uses a constant local elastic stiffness with no section objects or integration points.
+The nine local deformations follow the [B31OS](B31OS.md) order.
+For initial length $$L$$, the axial stiffness is $$EA/L$$.
+Each bending block has diagonal entries $$4EI/L$$ and off-diagonal entries $$2EI/L$$ with the corresponding local second moment of area.
+
+For $$[\phi_i,\phi_j,\phi'_i,\phi'_j]$$, the torsion and warping block is
+
+$$
+\mathbf K_t=\begin{bmatrix}
+a&-a&b&b\\
+-a&a&-b&-b\\
+b&-b&c&d\\
+b&-b&d&c
+\end{bmatrix},
+\qquad
+\begin{aligned}
+a&=12EI_w/L^3+6GJ/(5L),\\
+b&=6EI_w/L^2+GJ/10,\\
+c&=4EI_w/L+2GJL/15,\\
+d&=2EI_w/L-GJL/30.
+\end{aligned}
+$$
 
 ## Syntax
 
@@ -28,19 +43,27 @@ element EB31OS (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) [12]
 # (4) double, elastic modulus, E
 # (5) double, shear modulus, G
 # (6) double, area, A
-# (7) double, major/strong axis moment of inertia, I_z
-# (8) double, minor/weak axis moment of inertia, I_y
+# (7) double, local z-axis second moment of area, I_z
+# (8) double, local y-axis second moment of area, I_y
 # (9) double, torsional constant, J
 # (10) double, warping constant, I_w
 # (11) int, orientation tag
 # [12] bool, nonlinear geometry switch, default: false
 ```
 
-## Remarks
+## Orientation and recording
 
-1. Please check [`orientation`](Orientation.md) for its definition, for example, `B3DOSL` and `B3DOSC`.
-2. To use the corotational formulation for nonlinearity, please attach a corotational formulation enabled `orientation`.
-3. The seven property values in arguments `(4)` to `(10)` are $$E$$, $$G$$, $$A$$, $$I_z$$, $$I_y$$, $$J$$ and $$I_w$$, and they must be given in a consistent unit system.
-4. During initialisation the element rejects an orientation whose type is not `B3DOS` or whose nonlinear-geometry flag disagrees with argument `[12]`.
-5. See [`B31OS`](B31OS.md) for the section-based inelastic version and the [Beam Element Overview](Beam.md) for the meaning of the local deformations.
-6. The element does not initialize a mass matrix and assembles no body-force vector.
+Use [B3DOSL](Orientation.md) with the default switch for constant global stiffness.
+For corotational analysis, use `B3DOSC` and set argument `[12]` to `true`.
+The element then transforms the local stiffness at each update and computes the geometric stiffness from the local forces.
+Initialisation rejects a mismatched orientation or switch.
+
+`BEAME` records the nine local deformations and `BEAMS` records the corresponding local forces in the same order.
+The force vector contains the axial force, two end moments about $$z$$, two about $$y$$, two end torques and two forces conjugate to the end twist rates.
+
+```text
+orientation B3DOSC 1 0 0 1
+element EB31OS 2 1 2 200 80 4 16 4 20 1 1 true
+recorder 3 plain Element BEAME 2
+recorder 4 plain Element BEAMS 2
+```

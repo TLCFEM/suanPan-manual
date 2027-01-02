@@ -3,21 +3,20 @@
 3D Displacement Based Beam With Torsion and Warping
 
 * Number of Nodes: 2
-* Number of DoFs: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, Warping)
+* Number of DoFs per node: 7 (Translation, Translation, Translation, Rotation, Rotation, Rotation, Warping)
 * DoF Label: U1, U2, U3, UR1, UR2, UR3, WARP
-* Does Not Support Mass
+* Consistent mass
 * Does Not Support Body Force
 
 ## Background
 
-[`B31OS`](B31OS.md) is the inelastic three-dimensional beam element for thin-walled open sections and extends the kinematic framework of [`B31`](B31.md) with a warping degree of freedom.
-Here "OS" denotes open section, as in the `B3DOSL` and `B3DOSC` orientations.
-Following Vlasov theory, the twist $$\phi$$ of an open section is accompanied by an axial warping displacement, so that the section response includes the bimoment $$B=-EI_w\phi''$$ and the Wagner stress resultant in addition to the St. Venant torque.
-The element maps the seven nodal DoFs $$(U_1,U_2,U_3,UR_1,UR_2,UR_3,WARP)$$ to nine local deformations comprising uniform axial elongation, near- and far-end strong- and weak-axis bending rotations, near- and far-end twists and near- and far-end warping rates.
-Those nine quantities are interpolated to the twelve section strains listed in the remarks below.
-The twist $$\phi$$ is interpolated with cubic Hermite functions, which is the circumvention of membrane locking reported in the reference and noted in the remarks below.
-The section returns the six resultants $$\begin{bmatrix}P&M_z&M_y&W&B&T_{sv}\end{bmatrix}$$, and the tangent and resistance are assembled with a Lobatto rule in the same way as [`B31`](B31.md).
-For a purely elastic response with directly supplied $$E$$, $$G$$, $$A$$, $$I_z$$, $$I_y$$, $$J$$ and $$I_w$$, use [`EB31OS`](EB31OS.md) instead.
+`B31OS` integrates the response of an open section along the beam.
+Use a [Fibre3DOS](../../Section/SectionOS/Fibre3DOS.md) section assembled from [Cell3DOS](../../Section/SectionOS/Cell3DOS.md) cells for elastic or inelastic material response.
+For an elastic beam defined directly by seven properties, see [EB31OS](EB31OS.md).
+
+Each node has three translations, three rotations and a scalar warping DoF.
+`WARP` is the derivative of twist $$\phi'$$ along the beam.
+Fixing this DoF restrains warping at the node while leaving the twist angle free unless separately restrained.
 
 ## References
 
@@ -38,62 +37,48 @@ element B31OS (1) (2) (3) (4) (5) [6] [7]
 # [7] bool string, nonlinear geometry switch, default: false
 ```
 
-## Remarks
+## Interpolation and integration
 
-1. The Lobatto integration is used by default.
-   The number of integration points ranges from 4 to 20.
-2. Please check [`orientation`](Orientation.md) for its definition.
-3. To use the corotational formulation for nonlinearity, please attach a corotational transformation [`B3DOSC`](Orientation.md).
-4. The reference also introduced a circumvention of membrane locking.
-   It _**is**_ implemented in this element.
-   The Hermite shape function is used for the interpolation of $$\phi$$.
-5. A 3D OS section is required for this element.
-6. When the section reports positive linear density, the element calls the transformation mass routine, but both `B3DOSL` and `B3DOSC` return an all-zero $$14\times14$$ matrix, so no nonzero inertia is assembled.
+Use [B3DOSL](Orientation.md) with the default geometry switch or [B3DOSC](Orientation.md) with the switch set to `true`.
+The element checks both the orientation type and the switch during initialisation.
+It clamps the requested number of Lobatto points between 4 and 20.
 
-Alemdar's thesis contains a few typos.
-The following expressions are confirmed to be correct and used in the implementation.
-
-1. Eq. 7.12 (Eq. 7.63)
-2. Eq. 7.41
-3. Eq. 7.69
-
-Use `S` to record section forces.
-Each section contains six force components, namely axial force, bending moment about major axis, bending moment about minor axis, Wagner stress resultant, bi-moment and St. Venant torsion.
+The orientation maps the 14 nodal DoFs to nine local deformations in the following order.
 
 $$
-\begin{bmatrix}
-P&M_z&M_y&W&B&T_{sv}
-\end{bmatrix}
+\mathbf q=\begin{bmatrix}
+\Delta L&\theta_{z,i}&\theta_{z,j}&\theta_{y,i}&\theta_{y,j}&\phi_i&\phi_j&\phi'_i&\phi'_j
+\end{bmatrix}^{\mathrm T}
 $$
 
-If five integration points are used, the output file contains $$6\times5=30$$ columns.
+The axial strain is uniform, $$u'=\Delta L/L_0$$, where $$L_0$$ is the initial length.
+Cubic Hermite interpolation uses the end slopes $$v'=\theta_z$$ and $$w'=-\theta_y$$ for bending and the end values of $$\phi$$ and $$\phi'$$ for twist.
+The [section strain calculation](../../Section/SectionOS/Fibre3DOS.md) uses the four end bending rotations to compute a uniform quadratic contribution to axial strain.
 
-At element level, the implementation transforms global nodal quantities to local elemental quantities, namely,
+The section retains its nonlinear strain terms with either orientation.
+With `B3DOSL`, the section geometric stiffness enters the element tangent directly.
+With `B3DOSC`, the element combines it with the geometric stiffness of the transformation.
 
-1. uniform axial
-2. strong axis bending near node
-3. strong axis bending far node
-4. weak axis bending near node
-5. weak axis bending far node
-6. torsion near node
-7. torsion far node
-8. warping near node
-9. warping far node
+## Mass
 
-Those quantities are further interpolated to sectional quantities, namely,
+For positive section mass per unit length, the element forms a constant $$14\times14$$ consistent mass matrix in the initial frame.
+It includes axial and transverse inertia with bending rotation coupling.
+There is no local torsional inertia, and both warping rows and columns are zero.
 
-$$
-\begin{bmatrix}
-u'&v'&w'&v''&w''&\phi&\phi'&\phi''&\theta_{z,i}&\theta_{z,j}&\theta_{y,i}&\theta_{y,j}
-\end{bmatrix}
-$$
+## Recording
 
-Not all quantities would be used by section state determination.
-See [Fibre3DOS](../../Section/SectionOS/Fibre3DOS.md) for further explanation.
+Each Lobatto point contributes 12 section deformations for `E` or six section resultants for `S`, ordered from node i to node j.
+See [Fibre3DOS](../../Section/SectionOS/Fibre3DOS.md) for the component order and signs.
+With six points, a text recorder writes the time followed by 72 deformation values or 36 force values.
+
+```text
+recorder 1 plain Element E 1
+recorder 2 plain Element S 1
+```
 
 ## Example
 
-See [this](../../../Example/Structural/Statics/thin-walled-section.md) example.
+See the [thin-walled section example](../../../Example/Structural/Statics/thin-walled-section.md).
 
 ## Benchmarks
 

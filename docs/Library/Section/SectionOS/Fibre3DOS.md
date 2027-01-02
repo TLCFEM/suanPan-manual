@@ -15,11 +15,16 @@ section Fibre3DOS (1) [(2)...]
 # [(2)...] int, associated section tags
 ```
 
-## Remarks
+## Section assembly
 
-The associated sections need to be OS sections.
+List the tags of [Cell3DOS](Cell3DOS.md) cells or other OS3D sections.
+The section skips unavailable or incompatible entries with a warning.
+It sums the area, mass per unit length, resistance and stiffness contributions of the accepted sections.
+All cells share the same reference axis and local coordinate system.
 
-The section takes twelve quantities from the parent element, namely,
+## Section deformations
+
+At each [B31OS](../../Element/Beam/B31OS.md) integration point, `E` records the following 12 committed quantities.
 
 $$
 \begin{bmatrix}
@@ -27,36 +32,56 @@ u'&v'&w'&v''&w''&\phi&\phi'&\phi''&\theta_{z,i}&\theta_{z,j}&\theta_{y,i}&\theta
 \end{bmatrix}
 $$
 
-!!! note
-    All quantities ($$u$$, $$v$$, $$w$$ and $$\phi$$) are measured about the reference axis ($$y=z=0$$).
-    Any offset/shift should be directly defined via section composition.
+Primes denote derivatives along the beam.
+The cell uses the four end rotations in the vector $$\boldsymbol\theta$$ in the order shown above.
+The slopes $$v'$$ and $$w'$$ are recorded but do not enter the cell strain directly.
 
-Then strain components are determined by the following equations:
+## Cell strains
+
+For a cell at $$(y,z)$$, let $$r^2=y^2+z^2$$.
+The uniform contribution from bending is
 
 $$
+\varepsilon_b=\boldsymbol\theta^{\mathrm T}\mathbf H\boldsymbol\theta,
+\qquad
+\mathbf H=\frac{1}{60}
 \begin{bmatrix}
-\varepsilon_{11}\\
-\gamma_{12}\\
-\gamma_{13}
-\end{bmatrix}=\begin{bmatrix}
-u'-yv''-zw''+\omega\phi''+\left(zv''-yw''\right)\phi+\dfrac{1}{2}(y^2+z^2)\left(\phi'\right)
-^2+\dfrac{1}{60}\mathbf{\theta}^\mathrm{T}\mathbf{X}\mathbf{\theta}\\
-\left(\dfrac{\partial\omega}{\partial{}y}-z\right)\phi'\\
-\left(\dfrac{\partial\omega}{\partial{}z}+y\right)\phi'
-\end{bmatrix}
+4&-1&0&0\\
+-1&4&0&0\\
+0&0&4&-1\\
+0&0&-1&4
+\end{bmatrix}.
 $$
 
-The normal strain is defined according to Alemdar's thesis (Eq. 7.63).
-The shear strains are defined according to Pilkey's book (Eq. 5.3).
+The cell passes three strains to its material.
 
-Alemdar's thesis and its derivatives use $$\gamma=-2n\phi'$$ to define the shear strain.
-This definition is acceptable for thin-walled sections, where a clear physical implication of parameter $$n$$ can be found.
-For arbitrary sections, such a definition would be problematic.
-We use a general definition instead.
-Then there are two shear components instead of one.
-The remaining three strain components are zero.
-The wrapper [`OS146`](../../Material/Wrapper/OS146.md) can be used to prepare compatible materials.
+$$
+\begin{aligned}
+\varepsilon_{11} &= u'+\varepsilon_b-yv''-zw''+\omega\phi''+(zv''-yw'')\phi+\tfrac12 r^2(\phi')^2,\\
+\gamma_{12} &= (p_y-z)\phi',\\
+\gamma_{13} &= (p_z+y)\phi'.
+\end{aligned}
+$$
+
+Here $$p_y$$ and $$p_z$$ are the local derivatives of the warping function $$\omega$$.
+
+## Section resultants
+
+`S` records six committed resultants in the order $$[P,M_z,M_y,W,B,T_{sv}]$$.
+With cell axial force $$N=A\sigma_{11}$$, the sums over all cells are
+
+$$
+\begin{aligned}
+P &= \sum N, & M_z &= -\sum yN, & M_y &= \sum zN,\\
+W &= \sum r^2 N, & B &= \sum \omega N, &
+T_{sv} &= \sum A\big[(p_y-z)\tau_{12}+(p_z+y)\tau_{13}\big].
+\end{aligned}
+$$
+
+The last three entries are the Wagner stress resultant, bimoment and St. Venant torque.
+The internal resistance conjugate to $$\phi'$$ is $$T_{sv}+\phi'W$$.
+The recorder reports these two contributions separately through $$T_{sv}$$ and $$W$$.
 
 ## Example
 
-See [this](../../../Example/Structural/Statics/thin-walled-section.md) example.
+See the [thin-walled section example](../../../Example/Structural/Statics/thin-walled-section.md).

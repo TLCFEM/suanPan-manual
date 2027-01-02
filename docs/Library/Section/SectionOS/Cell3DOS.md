@@ -12,23 +12,36 @@ Basic Building Block for 3D OS Section
 section Cell3DOS (1) (2) (3) (4) (5) (6) [7] [8]
 # (1) int, unique section tag
 # (2) double, area
-# (3) double, sectional coordinate
-# (4) double, py
-# (5) double, pz
+# (3) double, warping function at the cell centre
+# (4) double, derivative with respect to local y
+# (5) double, derivative with respect to local z
 # (6) int, material tag
-# [7] double, eccentricity/location along y axis, default: 0.0
-# [8] double, eccentricity/location along z axis, default: 0.0
+# [7] double, local y coordinate, default: 0.0
+# [8] double, local z coordinate, default: 0.0
 ```
 
-## Remarks
+## Cell coordinates and material
 
-The parameter `(3)` is the warping function $$\omega$$.
+Each cell represents one integration point of area $$A$$ in the cross-section.
+Measure $$(y,z)$$ from the beam reference axis to the cell centre in the [local frame](../../Element/Beam/Orientation.md).
+Supply the signed coordinates directly.
+The cell stores the opposite offsets internally and recovers the arms $$(y,z)$$ for both the initial stiffness and subsequent updates.
 
-The parameters `(4)` and `(5)` are partial derivatives of the warping function $$\omega$$, namely, $$\frac{\partial \omega}{\partial y}$$ and $$\frac{\partial \omega}{\partial z}$$.
+Evaluate $$\omega$$, $$p_y=\partial\omega/\partial y$$ and $$p_z=\partial\omega/\partial z$$ at the same point.
+The shear strains use $$p_y-z$$ and $$p_z+y$$, so a cell at the origin can still contribute to torsion.
 
-The attached material needs to be an OS material.
-Use a wrapper, for example, [OS146](../../Material/Wrapper/OS146.md) (for 3D host material) and [OS146S](../../Material/Wrapper/OS146S.md) (for 1D host material with linear elastic shear response).
+Use an OS material such as [ElasticOS](../../Material/MaterialOS/ElasticOS.md), [OS146](../../Material/Wrapper/OS146.md) for a 3D host or [OS146S](../../Material/Wrapper/OS146S.md) for a 1D host with elastic shear.
+The cell contributes $$\rho A$$ to the mass per unit length, where $$\rho$$ is the material density.
+
+See [Fibre3DOS](Fibre3DOS.md) for the strain equations and recorder outputs.
 
 ## Example
 
-See [this](../../../Example/Structural/Statics/thin-walled-section.md) example.
+The following cell has area 2, centre $$(2,-1)$$ and warping function value 0.5.
+
+```text
+material ElasticOS 1 200 0.25
+section Cell3DOS 1 2 0.5 0.25 -0.5 1 2 -1
+```
+
+See the [thin-walled section example](../../../Example/Structural/Statics/thin-walled-section.md) for mesh-based cell generation.
